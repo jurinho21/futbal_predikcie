@@ -4,6 +4,9 @@ footballdataorg_referees.py — doplní rozhodcov z football-data.org do matches
 Páruje zápasy podľa dátumu + skóre. Pre prípad zhody skóre v rovnaký deň
 použije fuzzy matching mena tímu ako rozlišovač.
 
+API token sa berie z premennej prostredia FOOTBALL_DATA_TOKEN
+(Windows: setx FOOTBALL_DATA_TOKEN "<token>", potom otvoriť nový terminál).
+
 Použitie:
     python -m scrapers.footballdata.referees_fdorg
     python -m scrapers.footballdata.referees_fdorg --dry-run
@@ -13,6 +16,7 @@ Použitie:
 import argparse
 import csv
 import logging
+import os
 import time
 import unicodedata
 from pathlib import Path
@@ -24,7 +28,7 @@ from common.schema import clean_name
 logger = logging.getLogger(__name__)
 
 API_BASE = "https://api.football-data.org/v4"
-API_TOKEN = "8a19f4a946904e43b68b3fc87422dcc9"
+TOKEN_ENV = "FOOTBALL_DATA_TOKEN"
 from common.seasons import CURRENT_SEASON, league_dir
 
 LEAGUES = {
@@ -34,7 +38,15 @@ LEAGUES = {
     "PPL": "primeira_liga",
 }
 
-HEADERS = {"X-Auth-Token": API_TOKEN}
+
+def _headers() -> dict[str, str]:
+    """Hlavička s API tokenom z premennej prostredia FOOTBALL_DATA_TOKEN."""
+    token = os.environ.get(TOKEN_ENV, "").strip()
+    if not token:
+        raise RuntimeError(
+            f"chýba API token football-data.org — nastav premennú prostredia {TOKEN_ENV}"
+        )
+    return {"X-Auth-Token": token}
 
 # Statické mapovanie mien tímov API → CSV pre problematické prípady
 TEAM_MAP: dict[str, str] = {
@@ -112,7 +124,7 @@ def _resolve_team(api_name: str, csv_names: list[str]) -> str | None:
 def fetch_matches(code: str, season: str) -> list[dict]:
     # API berie rok začiatku sezóny: "2627" → 2026
     url = f"{API_BASE}/competitions/{code}/matches?season=20{season[:2]}"
-    resp = SESSION.get(url, headers=HEADERS, timeout=20)
+    resp = SESSION.get(url, headers=_headers(), timeout=20)
     resp.raise_for_status()
     return resp.json().get("matches", [])
 
