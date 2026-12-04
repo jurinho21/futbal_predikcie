@@ -1,0 +1,290 @@
+{
+  "oid": "a7yf73bscsxjp5i5qrb79h4ic",
+  "slug": "https://eredivisie.com/competition/match/willem-ii-heerenveen/",
+  "date": "2026-08-30",
+  "status": "full_time",
+  "attendance": 15000,
+  "referee": "Jannick van der Laan",
+  "home_team": "Willem II",
+  "away_team": "sc Heerenveen",
+  "home_score": 2,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 245,
+      "first_half": 179,
+      "second_half": 66
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "fouls": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 5,
+      "first_half": 5,
+      "second_half": 0
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 39,
+      "first_half": 47,
+      "second_half": 29
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 24,
+      "first_half": 10,
+      "second_half": 14
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 320,
+      "first_half": 218,
+      "second_half": 102
+    },
+    "shots": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "tackles": {
+      "total": 18,
+      "first_half": 4,
+      "second_half": 14
+    },
+    "totalThrows": {
+      "total": 15,
+      "first_half": 6,
+      "second_half": 9
+    },
+    "corners": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 451,
+      "first_half": 214,
+      "second_half": 237
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "fouls": {
+      "total": 5,
+      "first_half": 5,
+      "second_half": 0
+    },
+    "fouls_won": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "possession": {
+      "total": 61,
+      "first_half": 53,
+      "second_half": 70
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "clearances": {
+      "total": 20,
+      "first_half": 10,
+      "second_half": 10
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 513,
+      "first_half": 246,
+      "second_half": 267
+    },
+    "shots": {
+      "total": 12,
+      "first_half": 2,
+      "second_half": 10
+    },
+    "tackles": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "totalThrows": {
+      "total": 14,
+      "first_half": 6,
+      "second_half": 8
+    },
+    "corners": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "tackles_won": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "formation": {
+      "total": 442,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 61,
+      "team": "home",
+      "player": "U. van Aalst",
+      "assist": "N. Tjoe-A-On",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 64,
+      "team": "away",
+      "player": "J. Trenskow",
+      "assist": "D. Vente",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 77,
+      "team": "away",
+      "player": "O. Braude",
+      "assist": "L. Smans",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 82,
+      "team": "home",
+      "player": "D. Haen",
+      "assist": "C. Twigt",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

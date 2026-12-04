@@ -2,7 +2,7 @@
 test_chanceliga_scraper.py — unit testy pre chanceliga_scraper (parsing bez sieťových požiadaviek)
 """
 import pytest
-from chanceliga_scraper import parse_match, _to_num, _parse_combo, STAT_MAP
+from scrapers.chanceliga.scraper import parse_match, _to_num, _parse_combo, STAT_MAP
 
 # ---------------------------------------------------------------------------
 # HTML fixtures
@@ -292,3 +292,35 @@ class TestStatMap:
         mapped = set(STAT_MAP.values())
         required = {"fouls", "corners", "shots_on_target"}
         assert required.issubset(mapped | {"shots_combo"})
+
+
+# ---------------------------------------------------------------------------
+# Delegácie rozhodcov (chanceliga_batch.parse_delegations)
+# ---------------------------------------------------------------------------
+
+DELEGATION_HTML = """
+<table><tbody><tr>
+  <td class="game"><a href="/zapas/8453-art-fcs"><b>ART - FCS</b></a></td>
+  <td class="referees">
+    <div><strong>Hlavní rozhodčí:</strong> <a href="/rozhodci/4314-stanislav-volek">Stanislav Volek</a></div>
+    <div><strong>První asistent:</strong> <a href="/rozhodci/2538-jan-patak">Jan Paták</a></div>
+  </td>
+</tr></tbody><tbody><tr>
+  <td class="game"><a href="/zapas/8458-fkp-sks"><b>FKP - SKS</b></a></td>
+  <td class="referees">
+    <div><strong>Hlavní rozhodčí:</strong> </div>
+    <div><strong>První asistent:</strong> </div>
+  </td>
+</tr></tbody></table>
+"""
+
+
+def test_parse_delegations_main_referee_short_name():
+    from scrapers.chanceliga.batch import parse_delegations
+    assert parse_delegations(DELEGATION_HTML) == {8453: "S. Volek"}
+
+
+def test_short_referee_name():
+    from scrapers.chanceliga.batch import _short_referee_name
+    assert _short_referee_name("Dominik Starý") == "D. Starý"
+    assert _short_referee_name("Volek") == "Volek"

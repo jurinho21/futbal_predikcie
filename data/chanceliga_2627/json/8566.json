@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8566-acs-zbr",
+  "meta": {
+    "home_team": "AC Sparta Praha",
+    "away_team": "FC Zbrojovka Brno",
+    "round": "30. kolo, Základní část | sobota 24/04/2027 | epet ARENA",
+    "stadium": "epet ARENA"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 30,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 17,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 262,
+        "away": 168
+      },
+      "úspěšnost_přihrávek": {
+        "home": 86.8,
+        "away": 74.9
+      },
+      "possession": {
+        "home": 61.9,
+        "away": 43.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8566
+}

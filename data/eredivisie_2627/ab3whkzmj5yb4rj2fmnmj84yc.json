@@ -1,0 +1,300 @@
+{
+  "oid": "ab3whkzmj5yb4rj2fmnmj84yc",
+  "slug": "https://eredivisie.com/competition/match/groningen-twente/",
+  "date": "2026-09-06",
+  "status": "full_time",
+  "attendance": 21435,
+  "referee": "Danny Desmond Makkelie",
+  "home_team": "FC Groningen",
+  "away_team": "FC Twente",
+  "home_score": 2,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 303,
+      "first_half": 180,
+      "second_half": 123
+    },
+    "shots_blocked": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "corners_taken": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "fouls": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 45,
+      "first_half": 45,
+      "second_half": 45
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 28,
+      "first_half": 12,
+      "second_half": 16
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 384,
+      "first_half": 226,
+      "second_half": 158
+    },
+    "shots": {
+      "total": 21,
+      "first_half": 8,
+      "second_half": 13
+    },
+    "tackles": {
+      "total": 22,
+      "first_half": 8,
+      "second_half": 14
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 7,
+      "second_half": 11
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "tackles_won": {
+      "total": 16,
+      "first_half": 5,
+      "second_half": 11
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 390,
+      "first_half": 232,
+      "second_half": 158
+    },
+    "shots_blocked": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 54,
+      "first_half": 54,
+      "second_half": 54
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 24,
+      "first_half": 8,
+      "second_half": 16
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 460,
+      "first_half": 264,
+      "second_half": 196
+    },
+    "shots": {
+      "total": 16,
+      "first_half": 7,
+      "second_half": 9
+    },
+    "tackles": {
+      "total": 12,
+      "first_half": 4,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 20,
+      "first_half": 7,
+      "second_half": 13
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 6,
+      "team": "away",
+      "player": "M. Pjaca",
+      "assist": "W. Weghorst",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 18,
+      "team": "home",
+      "player": "T. van Bergen",
+      "assist": "D. van der Werff",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 29,
+      "team": "home",
+      "player": "T. Land",
+      "assist": "T. Blokzijl",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 40,
+      "team": "away",
+      "player": "W. Weghorst",
+      "assist": "Y. Taha",
+      "type": "goal",
+      "period": 1
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "oid": "a8b5kgg7vnh8c8bufihxze4no",
+  "slug": "https://eredivisie.com/competition/match/feyenoord-ado-den-haag/",
+  "date": "2026-08-30",
+  "status": "full_time",
+  "attendance": 47500,
+  "referee": "Robin Hensgens",
+  "home_team": "Feyenoord",
+  "away_team": "ADO Den Haag",
+  "home_score": 2,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 575,
+      "first_half": 319,
+      "second_half": 256
+    },
+    "shots_blocked": {
+      "total": 10,
+      "first_half": 7,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "fouls": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "fouls_won": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 12,
+      "first_half": 3,
+      "second_half": 9
+    },
+    "possession": {
+      "total": 69,
+      "first_half": 70,
+      "second_half": 67
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 11,
+      "first_half": 4,
+      "second_half": 7
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 14,
+      "first_half": 6,
+      "second_half": 8
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 620,
+      "first_half": 343,
+      "second_half": 277
+    },
+    "shots": {
+      "total": 33,
+      "first_half": 14,
+      "second_half": 19
+    },
+    "tackles": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "totalThrows": {
+      "total": 24,
+      "first_half": 14,
+      "second_half": 10
+    },
+    "corners": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "tackles_won": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 213,
+      "first_half": 113,
+      "second_half": 100
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 12,
+      "first_half": 6,
+      "second_half": 6
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "shots_on_target": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 30,
+      "first_half": 29,
+      "second_half": 32
+    },
+    "saves": {
+      "total": 10,
+      "first_half": 3,
+      "second_half": 7
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 47,
+      "first_half": 25,
+      "second_half": 22
+    },
+    "offsides": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 277,
+      "first_half": 148,
+      "second_half": 129
+    },
+    "shots": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "tackles": {
+      "total": 26,
+      "first_half": 12,
+      "second_half": 14
+    },
+    "totalThrows": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 16,
+      "first_half": 9,
+      "second_half": 7
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 12,
+      "team": "away",
+      "player": "N. Thomas",
+      "assist": "E. Rottier",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 53,
+      "team": "away",
+      "player": "S. Sylla",
+      "assist": "N. Thomas",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 62,
+      "team": "home",
+      "player": "A. Ueda",
+      "assist": "O. Targhalline",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 72,
+      "team": "home",
+      "player": "A. Hadj Moussa",
+      "assist": "S. Steijn",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

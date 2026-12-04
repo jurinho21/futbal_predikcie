@@ -1,0 +1,298 @@
+{
+  "oid": "a1muofismak5kgwgic8orz02c",
+  "slug": "https://eredivisie.com/competition/match/ado-den-haag-groningen/",
+  "date": "2026-08-16",
+  "status": "full_time",
+  "attendance": 13459,
+  "referee": "Jeroen Manschot",
+  "home_team": "ADO Den Haag",
+  "away_team": "FC Groningen",
+  "home_score": 1,
+  "away_score": 4,
+  "home": {
+    "passes_accurate": {
+      "total": 398,
+      "first_half": 198,
+      "second_half": 200
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 2,
+      "second_half": 9
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 55,
+      "first_half": 58,
+      "second_half": 52
+    },
+    "saves": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 21,
+      "first_half": 11,
+      "second_half": 10
+    },
+    "passes": {
+      "total": 489,
+      "first_half": 247,
+      "second_half": 242
+    },
+    "shots": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "tackles": {
+      "total": 21,
+      "first_half": 9,
+      "second_half": 12
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 10,
+      "second_half": 8
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 442,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 316,
+      "first_half": 134,
+      "second_half": 182
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 2,
+      "second_half": 9
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "goals": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 14,
+      "first_half": 8,
+      "second_half": 6
+    },
+    "possession": {
+      "total": 44,
+      "first_half": 41,
+      "second_half": 47
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 22,
+      "first_half": 14,
+      "second_half": 8
+    },
+    "offsides": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 405,
+      "first_half": 177,
+      "second_half": 228
+    },
+    "shots": {
+      "total": 17,
+      "first_half": 10,
+      "second_half": 7
+    },
+    "tackles": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "totalThrows": {
+      "total": 23,
+      "first_half": 11,
+      "second_half": 12
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 15,
+      "team": "away",
+      "player": "T. van Bergen",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 30,
+      "team": "away",
+      "player": "B. Willumsson",
+      "assist": "E. Vaessen",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 47,
+      "team": "away",
+      "player": "D. van der Werff",
+      "assist": "T. Land",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 55,
+      "team": "home",
+      "player": "Y. Eduardo",
+      "assist": "F. de Bruin",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 81,
+      "team": "away",
+      "player": "N. Eggens",
+      "assist": "T. van Bergen",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

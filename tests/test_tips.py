@@ -5,7 +5,7 @@ import json
 import pytest
 from pathlib import Path
 
-from nikeliga_tips import save_tips, settle_tips, load_tips, tips_summary, _tip_id
+from model.tips import save_tips, settle_tips, load_tips, tips_summary, _tip_id
 
 
 def _make_tip(**overrides) -> dict:

@@ -1,0 +1,251 @@
+{
+  "oid": "aw6xvukgw850abx8ywfu8dgr8",
+  "slug": "https://eredivisie.com/competition/match/excelsior-go-ahead-eagles/",
+  "date": "2026-11-07",
+  "status": "full_time",
+  "attendance": 4200,
+  "referee": "Jeroen Manschot",
+  "home_team": "Excelsior Rotterdam",
+  "away_team": "Go Ahead Eagles",
+  "home_score": 0,
+  "away_score": 1,
+  "home": {
+    "passes_accurate": {
+      "total": 354,
+      "first_half": 201,
+      "second_half": 153
+    },
+    "shots_blocked": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "fouls": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "fouls_won": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "goalKicks": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 48,
+      "first_half": 45,
+      "second_half": 52
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 23,
+      "first_half": 16,
+      "second_half": 7
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 452,
+      "first_half": 238,
+      "second_half": 214
+    },
+    "shots": {
+      "total": 14,
+      "first_half": 4,
+      "second_half": 10
+    },
+    "tackles": {
+      "total": 20,
+      "first_half": 9,
+      "second_half": 11
+    },
+    "totalThrows": {
+      "total": 31,
+      "first_half": 14,
+      "second_half": 17
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "tackles_won": {
+      "total": 12,
+      "first_half": 4,
+      "second_half": 8
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 395,
+      "first_half": 238,
+      "second_half": 157
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "fouls": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 51,
+      "first_half": 54,
+      "second_half": 47
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 46,
+      "first_half": 13,
+      "second_half": 33
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 491,
+      "first_half": 286,
+      "second_half": 205
+    },
+    "shots": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "tackles": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "totalThrows": {
+      "total": 30,
+      "first_half": 16,
+      "second_half": 14
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 72,
+      "team": "away",
+      "player": "S. Tengstedt",
+      "assist": "M. Suray",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "oid": "allvv7408m6tqdqmgakwfcro4",
+  "slug": "https://eredivisie.com/competition/match/excelsior-groningen/",
+  "date": "2026-10-11",
+  "status": "full_time",
+  "attendance": 4600,
+  "referee": "Richard Wilhelmus Martens",
+  "home_team": "Excelsior Rotterdam",
+  "away_team": "FC Groningen",
+  "home_score": 1,
+  "away_score": 5,
+  "home": {
+    "passes_accurate": {
+      "total": 343,
+      "first_half": 187,
+      "second_half": 156
+    },
+    "shots_blocked": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "goalKicks": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "corners_conceded": {
+      "total": 6,
+      "first_half": 5,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "ownGoals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 48,
+      "first_half": 50,
+      "second_half": 46
+    },
+    "saves": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 20,
+      "first_half": 13,
+      "second_half": 7
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 416,
+      "first_half": 218,
+      "second_half": 198
+    },
+    "shots": {
+      "total": 16,
+      "first_half": 8,
+      "second_half": 8
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "totalThrows": {
+      "total": 24,
+      "first_half": 11,
+      "second_half": 13
+    },
+    "corners": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 364,
+      "first_half": 170,
+      "second_half": 194
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 3,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 6,
+      "first_half": 5,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 11,
+      "first_half": 3,
+      "second_half": 8
+    },
+    "goals": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 51,
+      "first_half": 49,
+      "second_half": 53
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 26,
+      "first_half": 9,
+      "second_half": 17
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 450,
+      "first_half": 208,
+      "second_half": 242
+    },
+    "shots": {
+      "total": 14,
+      "first_half": 8,
+      "second_half": 6
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 3,
+      "second_half": 10
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 10,
+      "second_half": 8
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 6,
+      "first_half": 5,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 11,
+      "first_half": 3,
+      "second_half": 8
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 7,
+      "team": "away",
+      "player": "M. Rente",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 36,
+      "team": "home",
+      "player": "I. Yegoian",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 1
+    },
+    {
+      "minute": 38,
+      "team": "home",
+      "player": "S. van Gassel",
+      "assist": "",
+      "type": "own_goal",
+      "period": 1
+    },
+    {
+      "minute": 64,
+      "team": "away",
+      "player": "T. van Bergen",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 2
+    },
+    {
+      "minute": 67,
+      "team": "away",
+      "player": "B. Willumsson",
+      "assist": "P. Clement",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 95,
+      "team": "away",
+      "player": "M. Rente",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

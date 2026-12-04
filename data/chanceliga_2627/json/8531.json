@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8531-art-tep",
+  "meta": {
+    "home_team": "SK Artis Brno",
+    "away_team": "FK Teplice",
+    "round": "26. kolo, Základní část | sobota 20/03/2027 | ShipEx Aréna",
+    "stadium": "ShipEx Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 22,
+        "away": 26
+      },
+      "góly_proti": {
+        "home": 30,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 181,
+        "away": 238
+      },
+      "úspěšnost_přihrávek": {
+        "home": 77.5,
+        "away": 79
+      },
+      "possession": {
+        "home": 44.8,
+        "away": 45.5
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8531
+}

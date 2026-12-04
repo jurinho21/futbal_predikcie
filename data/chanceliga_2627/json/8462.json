@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8462-lib-zbr",
+  "meta": {
+    "home_team": "FC Slovan Liberec",
+    "away_team": "FC Zbrojovka Brno",
+    "round": "17. kolo, Základní část | sobota 05/12/2026, 15:00 | Stadión U Nisy |",
+    "date": "05/12/2026 15:00",
+    "stadium": "Stadión U Nisy"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 12,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 274,
+        "away": 168
+      },
+      "úspěšnost_přihrávek": {
+        "home": 74.3,
+        "away": 74.9
+      },
+      "possession": {
+        "home": 45.3,
+        "away": 43.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8462
+}

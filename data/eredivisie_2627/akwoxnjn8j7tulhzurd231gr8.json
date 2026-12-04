@@ -1,0 +1,261 @@
+{
+  "oid": "akwoxnjn8j7tulhzurd231gr8",
+  "slug": "https://eredivisie.com/competition/match/pec-zwolle-cambuur/",
+  "date": "2026-10-11",
+  "status": "full_time",
+  "attendance": 13784,
+  "referee": "Sander van der Eijk",
+  "home_team": "PEC Zwolle",
+  "away_team": "SC Cambuur",
+  "home_score": 0,
+  "away_score": 1,
+  "home": {
+    "passes_accurate": {
+      "total": 260,
+      "first_half": 151,
+      "second_half": 109
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 16,
+      "first_half": 9,
+      "second_half": 7
+    },
+    "fouls_won": {
+      "total": 14,
+      "first_half": 6,
+      "second_half": 8
+    },
+    "goalKicks": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 6,
+      "first_half": 5,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 45,
+      "first_half": 46,
+      "second_half": 44
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 26,
+      "first_half": 12,
+      "second_half": 14
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 356,
+      "first_half": 199,
+      "second_half": 157
+    },
+    "shots": {
+      "total": 14,
+      "first_half": 8,
+      "second_half": 6
+    },
+    "tackles": {
+      "total": 27,
+      "first_half": 14,
+      "second_half": 13
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 9,
+      "second_half": 9
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 17,
+      "first_half": 8,
+      "second_half": 9
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 344,
+      "first_half": 180,
+      "second_half": 164
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 15,
+      "first_half": 7,
+      "second_half": 8
+    },
+    "fouls_won": {
+      "total": 15,
+      "first_half": 9,
+      "second_half": 6
+    },
+    "goalKicks": {
+      "total": 7,
+      "first_half": 5,
+      "second_half": 2
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "possession": {
+      "total": 54,
+      "first_half": 53,
+      "second_half": 56
+    },
+    "saves": {
+      "total": 6,
+      "first_half": 5,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 16,
+      "first_half": 6,
+      "second_half": 10
+    },
+    "offsides": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 432,
+      "first_half": 226,
+      "second_half": 206
+    },
+    "shots": {
+      "total": 13,
+      "first_half": 2,
+      "second_half": 11
+    },
+    "tackles": {
+      "total": 18,
+      "first_half": 8,
+      "second_half": 10
+    },
+    "totalThrows": {
+      "total": 14,
+      "first_half": 8,
+      "second_half": 6
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 14,
+      "first_half": 6,
+      "second_half": 8
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 83,
+      "team": "away",
+      "player": "N. Binder",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

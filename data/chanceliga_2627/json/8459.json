@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8459-fcb-hkr",
+  "meta": {
+    "home_team": "FC Baník Ostrava",
+    "away_team": "FC Hradec Králové",
+    "round": "17. kolo, Základní část | neděle 06/12/2026, 18:00 | Městský stadion Ostrava |",
+    "date": "06/12/2026 18:00",
+    "stadium": "Městský stadion Ostrava"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 14,
+        "away": 20
+      },
+      "góly_proti": {
+        "home": 31,
+        "away": 24
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 212,
+        "away": 211
+      },
+      "úspěšnost_přihrávek": {
+        "home": 79.3,
+        "away": 82.7
+      },
+      "possession": {
+        "home": 49.6,
+        "away": 51
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8459
+}

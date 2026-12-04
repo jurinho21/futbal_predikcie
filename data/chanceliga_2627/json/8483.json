@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8483-hkr-lib",
+  "meta": {
+    "home_team": "FC Hradec Králové",
+    "away_team": "FC Slovan Liberec",
+    "round": "20. kolo, Základní část | sobota 06/02/2027 | FINEP Arena",
+    "stadium": "FINEP Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 20,
+        "away": 24
+      },
+      "góly_proti": {
+        "home": 24,
+        "away": 12
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 211,
+        "away": 274
+      },
+      "úspěšnost_přihrávek": {
+        "home": 82.7,
+        "away": 74.3
+      },
+      "possession": {
+        "home": 51,
+        "away": 45.3
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8483
+}

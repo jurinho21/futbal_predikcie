@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8537-lib-fkp",
+  "meta": {
+    "home_team": "FC Slovan Liberec",
+    "away_team": "FK Pardubice",
+    "round": "27. kolo, Základní část | sobota 03/04/2027 | Stadión U Nisy",
+    "stadium": "Stadión U Nisy"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 20
+      },
+      "góly_proti": {
+        "home": 12,
+        "away": 22
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 274,
+        "away": 224
+      },
+      "úspěšnost_přihrávek": {
+        "home": 74.3,
+        "away": 79.3
+      },
+      "possession": {
+        "home": 45.3,
+        "away": 46.7
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8537
+}

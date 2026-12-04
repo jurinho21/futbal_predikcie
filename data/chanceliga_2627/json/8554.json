@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8554-sks-sig",
+  "meta": {
+    "home_team": "SK Slavia Praha",
+    "away_team": "SK Sigma Olomouc",
+    "round": "29. kolo, Základní část | sobota 17/04/2027 | Fortuna Arena",
+    "stadium": "Fortuna Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 41,
+        "away": 24
+      },
+      "góly_proti": {
+        "home": 10,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 310,
+        "away": 196
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.3,
+        "away": 84.4
+      },
+      "possession": {
+        "home": 57.3,
+        "away": 53.6
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8554
+}

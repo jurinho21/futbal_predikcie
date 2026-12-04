@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8538-tep-fcs",
+  "meta": {
+    "home_team": "FK Teplice",
+    "away_team": "1.FC Slovácko",
+    "round": "27. kolo, Základní část | sobota 03/04/2027 | AGC Aréna Na Stínadlech",
+    "stadium": "AGC Aréna Na Stínadlech"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 26,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 32
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 238,
+        "away": 220
+      },
+      "úspěšnost_přihrávek": {
+        "home": 79,
+        "away": 84.1
+      },
+      "possession": {
+        "home": 45.5,
+        "away": 53.4
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8538
+}

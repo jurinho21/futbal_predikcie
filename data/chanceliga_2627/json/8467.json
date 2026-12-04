@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8467-art-fcb",
+  "meta": {
+    "home_team": "SK Artis Brno",
+    "away_team": "FC Baník Ostrava",
+    "round": "18. kolo, Základní část | sobota 12/12/2026, 15:00 | ShipEx Aréna |",
+    "date": "12/12/2026 15:00",
+    "stadium": "ShipEx Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 22,
+        "away": 14
+      },
+      "góly_proti": {
+        "home": 30,
+        "away": 31
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 181,
+        "away": 212
+      },
+      "úspěšnost_přihrávek": {
+        "home": 77.5,
+        "away": 79.3
+      },
+      "possession": {
+        "home": 44.8,
+        "away": 49.6
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8467
+}

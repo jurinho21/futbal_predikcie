@@ -1,0 +1,34 @@
+tip_id,recorded_at,match_id,home_team,away_team,match_date,market,bet_type,line,direction,model_prob,model_odds,bm_odds,edge,stake,status,actual_value,profit,recommendation,flag,other_odds,closing_odds,closing_other_odds,book,model_version,closing_at,rules_version
+ea59489f8351,2026-12-04 02:00,I1_20261204_BOLOGNA_ROMA,Bologna,Roma,2026-12-04 20:45,shots_on_target,home,4.5,O,0.4624,2.16,2.9,0.341,1.0,pending,,,recommend,veľký edge,U=1.35,2.9,U=1.35,Fortuna,e824545,2026-12-04 10:47,15b56cd
+4fd9f6349c46,2026-12-04 02:00,I1_20261204_BOLOGNA_ROMA,Bologna,Roma,2026-12-04 20:45,fouls,home,10.5,U,0.5004,2.0,2.45,0.226,1.0,pending,,,recommend,,O=1.45,2.35,O=1.5,Fortuna,e824545,2026-12-04 10:47,15b56cd
+bbd15d3fba94,2026-12-04 02:21,I1_20261204_BOLOGNA_ROMA,Bologna,Roma,2026-12-04 20:45,fouls,1x2,0,2,0.5843,1.71,1.95,0.1394,1.0,pending,,,recommend,,1=1.95;X=11.0,1.95,1=1.95;X=11.0,Fortuna,e824545,2026-12-04 10:47,15b56cd
+7d858964d36e,2026-12-04 02:00,I1_20261205_FROSINON_INTER,Frosinone,Inter,2026-12-05 18:00,corners,total,13.5,O,0.3251,3.08,4.32,0.4044,1.0,pending,,,watch,podozrivý edge,U=1.19,,,Tipsport,e824545,,15b56cd
+d06e8a7852e2,2026-12-04 02:00,I1_20261204_BOLOGNA_ROMA,Bologna,Roma,2026-12-04 20:45,shots_on_target,home,5.5,O,0.2922,3.42,4.75,0.388,1.0,pending,,,watch,veľký edge,U=1.14,4.75,U=1.14,Fortuna,e824545,2026-12-04 10:47,15b56cd
+4692d26d76db,2026-12-04 02:00,I1_20261206_MILAN_PARMA,Milan,Parma,2026-12-06 20:45,corners,home,5.5,U,0.5305,1.89,2.48,0.3156,1.0,pending,,,watch,podozrivý edge,O=1.47,,,Tipsport,e824545,,15b56cd
+2b85d7efa9f8,2026-12-04 02:21,I1_20261204_BOLOGNA_ROMA,Bologna,Roma,2026-12-04 20:45,shots_on_target,1x2,0,1,0.4139,2.42,3.1,0.2831,1.0,pending,,,watch,,X=8.5;2=1.52,3.1,X=8.5;2=1.52,Fortuna,e824545,2026-12-04 10:47,15b56cd
+c8c7fa73ffe7,2026-12-04 02:00,I1_20261205_NAPOLI_LECCE,Napoli,Lecce,2026-12-05 20:45,corners,home,5.5,U,0.4812,2.08,2.55,0.2271,1.0,pending,,,watch,,O=1.45,,,Tipsport,e824545,,15b56cd
+24d80f398b45,2026-12-04 10:57,I1_20261205_FROSINON_INTER,Frosinone,Inter,2026-12-05 18:00,shots_on_target,home,5.5,O,0.4789,2.09,2.75,0.317,1.0,pending,,,recommend,veľký edge,U=1.38,,,Fortuna,e824545,,15b56cd
+abb9902ad851,2026-12-04 10:57,I1_20261205_MONZA_COMO,Monza,Como,2026-12-05 15:00,fouls,total,18.5,U,0.4328,2.31,2.8,0.2118,1.0,pending,,,recommend,,O=1.38,,,Fortuna,e824545,,15b56cd
+748c9cd8bef6,2026-12-04 10:57,I1_20261205_MONZA_COMO,Monza,Como,2026-12-05 15:00,shots_on_target,home,4.5,O,0.3567,2.8,3.1,0.1058,1.0,pending,,,recommend,,U=1.3,,,Fortuna,e824545,,15b56cd
+fc44393a8635,2026-12-04 10:57,I1_20261205_FROSINON_INTER,Frosinone,Inter,2026-12-05 18:00,shots_on_target,home,6.5,O,0.3212,3.11,4.25,0.3651,1.0,pending,,,watch,veľký edge,U=1.17,,,Fortuna,e824545,,15b56cd
+a5d60e58b431,2026-12-04 10:57,I1_20261205_NAPOLI_LECCE,Napoli,Lecce,2026-12-05 20:45,fouls,1x2,0,1,0.3498,2.86,3.9,0.3642,1.0,pending,,,watch,veľký edge,X=13.0;2=1.3,,,Fortuna,e824545,,15b56cd
+29dcdc4cafc0,2026-12-04 10:57,I1_20261205_FROSINON_INTER,Frosinone,Inter,2026-12-05 18:00,fouls,1x2,0,2,0.4205,2.38,3.2,0.3456,1.0,pending,,,watch,veľký edge,1=1.4;X=12.0,,,Fortuna,e824545,,15b56cd
+a2ac1b1b85be,2026-12-04 10:57,I1_20261205_MONZA_COMO,Monza,Como,2026-12-05 15:00,yellow_cards,1x2,0,2,0.3603,2.78,3.7,0.3331,1.0,pending,,,watch,veľký edge,1=1.72;X=3.9,,,Fortuna,e824545,,15b56cd
+eff66a438dbe,2026-12-04 10:57,I1_20261205_FROSINON_INTER,Frosinone,Inter,2026-12-05 18:00,shots_on_target,1x2,0,1,0.3491,2.86,3.7,0.2917,1.0,pending,,,watch,,X=10.0;2=1.35,,,Fortuna,e824545,,15b56cd
+fd96b554e57f,2026-12-04 10:57,I1_20261205_MONZA_COMO,Monza,Como,2026-12-05 15:00,yellow_cards,away,1.5,O,0.5074,1.97,2.4,0.2178,1.0,pending,,,watch,,U=1.5,,,Fortuna,e824545,,15b56cd
+ea2899a84553,2026-12-04 10:57,I1_20261205_FROSINON_INTER,Frosinone,Inter,2026-12-05 18:00,fouls,home,11.5,U,0.5781,1.73,2.1,0.214,1.0,pending,,,watch,,O=1.62,,,Fortuna,e824545,,15b56cd
+e47d131d7c5e,2026-12-04 10:57,I1_20261205_MONZA_COMO,Monza,Como,2026-12-05 15:00,fouls,1x2,0,2,0.3397,2.94,3.5,0.1889,1.0,pending,,,watch,,1=1.35;X=12.0,,,Fortuna,e824545,,15b56cd
+e41843a57843,2026-12-04 10:57,I1_20261205_NAPOLI_LECCE,Napoli,Lecce,2026-12-05 20:45,fouls,away,10.5,U,0.4748,2.11,2.5,0.187,1.0,pending,,,watch,,O=1.45,,,Fortuna,e824545,,15b56cd
+a0bc1749f940,2026-12-04 10:57,I1_20261205_MONZA_COMO,Monza,Como,2026-12-05 15:00,yellow_cards,1x2,0,X,0.2919,3.43,3.9,0.1384,1.0,pending,,,watch,,1=1.72;2=3.7,,,Fortuna,e824545,,15b56cd
+b301240eb227,2026-12-04 11:34,I1_20261206_MILAN_PARMA,Milan,Parma,2026-12-06 20:45,shots_on_target,away,2.5,O,0.5702,1.75,2.15,0.2259,1.0,pending,,,recommend,,U=1.62,,,Fortuna,e824545,,15b56cd
+b10973e47365,2026-12-04 11:34,I1_20261207_FIORENTI_CAGLIARI,Fiorentina,Cagliari,2026-12-07 20:45,shots_on_target,away,4.5,O,0.3562,2.81,3.1,0.1042,1.0,pending,,,recommend,,U=1.3,,,Fortuna,e824545,,15b56cd
+bc7e76280fba,2026-12-04 11:34,I1_20261206_JUVENTUS_UDINESE,Juventus,Udinese,2026-12-06 18:00,fouls,total,19.5,U,0.4955,2.02,2.9,0.4369,1.0,pending,,,recommend,veľký edge,O=1.35,,,Fortuna,e824545,,15b56cd
+8cb1aff61fa2,2026-12-04 11:34,I1_20261206_MILAN_PARMA,Milan,Parma,2026-12-06 20:45,yellow_cards,1x2,0,1,0.2975,3.36,4.5,0.3387,1.0,pending,,,watch,veľký edge,X=3.7;2=1.62,,,Fortuna,e824545,,15b56cd
+70e426b46f02,2026-12-04 11:34,I1_20261206_GENOA_TORINO,Genoa,Torino,2026-12-06 12:30,yellow_cards,away,2.5,O,0.4178,2.39,3.2,0.337,1.0,pending,,,watch,podozrivý edge,U=1.3,,,Fortuna,e824545,,15b56cd
+9f51a67603e4,2026-12-04 11:34,I1_20261206_MILAN_PARMA,Milan,Parma,2026-12-06 20:45,shots_on_target,away,3.5,O,0.3476,2.88,3.7,0.2861,1.0,pending,,,watch,,U=1.23,,,Fortuna,e824545,,15b56cd
+30d4210cf70e,2026-12-04 11:34,I1_20261206_LAZIO_ATALANTA,Lazio,Atalanta,2026-12-06 15:00,fouls,total,18.5,U,0.4227,2.37,3.0,0.2681,1.0,pending,,,watch,,O=1.32,,,Fortuna,e824545,,15b56cd
+24fc02ac93d6,2026-12-04 11:34,I1_20261206_MILAN_PARMA,Milan,Parma,2026-12-06 20:45,yellow_cards,1x2,0,X,0.3227,3.1,3.7,0.194,1.0,pending,,,watch,,1=4.5;2=1.62,,,Fortuna,e824545,,15b56cd
+6edb8e7a0fb7,2026-12-04 11:34,I1_20261206_MILAN_PARMA,Milan,Parma,2026-12-06 20:45,yellow_cards,away,1.5,U,0.5661,1.77,2.05,0.1605,1.0,pending,,,watch,,O=1.68,,,Fortuna,e824545,,15b56cd
+fae0f72ecf18,2026-12-04 11:34,I1_20261206_GENOA_TORINO,Genoa,Torino,2026-12-06 12:30,fouls,total,24.5,O,0.4069,2.46,2.85,0.1597,1.0,pending,,,watch,,U=1.38,,,Fortuna,e824545,,15b56cd
+cccd03a93fbc,2026-12-04 11:34,I1_20261207_VENEZIA_SASSUOLO,Venezia,Sassuolo,2026-12-07 18:30,shots_on_target,total,11.5,O,0.3044,3.29,3.7,0.1263,1.0,pending,,,watch,,U=1.22,,,Fortuna,e824545,,15b56cd
+ee312d72634a,2026-12-04 11:34,I1_20261206_LAZIO_ATALANTA,Lazio,Atalanta,2026-12-06 15:00,yellow_cards,1x2,0,X,0.2872,3.48,3.9,0.1201,1.0,pending,,,watch,,1=3.2;2=1.85,,,Fortuna,e824545,,15b56cd

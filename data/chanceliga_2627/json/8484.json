@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8484-fcz-zbr",
+  "meta": {
+    "home_team": "FC Zlín",
+    "away_team": "FC Zbrojovka Brno",
+    "round": "20. kolo, Základní část | sobota 06/02/2027 | Letná",
+    "stadium": "Letná"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 11,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 31,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 173,
+        "away": 168
+      },
+      "úspěšnost_přihrávek": {
+        "home": 71.6,
+        "away": 74.9
+      },
+      "possession": {
+        "home": 39.2,
+        "away": 43.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8484
+}

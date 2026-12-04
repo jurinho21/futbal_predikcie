@@ -1,0 +1,926 @@
+[
+  {
+    "id": 2899,
+    "url": "https://www.nikeliga.sk/zapas/2899-dbb-ruz",
+    "stage": 1,
+    "date": "",
+    "finished": true
+  },
+  {
+    "id": 2900,
+    "url": "https://www.nikeliga.sk/zapas/2900-pod-dac",
+    "stage": 1,
+    "date": "",
+    "finished": true
+  },
+  {
+    "id": 2902,
+    "url": "https://www.nikeliga.sk/zapas/2902-kfc-msk",
+    "stage": 1,
+    "date": "",
+    "finished": true
+  },
+  {
+    "id": 2903,
+    "url": "https://www.nikeliga.sk/zapas/2903-slo-kos",
+    "stage": 1,
+    "date": "",
+    "finished": true
+  },
+  {
+    "id": 2901,
+    "url": "https://www.nikeliga.sk/zapas/2901-ska-mic",
+    "stage": 1,
+    "date": "",
+    "finished": true
+  },
+  {
+    "id": 2898,
+    "url": "https://www.nikeliga.sk/zapas/2898-spa-tre",
+    "stage": 1,
+    "date": "",
+    "finished": true
+  },
+  {
+    "id": 2904,
+    "url": "https://www.nikeliga.sk/zapas/2904-kfc-dbb",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2905,
+    "url": "https://www.nikeliga.sk/zapas/2905-mic-slo",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2906,
+    "url": "https://www.nikeliga.sk/zapas/2906-ruz-tre",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2908,
+    "url": "https://www.nikeliga.sk/zapas/2908-msk-spa",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2909,
+    "url": "https://www.nikeliga.sk/zapas/2909-dac-ska",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2907,
+    "url": "https://www.nikeliga.sk/zapas/2907-kos-pod",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2910,
+    "url": "https://www.nikeliga.sk/zapas/2910-tre-mic",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2912,
+    "url": "https://www.nikeliga.sk/zapas/2912-spa-ruz",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2913,
+    "url": "https://www.nikeliga.sk/zapas/2913-ska-kfc",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2911,
+    "url": "https://www.nikeliga.sk/zapas/2911-pod-msk",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2915,
+    "url": "https://www.nikeliga.sk/zapas/2915-dbb-kos",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2914,
+    "url": "https://www.nikeliga.sk/zapas/2914-slo-dac",
+    "stage": 1,
+    "date": "",
+    "finished": false
+  },
+  {
+    "id": 2810,
+    "url": "https://www.nikeliga.sk/zapas/2810-tre-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2811,
+    "url": "https://www.nikeliga.sk/zapas/2811-spa-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2809,
+    "url": "https://www.nikeliga.sk/zapas/2809-pod-mic",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2813,
+    "url": "https://www.nikeliga.sk/zapas/2813-ruz-dac",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2812,
+    "url": "https://www.nikeliga.sk/zapas/2812-msk-kos",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2808,
+    "url": "https://www.nikeliga.sk/zapas/2808-dbb-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2814,
+    "url": "https://www.nikeliga.sk/zapas/2814-slo-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2816,
+    "url": "https://www.nikeliga.sk/zapas/2816-ska-ruz",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2815,
+    "url": "https://www.nikeliga.sk/zapas/2815-kos-tre",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2817,
+    "url": "https://www.nikeliga.sk/zapas/2817-mic-msk",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2819,
+    "url": "https://www.nikeliga.sk/zapas/2819-dac-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2818,
+    "url": "https://www.nikeliga.sk/zapas/2818-kfc-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2825,
+    "url": "https://www.nikeliga.sk/zapas/2825-ruz-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2820,
+    "url": "https://www.nikeliga.sk/zapas/2820-mic-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2822,
+    "url": "https://www.nikeliga.sk/zapas/2822-spa-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2823,
+    "url": "https://www.nikeliga.sk/zapas/2823-msk-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2821,
+    "url": "https://www.nikeliga.sk/zapas/2821-tre-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2824,
+    "url": "https://www.nikeliga.sk/zapas/2824-kos-dac",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2826,
+    "url": "https://www.nikeliga.sk/zapas/2826-slo-ruz",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2829,
+    "url": "https://www.nikeliga.sk/zapas/2829-dbb-msk",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2831,
+    "url": "https://www.nikeliga.sk/zapas/2831-ska-kos",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2830,
+    "url": "https://www.nikeliga.sk/zapas/2830-pod-tre",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2828,
+    "url": "https://www.nikeliga.sk/zapas/2828-spa-mic",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2827,
+    "url": "https://www.nikeliga.sk/zapas/2827-kfc-dac",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2833,
+    "url": "https://www.nikeliga.sk/zapas/2833-ruz-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2834,
+    "url": "https://www.nikeliga.sk/zapas/2834-dac-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2835,
+    "url": "https://www.nikeliga.sk/zapas/2835-mic-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2837,
+    "url": "https://www.nikeliga.sk/zapas/2837-kos-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2832,
+    "url": "https://www.nikeliga.sk/zapas/2832-tre-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2836,
+    "url": "https://www.nikeliga.sk/zapas/2836-msk-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2841,
+    "url": "https://www.nikeliga.sk/zapas/2841-pod-kos",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2840,
+    "url": "https://www.nikeliga.sk/zapas/2840-tre-ruz",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2838,
+    "url": "https://www.nikeliga.sk/zapas/2838-dbb-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2843,
+    "url": "https://www.nikeliga.sk/zapas/2843-ska-dac",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2839,
+    "url": "https://www.nikeliga.sk/zapas/2839-slo-mic",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2842,
+    "url": "https://www.nikeliga.sk/zapas/2842-spa-msk",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2844,
+    "url": "https://www.nikeliga.sk/zapas/2844-mic-tre",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2845,
+    "url": "https://www.nikeliga.sk/zapas/2845-msk-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2847,
+    "url": "https://www.nikeliga.sk/zapas/2847-kfc-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2848,
+    "url": "https://www.nikeliga.sk/zapas/2848-dac-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2849,
+    "url": "https://www.nikeliga.sk/zapas/2849-kos-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2846,
+    "url": "https://www.nikeliga.sk/zapas/2846-ruz-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2851,
+    "url": "https://www.nikeliga.sk/zapas/2851-tre-dac",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2852,
+    "url": "https://www.nikeliga.sk/zapas/2852-ruz-mic",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2853,
+    "url": "https://www.nikeliga.sk/zapas/2853-dbb-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2855,
+    "url": "https://www.nikeliga.sk/zapas/2855-spa-kos",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2850,
+    "url": "https://www.nikeliga.sk/zapas/2850-pod-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2854,
+    "url": "https://www.nikeliga.sk/zapas/2854-slo-msk",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2859,
+    "url": "https://www.nikeliga.sk/zapas/2859-mic-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2856,
+    "url": "https://www.nikeliga.sk/zapas/2856-msk-tre",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2857,
+    "url": "https://www.nikeliga.sk/zapas/2857-kos-ruz",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2860,
+    "url": "https://www.nikeliga.sk/zapas/2860-kfc-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2861,
+    "url": "https://www.nikeliga.sk/zapas/2861-ska-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2858,
+    "url": "https://www.nikeliga.sk/zapas/2858-dac-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2862,
+    "url": "https://www.nikeliga.sk/zapas/2862-tre-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2865,
+    "url": "https://www.nikeliga.sk/zapas/2865-ska-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2866,
+    "url": "https://www.nikeliga.sk/zapas/2866-kos-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2864,
+    "url": "https://www.nikeliga.sk/zapas/2864-mic-dac",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2863,
+    "url": "https://www.nikeliga.sk/zapas/2863-ruz-msk",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2867,
+    "url": "https://www.nikeliga.sk/zapas/2867-pod-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2870,
+    "url": "https://www.nikeliga.sk/zapas/2870-ska-tre",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2871,
+    "url": "https://www.nikeliga.sk/zapas/2871-kfc-ruz",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2869,
+    "url": "https://www.nikeliga.sk/zapas/2869-spa-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2868,
+    "url": "https://www.nikeliga.sk/zapas/2868-mic-kos",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2873,
+    "url": "https://www.nikeliga.sk/zapas/2873-dbb-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2872,
+    "url": "https://www.nikeliga.sk/zapas/2872-msk-dac",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2874,
+    "url": "https://www.nikeliga.sk/zapas/2874-slo-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2875,
+    "url": "https://www.nikeliga.sk/zapas/2875-mic-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2877,
+    "url": "https://www.nikeliga.sk/zapas/2877-ska-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2879,
+    "url": "https://www.nikeliga.sk/zapas/2879-dac-ruz",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2876,
+    "url": "https://www.nikeliga.sk/zapas/2876-kfc-tre",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2878,
+    "url": "https://www.nikeliga.sk/zapas/2878-kos-msk",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2882,
+    "url": "https://www.nikeliga.sk/zapas/2882-tre-kos",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2883,
+    "url": "https://www.nikeliga.sk/zapas/2883-msk-mic",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2881,
+    "url": "https://www.nikeliga.sk/zapas/2881-spa-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2880,
+    "url": "https://www.nikeliga.sk/zapas/2880-pod-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2884,
+    "url": "https://www.nikeliga.sk/zapas/2884-ruz-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2885,
+    "url": "https://www.nikeliga.sk/zapas/2885-dbb-dac",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2887,
+    "url": "https://www.nikeliga.sk/zapas/2887-slo-tre",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2888,
+    "url": "https://www.nikeliga.sk/zapas/2888-dbb-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2889,
+    "url": "https://www.nikeliga.sk/zapas/2889-ska-msk",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2890,
+    "url": "https://www.nikeliga.sk/zapas/2890-dac-kos",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2891,
+    "url": "https://www.nikeliga.sk/zapas/2891-pod-ruz",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2886,
+    "url": "https://www.nikeliga.sk/zapas/2886-kfc-mic",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2892,
+    "url": "https://www.nikeliga.sk/zapas/2892-ruz-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2895,
+    "url": "https://www.nikeliga.sk/zapas/2895-msk-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2896,
+    "url": "https://www.nikeliga.sk/zapas/2896-tre-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2894,
+    "url": "https://www.nikeliga.sk/zapas/2894-mic-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2897,
+    "url": "https://www.nikeliga.sk/zapas/2897-kos-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2893,
+    "url": "https://www.nikeliga.sk/zapas/2893-dac-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": true
+  },
+  {
+    "id": 2916,
+    "url": "https://www.nikeliga.sk/zapas/2916-kfc-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2920,
+    "url": "https://www.nikeliga.sk/zapas/2920-msk-slo",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2917,
+    "url": "https://www.nikeliga.sk/zapas/2917-dac-tre",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2921,
+    "url": "https://www.nikeliga.sk/zapas/2921-kos-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2918,
+    "url": "https://www.nikeliga.sk/zapas/2918-mic-ruz",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2919,
+    "url": "https://www.nikeliga.sk/zapas/2919-ska-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2924,
+    "url": "https://www.nikeliga.sk/zapas/2924-spa-dac",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2925,
+    "url": "https://www.nikeliga.sk/zapas/2925-dbb-mic",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2926,
+    "url": "https://www.nikeliga.sk/zapas/2926-slo-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2927,
+    "url": "https://www.nikeliga.sk/zapas/2927-pod-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2922,
+    "url": "https://www.nikeliga.sk/zapas/2922-tre-msk",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2923,
+    "url": "https://www.nikeliga.sk/zapas/2923-ruz-kos",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2932,
+    "url": "https://www.nikeliga.sk/zapas/2932-kfc-kos",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2933,
+    "url": "https://www.nikeliga.sk/zapas/2933-spa-pod",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2928,
+    "url": "https://www.nikeliga.sk/zapas/2928-dbb-tre",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2929,
+    "url": "https://www.nikeliga.sk/zapas/2929-msk-ruz",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2930,
+    "url": "https://www.nikeliga.sk/zapas/2930-dac-mic",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2931,
+    "url": "https://www.nikeliga.sk/zapas/2931-slo-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2939,
+    "url": "https://www.nikeliga.sk/zapas/2939-pod-dbb",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2934,
+    "url": "https://www.nikeliga.sk/zapas/2934-kos-mic",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2935,
+    "url": "https://www.nikeliga.sk/zapas/2935-slo-spa",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2936,
+    "url": "https://www.nikeliga.sk/zapas/2936-tre-ska",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2937,
+    "url": "https://www.nikeliga.sk/zapas/2937-ruz-kfc",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  },
+  {
+    "id": 2938,
+    "url": "https://www.nikeliga.sk/zapas/2938-dac-msk",
+    "stage": 1,
+    "date": "so 25.07.202625.07.",
+    "finished": false
+  }
+]

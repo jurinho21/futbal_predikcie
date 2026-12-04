@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8492-acs-hkr",
+  "meta": {
+    "home_team": "AC Sparta Praha",
+    "away_team": "FC Hradec Králové",
+    "round": "21. kolo, Základní část | sobota 13/02/2027 | epet ARENA",
+    "stadium": "epet ARENA"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 30,
+        "away": 20
+      },
+      "góly_proti": {
+        "home": 17,
+        "away": 24
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 262,
+        "away": 211
+      },
+      "úspěšnost_přihrávek": {
+        "home": 86.8,
+        "away": 82.7
+      },
+      "possession": {
+        "home": 61.9,
+        "away": 51
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8492
+}

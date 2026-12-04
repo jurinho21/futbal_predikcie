@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8470-hkr-zbr",
+  "meta": {
+    "home_team": "FC Hradec Králové",
+    "away_team": "FC Zbrojovka Brno",
+    "round": "18. kolo, Základní část | sobota 12/12/2026, 18:00 | FINEP Arena |",
+    "date": "12/12/2026 18:00",
+    "stadium": "FINEP Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 20,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 24,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 211,
+        "away": 168
+      },
+      "úspěšnost_přihrávek": {
+        "home": 82.7,
+        "away": 74.9
+      },
+      "possession": {
+        "home": 51,
+        "away": 43.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8470
+}

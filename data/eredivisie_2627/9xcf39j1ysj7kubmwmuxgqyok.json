@@ -1,0 +1,270 @@
+{
+  "oid": "9xcf39j1ysj7kubmwmuxgqyok",
+  "slug": "https://eredivisie.com/competition/match/psv-fortuna-sittard/",
+  "date": "2026-08-08",
+  "status": "full_time",
+  "attendance": 33400,
+  "referee": "Alex Bos",
+  "home_team": "PSV",
+  "away_team": "Fortuna Sittard",
+  "home_score": 2,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 670,
+      "first_half": 398,
+      "second_half": 272
+    },
+    "shots_blocked": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "fouls_won": {
+      "total": 6,
+      "first_half": 5,
+      "second_half": 1
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "possession": {
+      "total": 75,
+      "first_half": 86,
+      "second_half": 64
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 10,
+      "first_half": 2,
+      "second_half": 8
+    },
+    "passes": {
+      "total": 758,
+      "first_half": 434,
+      "second_half": 324
+    },
+    "shots": {
+      "total": 21,
+      "first_half": 10,
+      "second_half": 11
+    },
+    "tackles": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "totalThrows": {
+      "total": 25,
+      "first_half": 14,
+      "second_half": 11
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 10,
+      "first_half": 7,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 165,
+      "first_half": 39,
+      "second_half": 126
+    },
+    "fouls": {
+      "total": 6,
+      "first_half": 5,
+      "second_half": 1
+    },
+    "fouls_won": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "goalKicks": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 10,
+      "first_half": 7,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 24,
+      "first_half": 13,
+      "second_half": 35
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 50,
+      "first_half": 32,
+      "second_half": 18
+    },
+    "offsides": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 251,
+      "first_half": 69,
+      "second_half": 182
+    },
+    "shots": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "tackles": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "totalThrows": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 532,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 42,
+      "team": "away",
+      "player": "O. Romeny",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 55,
+      "team": "home",
+      "player": "R. Flamingo",
+      "assist": "I. Perišić",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 74,
+      "team": "home",
+      "player": "N. Fernandez",
+      "assist": "A. Pléa",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 92,
+      "team": "away",
+      "player": "É. Michut",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

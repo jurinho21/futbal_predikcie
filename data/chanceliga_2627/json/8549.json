@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8549-mbl-fkj",
+  "meta": {
+    "home_team": "FK Mladá Boleslav",
+    "away_team": "FK Jablonec",
+    "round": "28. kolo, Základní část | sobota 10/04/2027 | Městský stadion",
+    "stadium": "Městský stadion"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 26,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 17,
+        "away": 21
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 197,
+        "away": 240
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.7,
+        "away": 81.8
+      },
+      "possession": {
+        "home": 55.1,
+        "away": 53
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8549
+}

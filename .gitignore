@@ -20,3 +20,10 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+# Vygenerovaná statická stránka (python -m web.build)
+public/
+
+# Lokálne zálohy z upratovania (necommitovať)
+_zalohy/
+data/_legacy/

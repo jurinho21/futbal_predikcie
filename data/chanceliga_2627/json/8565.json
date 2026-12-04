@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8565-boh-tep",
+  "meta": {
+    "home_team": "Bohemians Praha 1905",
+    "away_team": "FK Teplice",
+    "round": "30. kolo, Základní část | sobota 24/04/2027 | Ďolíček",
+    "stadium": "Ďolíček"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 26
+      },
+      "góly_proti": {
+        "home": 18,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 219,
+        "away": 238
+      },
+      "úspěšnost_přihrávek": {
+        "home": 78.6,
+        "away": 79
+      },
+      "possession": {
+        "home": 48.8,
+        "away": 45.5
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8565
+}

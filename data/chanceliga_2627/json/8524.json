@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8524-hkr-sks",
+  "meta": {
+    "home_team": "FC Hradec Králové",
+    "away_team": "SK Slavia Praha",
+    "round": "25. kolo, Základní část | sobota 13/03/2027 | FINEP Arena",
+    "stadium": "FINEP Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 20,
+        "away": 41
+      },
+      "góly_proti": {
+        "home": 24,
+        "away": 10
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 211,
+        "away": 310
+      },
+      "úspěšnost_přihrávek": {
+        "home": 82.7,
+        "away": 81.3
+      },
+      "possession": {
+        "home": 51,
+        "away": 57.3
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8524
+}

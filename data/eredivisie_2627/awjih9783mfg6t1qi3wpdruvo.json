@@ -1,0 +1,324 @@
+{
+  "oid": "awjih9783mfg6t1qi3wpdruvo",
+  "slug": "https://eredivisie.com/competition/match/cambuur-psv/",
+  "date": "2026-11-08",
+  "status": "full_time",
+  "attendance": 14869,
+  "referee": "Sander van der Eijk",
+  "home_team": "SC Cambuur",
+  "away_team": "PSV",
+  "home_score": 2,
+  "away_score": 5,
+  "home": {
+    "passes_accurate": {
+      "total": 234,
+      "first_half": 116,
+      "second_half": 118
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 2,
+      "second_half": 9
+    },
+    "fouls_won": {
+      "total": 17,
+      "first_half": 9,
+      "second_half": 8
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 37,
+      "first_half": 34,
+      "second_half": 41
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 25,
+      "first_half": 12,
+      "second_half": 13
+    },
+    "offsides": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "passes": {
+      "total": 314,
+      "first_half": 158,
+      "second_half": 156
+    },
+    "shots": {
+      "total": 10,
+      "first_half": 3,
+      "second_half": 7
+    },
+    "tackles": {
+      "total": 19,
+      "first_half": 5,
+      "second_half": 14
+    },
+    "totalThrows": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 12,
+      "first_half": 4,
+      "second_half": 8
+    },
+    "formation": {
+      "total": 442,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 433,
+      "first_half": 249,
+      "second_half": 184
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 19,
+      "first_half": 11,
+      "second_half": 8
+    },
+    "fouls_won": {
+      "total": 10,
+      "first_half": 1,
+      "second_half": 9
+    },
+    "assists": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "goals": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 7,
+      "first_half": 5,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 62,
+      "first_half": 65,
+      "second_half": 58
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 14,
+      "first_half": 9,
+      "second_half": 5
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 523,
+      "first_half": 301,
+      "second_half": 222
+    },
+    "shots": {
+      "total": 15,
+      "first_half": 7,
+      "second_half": 8
+    },
+    "tackles": {
+      "total": 14,
+      "first_half": 9,
+      "second_half": 5
+    },
+    "totalThrows": {
+      "total": 23,
+      "first_half": 16,
+      "second_half": 7
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 1,
+      "team": "away",
+      "player": "S. Mijnans",
+      "assist": "E. Bajraktarević",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 15,
+      "team": "away",
+      "player": "S. Mijnans",
+      "assist": "R. van Bommel",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 19,
+      "team": "away",
+      "player": "R. van Bommel",
+      "assist": "E. Bajraktarević",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 41,
+      "team": "home",
+      "player": "N. Souren",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 78,
+      "team": "home",
+      "player": "I. Henstra",
+      "assist": "R. El Arguioui",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 80,
+      "team": "away",
+      "player": "S. Mijnans",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 92,
+      "team": "away",
+      "player": "Ayoni Santos",
+      "assist": "K. Sano",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

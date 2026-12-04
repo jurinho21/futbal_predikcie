@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8466-fkj-boh",
+  "meta": {
+    "home_team": "FK Jablonec",
+    "away_team": "Bohemians Praha 1905",
+    "round": "18. kolo, Základní část | neděle 13/12/2026, 15:00 | Stadion Střelnice |",
+    "date": "13/12/2026 15:00",
+    "stadium": "Stadion Střelnice"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 21,
+        "away": 18
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 240,
+        "away": 219
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.8,
+        "away": 78.6
+      },
+      "possession": {
+        "home": 53,
+        "away": 48.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8466
+}

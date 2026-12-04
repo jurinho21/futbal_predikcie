@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8516-fkp-acs",
+  "meta": {
+    "home_team": "FK Pardubice",
+    "away_team": "AC Sparta Praha",
+    "round": "24. kolo, Základní část | sobota 06/03/2027 | Stadion Arnošta Košťála",
+    "stadium": "Stadion Arnošta Košťála"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 20,
+        "away": 30
+      },
+      "góly_proti": {
+        "home": 22,
+        "away": 17
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 224,
+        "away": 262
+      },
+      "úspěšnost_přihrávek": {
+        "home": 79.3,
+        "away": 86.8
+      },
+      "possession": {
+        "home": 46.7,
+        "away": 61.9
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8516
+}

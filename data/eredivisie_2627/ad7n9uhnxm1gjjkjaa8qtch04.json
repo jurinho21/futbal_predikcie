@@ -1,0 +1,254 @@
+{
+  "oid": "ad7n9uhnxm1gjjkjaa8qtch04",
+  "slug": "https://eredivisie.com/competition/match/go-ahead-eagles-groningen/",
+  "date": "2026-09-12",
+  "status": "full_time",
+  "attendance": 9462,
+  "referee": "Dennis Johan Higler",
+  "home_team": "Go Ahead Eagles",
+  "away_team": "FC Groningen",
+  "home_score": 1,
+  "away_score": 1,
+  "home": {
+    "passes_accurate": {
+      "total": 493,
+      "first_half": 235,
+      "second_half": 258
+    },
+    "shots_blocked": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "corners_taken": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "fouls": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 10,
+      "first_half": 7,
+      "second_half": 3
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_on_target": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 60,
+      "first_half": 57,
+      "second_half": 64
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 13,
+      "first_half": 4,
+      "second_half": 9
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 584,
+      "first_half": 278,
+      "second_half": 306
+    },
+    "shots": {
+      "total": 25,
+      "first_half": 10,
+      "second_half": 15
+    },
+    "tackles": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "totalThrows": {
+      "total": 23,
+      "first_half": 8,
+      "second_half": 15
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "tackles_won": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 302,
+      "first_half": 171,
+      "second_half": 131
+    },
+    "fouls": {
+      "total": 10,
+      "first_half": 7,
+      "second_half": 3
+    },
+    "fouls_won": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 39,
+      "first_half": 42,
+      "second_half": 35
+    },
+    "saves": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 38,
+      "first_half": 12,
+      "second_half": 26
+    },
+    "passes": {
+      "total": 395,
+      "first_half": 214,
+      "second_half": 181
+    },
+    "shots": {
+      "total": 4,
+      "first_half": 4,
+      "second_half": 0
+    },
+    "tackles": {
+      "total": 17,
+      "first_half": 6,
+      "second_half": 11
+    },
+    "totalThrows": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "tackles_won": {
+      "total": 11,
+      "first_half": 4,
+      "second_half": 7
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 32,
+      "team": "away",
+      "player": "B. Willumsson",
+      "assist": "P. Clement",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 82,
+      "team": "home",
+      "player": "S. Tengstedt",
+      "assist": "S. Sigurðarson",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

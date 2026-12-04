@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8474-fcb-fkj",
+  "meta": {
+    "home_team": "FC Baník Ostrava",
+    "away_team": "FK Jablonec",
+    "round": "19. kolo, Základní část | sobota 30/01/2027 | Městský stadion Ostrava",
+    "stadium": "Městský stadion Ostrava"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 14,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 31,
+        "away": 21
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 212,
+        "away": 240
+      },
+      "úspěšnost_přihrávek": {
+        "home": 79.3,
+        "away": 81.8
+      },
+      "possession": {
+        "home": 49.6,
+        "away": 53
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8474
+}

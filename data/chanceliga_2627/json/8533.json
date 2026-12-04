@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8533-fcb-lib",
+  "meta": {
+    "home_team": "FC Baník Ostrava",
+    "away_team": "FC Slovan Liberec",
+    "round": "26. kolo, Základní část | sobota 20/03/2027 | Městský stadion Ostrava",
+    "stadium": "Městský stadion Ostrava"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 14,
+        "away": 24
+      },
+      "góly_proti": {
+        "home": 31,
+        "away": 12
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 212,
+        "away": 274
+      },
+      "úspěšnost_přihrávek": {
+        "home": 79.3,
+        "away": 74.3
+      },
+      "possession": {
+        "home": 49.6,
+        "away": 45.3
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8533
+}

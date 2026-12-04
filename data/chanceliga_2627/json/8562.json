@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8562-fcs-sks",
+  "meta": {
+    "home_team": "1.FC Slovácko",
+    "away_team": "SK Slavia Praha",
+    "round": "30. kolo, Základní část | sobota 24/04/2027 | Městský fotbalový stadion Miroslava Valenty",
+    "stadium": "Městský fotbalový stadion Miroslava Valenty"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 41
+      },
+      "góly_proti": {
+        "home": 32,
+        "away": 10
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 220,
+        "away": 310
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.1,
+        "away": 81.3
+      },
+      "possession": {
+        "home": 53.4,
+        "away": 57.3
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8562
+}

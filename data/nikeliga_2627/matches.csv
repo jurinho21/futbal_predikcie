@@ -1,0 +1,97 @@
+match_id,season,date,round,referee,home_team,away_team,home_score,away_score,home_xg,away_xg,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_corners,away_corners,home_fouls,away_fouls,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,attendance,status
+2808,2026,2026-07-26 19:00,1. kolo,Filip Glova,MFK Dukla Banská Bystrica,ŠK Slovan Bratislava,0,4,0.53,1.78,10,12,2,6,10,2,9,9,0,0,0,0,27.3,72.7,5270,full_time
+2809,2026,2026-07-25 20:30,1. kolo,Peter Kráľovič,FK Železiarne Podbrezová,MFK Zemplín Michalovce,2,0,1.94,0.39,24,9,12,1,12,4,13,10,0,0,0,0,51.6,48.4,747,full_time
+2810,2026,2026-07-25 18:00,1. kolo,Igor Valent,AS Trenčín,KFC Komárno,1,1,0.4,1.81,9,21,2,4,3,9,9,19,0,3,0,0,45.1,54.9,1289,full_time
+2811,2026,2026-07-25 18:00,1. kolo,Peter Ziemba,FC Spartak Trnava,MFK Skalica,1,1,1.41,0.9,16,11,6,4,4,9,15,20,2,3,0,0,59.3,40.7,3967,full_time
+2812,2026,2026-07-26 17:00,1. kolo,Boris Marhefka,MŠK Žilina,FC Košice,4,4,2.25,1.91,21,14,9,6,7,5,4,13,0,2,0,0,59,41,2030,full_time
+2813,2026,2026-07-26 17:00,1. kolo,Matej Choreň,MFK Ružomberok,FC DAC 1904 Dunajská Streda,1,1,1.72,1.34,15,12,3,6,5,5,14,12,4,3,0,0,34.4,65.6,1414,full_time
+2814,2026,2026-08-01 18:00,2. kolo,Lukáš Dzivjak,ŠK Slovan Bratislava,FK Železiarne Podbrezová,3,0,2.95,1.33,23,11,6,0,5,3,9,8,1,1,0,0,66.2,33.8,5457,full_time
+2815,2026,2026-08-01 20:30,2. kolo,Jaroslav Sučka,FC Košice,AS Trenčín,3,3,3.9,1.45,25,12,8,4,10,4,14,11,2,2,0,0,55.5,44.5,3749,full_time
+2816,2026,2026-08-01 18:00,2. kolo,Martin Dohál,MFK Skalica,MFK Ružomberok,2,1,1.52,1.37,12,15,7,4,5,9,10,13,2,3,1,0,55.4,44.6,533,full_time
+2817,2026,2026-08-02 17:00,2. kolo,Erik Gemzický,MFK Zemplín Michalovce,MŠK Žilina,0,1,1.32,0.48,19,10,7,4,6,6,10,14,2,2,0,0,52.5,47.5,2356,full_time
+2818,2026,2026-08-02 19:00,2. kolo,Michal Očenáš,KFC Komárno,FC Spartak Trnava,1,2,1.05,1.76,10,17,7,7,1,9,11,13,2,3,0,0,54.5,45.5,5048,full_time
+2819,2026,2026-08-02 17:00,2. kolo,Marián Ruc,FC DAC 1904 Dunajská Streda,MFK Dukla Banská Bystrica,2,0,2.35,0.6,16,15,6,3,8,4,7,8,1,1,0,0,61.3,38.7,3452,full_time
+2820,2026,2026-08-08 18:00,3. kolo,Matej Choreň,MFK Zemplín Michalovce,KFC Komárno,1,1,0.55,1.15,11,8,4,4,4,7,12,20,3,3,0,1,52,48,1489,full_time
+2821,2026,2026-10-28 18:00,3. kolo,Peter Kráľovič,AS Trenčín,ŠK Slovan Bratislava,0,2,0.22,1.84,4,24,0,5,1,9,14,12,0,0,0,0,39.7,60.3,2742,full_time
+2822,2026,2026-08-08 20:30,3. kolo,Boris Benedik,FC Spartak Trnava,MFK Dukla Banská Bystrica,3,0,4.16,0.64,21,11,10,5,8,2,14,20,1,4,0,1,63,37,4472,full_time
+2823,2026,2026-08-09 17:00,3. kolo,Martin Dohál,MŠK Žilina,MFK Skalica,1,3,2.68,0.76,21,10,6,4,8,2,11,15,0,3,0,0,72.3,27.7,1872,full_time
+2824,2026,2026-10-28 18:00,3. kolo,Filip Malárik,FC Košice,FC DAC 1904 Dunajská Streda,0,1,1.26,1.36,9,20,2,7,2,7,14,7,0,1,0,0,40.1,59.9,3357,full_time
+2825,2026,2026-08-08 18:00,3. kolo,Igor Valent,MFK Ružomberok,FK Železiarne Podbrezová,1,4,0.74,3.1,10,15,2,6,5,5,13,14,1,5,1,0,38.8,61.2,1413,full_time
+2826,2026,2026-08-15 18:00,4. kolo,Filip Glova,ŠK Slovan Bratislava,MFK Ružomberok,5,0,1.95,0.84,17,9,6,3,5,2,13,14,1,0,0,0,74.2,25.8,6476,full_time
+2827,2026,2026-08-16 19:00,4. kolo,Erik Gemzický,KFC Komárno,FC DAC 1904 Dunajská Streda,0,3,1.69,2.29,14,27,4,14,9,6,15,8,4,0,0,0,49.4,50.6,5056,full_time
+2828,2026,2026-08-16 17:00,4. kolo,Lukáš Dzivjak,FC Spartak Trnava,MFK Zemplín Michalovce,2,0,2.44,0.13,18,4,6,2,10,2,11,10,1,4,0,1,55.8,44.2,4922,full_time
+2829,2026,2026-08-15 18:00,4. kolo,Filip Malárik,MFK Dukla Banská Bystrica,MŠK Žilina,3,4,2.55,2.6,19,13,6,7,11,4,6,10,0,3,0,0,44.4,55.6,2572,full_time
+2830,2026,2026-08-15 20:30,4. kolo,Marián Ruc,FK Železiarne Podbrezová,AS Trenčín,2,1,1.93,1.36,19,17,4,6,2,6,23,13,5,2,0,0,43.4,56.6,768,full_time
+2831,2026,2026-08-15 18:00,4. kolo,Peter Ziemba,MFK Skalica,FC Košice,2,4,2.1,0.85,19,15,6,8,9,4,12,11,1,1,0,0,57.6,42.4,865,full_time
+2832,2026,2026-08-23 17:00,5. kolo,Matej Choreň,AS Trenčín,FC Spartak Trnava,0,4,0.8,1.83,13,14,4,6,7,7,13,11,1,1,1,0,61,39,3844,full_time
+2833,2026,2026-08-22 18:00,5. kolo,Ivan Kružliak,MFK Ružomberok,MFK Dukla Banská Bystrica,0,1,2.04,1.01,18,11,5,2,5,5,11,16,2,2,0,1,55.6,44.4,1482,full_time
+2834,2026,2026-08-22 18:00,5. kolo,Peter Ziemba,FC DAC 1904 Dunajská Streda,FK Železiarne Podbrezová,5,0,2.15,0.55,18,12,7,0,7,7,6,12,1,4,0,0,60,40,3788,full_time
+2835,2026,2026-08-22 18:00,5. kolo,Michal Smolák,MFK Zemplín Michalovce,MFK Skalica,2,0,2.19,0.98,18,10,7,0,7,2,11,20,0,1,0,1,63.5,36.5,1328,full_time
+2836,2026,2026-08-23 19:00,5. kolo,Bálint Kišš,MŠK Žilina,KFC Komárno,2,1,1.39,0.88,15,7,5,1,14,4,10,7,3,3,0,0,53.2,46.8,1435,full_time
+2837,2026,2026-08-22 20:30,5. kolo,Peter Kráľovič,FC Košice,ŠK Slovan Bratislava,1,2,1.21,2.34,9,16,4,7,4,8,12,3,0,0,0,0,43.3,56.7,9108,full_time
+2838,2026,2026-08-29 20:30,6. kolo,Marián Ruc,MFK Dukla Banská Bystrica,KFC Komárno,2,2,1.4,2.1,13,14,4,6,2,7,14,18,1,2,0,0,33.3,66.7,2085,full_time
+2839,2026,2026-08-30 17:00,6. kolo,Boris Marhefka,ŠK Slovan Bratislava,MFK Zemplín Michalovce,1,2,1.73,0.38,20,6,3,4,12,2,9,14,1,3,0,0,79.2,20.8,8202,full_time
+2840,2026,2026-08-29 18:00,6. kolo,Filip Malárik,AS Trenčín,MFK Ružomberok,2,1,1.93,1.49,13,13,3,5,4,9,11,12,2,5,0,0,57.1,42.9,1043,full_time
+2841,2026,2026-08-29 18:00,6. kolo,Andrej Chromý,FK Železiarne Podbrezová,FC Košice,2,2,1.58,1.48,17,13,7,8,9,5,13,18,4,3,0,1,57,43,912,full_time
+2842,2026,2026-08-30 19:00,6. kolo,Martin Dohál,FC Spartak Trnava,MŠK Žilina,1,3,1.2,1.3,17,13,5,7,5,1,11,15,4,2,0,0,52.9,47.1,7557,full_time
+2843,2026,2026-08-30 17:00,6. kolo,Jaroslav Sučka,MFK Skalica,FC DAC 1904 Dunajská Streda,1,6,0.88,2.09,8,18,2,10,4,3,15,11,1,1,0,0,41,59,1137,full_time
+2844,2026,2026-09-05 18:00,7. kolo,Peter Ziemba,MFK Zemplín Michalovce,AS Trenčín,3,1,0.8,1.43,12,23,7,3,4,5,11,13,1,0,1,0,35.7,64.3,1827,full_time
+2845,2026,2026-09-05 18:00,7. kolo,Ivan Kružliak,MŠK Žilina,FK Železiarne Podbrezová,3,1,1.59,1.61,14,19,6,10,4,6,11,13,2,4,0,0,52,48,2014,full_time
+2846,2026,2026-09-06 19:00,7. kolo,Boris Benedik,MFK Ružomberok,FC Spartak Trnava,1,1,0.39,1.78,7,23,2,4,4,4,18,12,4,6,0,0,28.3,71.7,1771,full_time
+2847,2026,2026-09-05 18:00,7. kolo,Bálint Kišš,KFC Komárno,MFK Skalica,0,0,2.22,0.61,15,11,5,2,5,5,10,14,0,3,0,0,64.1,35.9,2310,full_time
+2848,2026,2026-09-05 20:30,7. kolo,Lukáš Dzivjak,FC DAC 1904 Dunajská Streda,ŠK Slovan Bratislava,2,0,1.5,0.17,18,8,3,1,1,3,11,13,2,2,0,0,43.5,56.5,8510,full_time
+2849,2026,2026-09-06 17:00,7. kolo,Michal Očenáš,FC Košice,MFK Dukla Banská Bystrica,3,0,2.65,0.54,12,5,7,3,4,4,14,12,0,0,0,0,43.1,56.9,3611,full_time
+2850,2026,2026-09-13 17:00,8. kolo,Michal Smolák,FK Železiarne Podbrezová,KFC Komárno,1,1,2.32,0.58,21,9,6,2,7,4,16,13,3,1,0,1,59.5,40.5,676,full_time
+2851,2026,2026-09-12 18:00,8. kolo,Peter Kráľovič,AS Trenčín,FC DAC 1904 Dunajská Streda,1,4,1.92,2.41,15,12,7,6,7,4,9,9,0,1,0,0,51.4,48.6,1423,full_time
+2852,2026,2026-09-12 18:00,8. kolo,Bálint Kišš,MFK Ružomberok,MFK Zemplín Michalovce,3,0,2.27,0.56,21,12,7,2,5,0,9,15,1,1,0,0,39.5,60.5,1006,full_time
+2853,2026,2026-09-12 18:00,8. kolo,Peter Ziemba,MFK Dukla Banská Bystrica,MFK Skalica,3,2,1.57,0.79,11,8,4,5,4,5,12,15,2,0,0,0,42.2,57.8,1514,full_time
+2854,2026,2026-09-13 19:00,8. kolo,Erik Gemzický,ŠK Slovan Bratislava,MŠK Žilina,3,3,2.28,1.21,28,15,12,7,7,2,11,15,3,3,0,0,63.4,36.6,8601,full_time
+2855,2026,2026-09-12 20:30,8. kolo,Marián Ruc,FC Spartak Trnava,FC Košice,5,2,0.53,1.93,7,20,5,7,1,5,10,10,2,4,0,0,47.7,52.3,5367,full_time
+2856,2026,2026-09-19 18:00,9. kolo,Filip Glova,MŠK Žilina,AS Trenčín,2,1,1.7,0.57,26,4,12,1,8,2,9,7,1,1,0,0,68.2,31.8,2187,full_time
+2857,2026,2026-09-19 18:00,9. kolo,Bálint Kišš,FC Košice,MFK Ružomberok,2,0,2.56,0.65,23,12,5,4,5,3,13,13,4,6,0,1,59.3,40.7,3029,full_time
+2858,2026,2026-09-20 19:00,9. kolo,Ivan Kružliak,FC DAC 1904 Dunajská Streda,FC Spartak Trnava,2,2,2.72,0.69,18,9,4,3,3,3,16,22,3,4,0,0,47.8,52.2,7576,full_time
+2859,2026,2026-09-19 18:00,9. kolo,Lukáš Dzivjak,MFK Zemplín Michalovce,MFK Dukla Banská Bystrica,1,0,1.8,1.18,16,19,4,5,6,5,17,19,2,3,0,0,55.9,44.1,1324,full_time
+2860,2026,2026-09-19 20:30,9. kolo,Martin Dohál,KFC Komárno,ŠK Slovan Bratislava,1,2,1.45,1.69,10,11,2,3,5,5,24,13,4,4,0,0,36.9,63.1,4152,full_time
+2861,2026,2026-09-20 17:00,9. kolo,Matej Choreň,MFK Skalica,FK Železiarne Podbrezová,0,1,1.47,1.72,14,16,5,4,4,5,15,11,2,2,0,0,55.3,44.7,453,full_time
+2862,2026,2026-10-10 15:30,10. kolo,Ivan Kružliak,AS Trenčín,MFK Dukla Banská Bystrica,0,1,1.88,0.62,21,6,7,1,6,1,9,9,0,3,0,1,67.1,32.9,1003,full_time
+2863,2026,2026-10-11 15:30,10. kolo,Lukáš Dzivjak,MFK Ružomberok,MŠK Žilina,2,2,3.33,1.16,21,9,5,3,4,2,21,7,3,2,0,1,54,46,1754,full_time
+2864,2026,2026-10-10 18:00,10. kolo,Marián Ruc,MFK Zemplín Michalovce,FC DAC 1904 Dunajská Streda,0,3,1.06,2.67,5,25,3,12,2,10,8,11,2,2,0,0,34.2,65.8,1686,full_time
+2865,2026,2026-10-10 15:30,10. kolo,Boris Marhefka,MFK Skalica,ŠK Slovan Bratislava,1,1,0.33,2.09,10,18,2,5,4,5,15,10,4,2,0,0,29.5,70.5,2768,full_time
+2866,2026,2026-10-10 15:30,10. kolo,Peter Kráľovič,FC Košice,KFC Komárno,1,1,1.34,1.1,18,12,6,5,7,5,9,14,0,2,1,0,47.7,52.3,3328,full_time
+2867,2026,2026-10-11 18:00,10. kolo,Jaroslav Sučka,FK Železiarne Podbrezová,FC Spartak Trnava,1,3,0.7,1.09,12,11,4,3,3,4,21,7,4,3,0,0,47.9,52.1,1620,full_time
+2868,2026,2026-10-18 15:30,11. kolo,Alexander Fúsek,MFK Zemplín Michalovce,FC Košice,1,1,0.97,3.01,8,26,1,9,6,11,8,14,1,1,1,0,29.9,70.1,1823,full_time
+2869,2026,2026-10-17 18:00,11. kolo,Michal Očenáš,FC Spartak Trnava,ŠK Slovan Bratislava,0,3,0.86,1.74,10,16,2,6,3,2,16,15,3,2,0,0,53.3,46.7,16541,full_time
+2870,2026,2026-10-17 15:30,11. kolo,Michal Smolák,MFK Skalica,AS Trenčín,0,2,0.82,1.52,19,9,3,3,7,7,9,6,2,1,0,0,57.7,42.3,463,full_time
+2871,2026,2026-10-17 15:30,11. kolo,Filip Glova,KFC Komárno,MFK Ružomberok,0,1,1.48,0.83,16,12,2,2,9,4,16,13,1,1,0,0,69.9,30.1,2331,full_time
+2872,2026,2026-10-18 18:00,11. kolo,Peter Ziemba,MŠK Žilina,FC DAC 1904 Dunajská Streda,2,3,1.39,1.41,13,16,6,5,1,4,19,15,3,8,0,0,62.3,37.7,3063,full_time
+2873,2026,2026-10-18 15:30,11. kolo,Bálint Kišš,MFK Dukla Banská Bystrica,FK Železiarne Podbrezová,1,0,0.98,1.78,9,20,3,6,8,7,11,10,0,3,0,0,41.1,58.9,1582,full_time
+2874,2026,2026-10-24 15:30,12. kolo,Filip Glova,ŠK Slovan Bratislava,MFK Dukla Banská Bystrica,2,2,2.63,0.45,27,6,10,2,6,2,11,16,2,4,0,0,68.2,31.8,6407,full_time
+2875,2026,2026-10-24 15:30,12. kolo,Martin Dohál,MFK Zemplín Michalovce,FK Železiarne Podbrezová,1,4,1.18,1.43,10,14,3,10,5,3,12,17,2,3,1,0,51.2,48.8,1128,full_time
+2876,2026,2026-10-25 15:30,12. kolo,Marián Ruc,KFC Komárno,AS Trenčín,0,0,0.67,0.26,10,5,1,1,4,3,13,15,2,3,0,0,45.2,54.8,1761,full_time
+2877,2026,2026-10-24 18:00,12. kolo,Matej Choreň,MFK Skalica,FC Spartak Trnava,1,1,1.6,1.04,11,14,3,5,4,4,22,13,5,3,0,0,34.7,65.3,2503,full_time
+2878,2026,2026-10-25 18:00,12. kolo,Ivan Kružliak,FC Košice,MŠK Žilina,2,2,1.51,3.12,16,23,8,5,2,5,10,10,2,0,0,0,36.2,63.8,3013,full_time
+2879,2026,2026-10-24 19:00,12. kolo,Peter Kráľovič,FC DAC 1904 Dunajská Streda,MFK Ružomberok,5,0,1.69,1.12,16,16,9,4,2,4,11,8,0,0,0,0,64.7,35.3,4680,full_time
+2880,2026,2026-10-31 18:00,13. kolo,Lukáš Dzivjak,FK Železiarne Podbrezová,ŠK Slovan Bratislava,1,2,1.21,1.63,15,14,6,7,4,5,13,7,4,0,0,0,47.4,52.6,1724,full_time
+2881,2026,2026-10-31 15:30,13. kolo,Filip Glova,FC Spartak Trnava,KFC Komárno,1,2,2.11,1.51,17,14,6,6,5,4,13,18,1,1,0,0,60.1,39.9,3148,full_time
+2882,2026,2026-10-31 15:30,13. kolo,Michal Očenáš,AS Trenčín,FC Košice,0,5,1.96,2.93,21,14,5,7,4,2,11,14,2,1,0,0,58.8,41.2,925,full_time
+2883,2026,2026-10-31 15:30,13. kolo,Boris Benedik,MŠK Žilina,MFK Zemplín Michalovce,4,1,3.73,1.21,18,8,8,5,5,1,10,19,0,4,0,0,58.4,41.6,1307,full_time
+2884,2026,2026-11-01 15:30,13. kolo,Igor Valent,MFK Ružomberok,MFK Skalica,1,0,1.96,0.27,17,4,6,1,6,5,9,18,2,1,0,1,45.4,54.6,985,full_time
+2885,2026,2026-11-01 18:00,13. kolo,Michal Smolák,MFK Dukla Banská Bystrica,FC DAC 1904 Dunajská Streda,0,2,0.64,3.06,14,23,1,7,3,4,6,13,1,1,1,0,52,48,2340,full_time
+2886,2026,2026-11-08 18:00,14. kolo,Ivan Kružliak,KFC Komárno,MFK Zemplín Michalovce,2,0,0.9,0.96,13,15,8,4,3,5,14,14,2,2,0,0,39.5,60.5,1853,full_time
+2887,2026,2026-11-07 15:30,14. kolo,Boris Marhefka,ŠK Slovan Bratislava,AS Trenčín,2,2,2.84,0.89,28,15,9,3,16,5,6,11,1,0,0,0,64.3,35.7,6342,full_time
+2888,2026,2026-11-07 15:30,14. kolo,Jaroslav Sučka,MFK Dukla Banská Bystrica,FC Spartak Trnava,1,2,1.37,1.04,14,17,2,8,5,5,12,12,1,0,0,0,54.1,45.9,3242,full_time
+2889,2026,2026-11-07 15:30,14. kolo,Peter Ziemba,MFK Skalica,MŠK Žilina,2,4,1.46,3.09,10,22,5,8,2,6,15,11,0,1,0,0,43.1,56.9,391,full_time
+2890,2026,2026-11-07 18:00,14. kolo,Matej Choreň,FC DAC 1904 Dunajská Streda,FC Košice,3,2,1.85,1.2,19,5,8,2,9,1,7,9,0,3,0,0,73.8,26.2,4780,full_time
+2891,2026,2026-11-08 15:30,14. kolo,Tadeáš Vaňo,FK Železiarne Podbrezová,MFK Ružomberok,4,1,1.94,1.35,21,9,12,3,5,2,10,9,2,1,0,0,55.6,44.4,619,full_time
+2892,2026,2026-11-21 15:30,15. kolo,Filip Glova,MFK Ružomberok,ŠK Slovan Bratislava,0,1,0.74,2,8,17,0,6,3,2,17,16,1,0,0,0,37.3,62.7,1984,full_time
+2893,2026,2026-11-22 18:00,15. kolo,Marián Ruc,FC DAC 1904 Dunajská Streda,KFC Komárno,3,0,4.61,1.17,21,13,10,4,5,3,11,10,2,3,0,0,61,39,6929,full_time
+2894,2026,2026-11-21 18:00,15. kolo,Martin Dohál,MFK Zemplín Michalovce,FC Spartak Trnava,0,1,0.8,0.76,14,7,5,2,3,3,12,16,0,1,0,0,56.7,43.3,876,full_time
+2895,2026,2026-11-21 15:30,15. kolo,Igor Valent,MŠK Žilina,MFK Dukla Banská Bystrica,2,0,1.28,0.22,14,6,9,0,5,3,11,5,2,0,0,0,51.5,48.5,1339,full_time
+2896,2026,2026-11-21 15:30,15. kolo,Alexander Fúsek,AS Trenčín,FK Železiarne Podbrezová,2,2,1.05,2.76,11,29,3,10,9,11,5,6,1,1,0,0,43.6,56.4,824,full_time
+2897,2026,2026-11-22 15:30,15. kolo,Peter Kráľovič,FC Košice,MFK Skalica,1,1,2.19,1.64,17,14,8,4,5,5,15,11,1,1,0,0,54,46,1655,full_time
+2898,2026,2026-11-29 18:00,16. kolo,Jaroslav Sučka,FC Spartak Trnava,AS Trenčín,1,0,2.1,0.39,24,5,7,1,6,4,14,10,1,1,0,0,51.6,48.4,2137,full_time
+2899,2026,2026-11-28 15:30,16. kolo,Michal Očenáš,MFK Dukla Banská Bystrica,MFK Ružomberok,1,0,1.23,0.89,19,15,3,2,8,6,15,12,2,2,0,1,57.5,42.5,1060,full_time
+2900,2026,2026-11-28 15:30,16. kolo,Peter Ziemba,FK Železiarne Podbrezová,FC DAC 1904 Dunajská Streda,1,1,1.24,1.75,14,11,4,4,10,4,14,9,1,0,0,0,58.5,41.5,512,full_time
+2901,2026,2026-11-29 15:30,16. kolo,Matej Choreň,MFK Skalica,MFK Zemplín Michalovce,0,0,1.48,1.32,22,10,5,3,16,1,10,7,5,4,0,0,50.5,49.5,217,full_time
+2902,2026,2026-11-28 15:30,16. kolo,Peter Kráľovič,KFC Komárno,MŠK Žilina,0,3,1.47,0.97,15,19,2,7,6,8,12,14,0,0,0,0,37.5,62.5,1271,full_time
+2903,2026,2026-11-28 18:00,16. kolo,Boris Marhefka,ŠK Slovan Bratislava,FC Košice,3,0,2.71,0.72,25,6,11,3,12,4,7,10,0,1,0,0,62.9,37.1,4971,full_time

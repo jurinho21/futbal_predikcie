@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8486-fkj-tep",
+  "meta": {
+    "home_team": "FK Jablonec",
+    "away_team": "FK Teplice",
+    "round": "20. kolo, Základní část | sobota 06/02/2027 | Stadion Střelnice",
+    "stadium": "Stadion Střelnice"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 26
+      },
+      "góly_proti": {
+        "home": 21,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 240,
+        "away": 238
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.8,
+        "away": 79
+      },
+      "possession": {
+        "home": 53,
+        "away": 45.5
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8486
+}

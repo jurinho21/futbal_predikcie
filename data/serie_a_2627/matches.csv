@@ -1,0 +1,131 @@
+match_id,season,date,round,referee,home_team,away_team,home_score,away_score,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_corners,away_corners,home_fouls,away_fouls,home_yellow,away_yellow,home_red,away_red,status
+I1_20260822_INTER_MONZA,2026,2026-08-22,,Livio Marinelli,Inter,Monza,4,1,13,7,5,3,3,3,5,14,2,2,0,0,full_time
+I1_20260822_UDINESE_COMO,2026,2026-08-22,,Alberto Arena,Udinese,Como,1,1,17,20,3,6,1,10,13,11,3,0,0,0,full_time
+I1_20260822_GENOA_NAPOLI,2026,2026-08-22,,Marco Di Bello,Genoa,Napoli,0,2,11,13,2,4,5,5,10,8,2,1,0,0,full_time
+I1_20260822_PARMA_CAGLIARI,2026,2026-08-22,,Daniele Perenzoni,Parma,Cagliari,0,1,13,14,2,5,3,2,6,20,0,2,0,0,full_time
+I1_20260823_FROSINON_JUVENTUS,2026,2026-08-23,,Giovanni Ayroldi,Frosinone,Juventus,0,1,11,20,2,5,3,12,15,18,2,2,0,0,full_time
+I1_20260823_VENEZIA_LECCE,2026,2026-08-23,,Antonio Rapuano,Venezia,Lecce,0,2,19,12,7,5,5,3,8,12,1,3,0,0,full_time
+I1_20260823_ATALANTA_SASSUOLO,2026,2026-08-23,,Valerio Crezzini,Atalanta,Sassuolo,2,1,14,22,7,8,4,4,9,10,0,0,0,0,full_time
+I1_20260823_TORINO_MILAN,2026,2026-08-23,,Luca Zufferli,Torino,Milan,1,2,8,19,1,4,2,4,10,9,0,1,0,0,full_time
+I1_20260824_BOLOGNA_LAZIO,2026,2026-08-24,,Fabio Maresca,Bologna,Lazio,0,1,14,10,5,3,8,6,18,19,4,4,0,0,full_time
+I1_20260824_ROMA_FIORENTI,2026,2026-08-24,,Matteo Marcenaro,Roma,Fiorentina,4,0,17,9,8,4,2,3,15,11,2,2,0,0,full_time
+I1_20260828_MILAN_VENEZIA,2026,2026-08-28,,Gianluca Manganiello,Milan,Venezia,2,0,16,9,5,2,2,3,8,11,1,3,0,0,full_time
+I1_20260829_FIORENTI_FROSINON,2026,2026-08-29,,Giuseppe Collu,Fiorentina,Frosinone,0,3,25,12,4,6,8,5,14,21,3,3,0,0,full_time
+I1_20260829_MONZA_UDINESE,2026,2026-08-29,,Claudio Allegretta,Monza,Udinese,2,3,15,12,5,5,3,3,10,12,1,0,0,0,full_time
+I1_20260829_SASSUOLO_TORINO,2026,2026-08-29,,Davide Di Marco,Sassuolo,Torino,2,1,19,10,7,4,4,3,12,9,3,1,0,0,full_time
+I1_20260829_JUVENTUS_PARMA,2026,2026-08-29,,Francesco Fourneau,Juventus,Parma,2,0,21,4,6,3,10,2,23,12,2,3,0,0,full_time
+I1_20260830_NAPOLI_COMO,2026,2026-08-30,,Luca Pairetto,Napoli,Como,1,2,13,21,2,6,2,7,9,5,1,0,0,0,full_time
+I1_20260830_CAGLIARI_INTER,2026,2026-08-30,,Michael Fabbri,Cagliari,Inter,0,1,10,31,0,7,8,6,6,5,2,1,0,0,full_time
+I1_20260830_LAZIO_GENOA,2026,2026-08-30,,Ermanno Feliciani,Lazio,Genoa,1,0,15,8,2,1,4,2,18,6,1,2,0,0,full_time
+I1_20260831_LECCE_ROMA,2026,2026-08-31,,Daniele Chiffi,Lecce,Roma,0,4,7,15,3,8,2,1,9,8,1,1,0,0,full_time
+I1_20260831_ATALANTA_BOLOGNA,2026,2026-08-31,,Daniele Doveri,Atalanta,Bologna,1,0,6,16,2,3,1,2,10,13,1,0,0,0,full_time
+I1_20260904_GENOA_COMO,2026,2026-09-04,,Marco Guida,Genoa,Como,1,4,11,20,2,9,5,4,8,7,2,1,0,0,full_time
+I1_20260905_FIORENTI_TORINO,2026,2026-09-05,,Davide Massa,Fiorentina,Torino,1,2,14,7,6,4,3,5,13,9,0,0,0,0,full_time
+I1_20260905_INTER_NAPOLI,2026,2026-09-05,,Simone Sozza,Inter,Napoli,3,2,29,16,8,7,10,5,7,7,1,2,0,0,full_time
+I1_20260905_ROMA_ATALANTA,2026,2026-09-05,,Andrea Colombo,Roma,Atalanta,2,1,39,6,10,2,14,1,9,10,1,1,0,1,full_time
+I1_20260906_FROSINON_VENEZIA,2026,2026-09-06,,Mario Perri,Frosinone,Venezia,3,2,13,15,8,4,5,2,18,14,2,4,0,0,full_time
+I1_20260906_PARMA_MONZA,2026,2026-09-06,,Federico La Penna,Parma,Monza,1,1,7,16,3,5,6,3,16,16,2,2,0,0,full_time
+I1_20260906_BOLOGNA_SASSUOLO,2026,2026-09-06,,Marco Di Bello,Bologna,Sassuolo,2,2,21,15,5,6,10,7,14,8,3,1,0,0,full_time
+I1_20260906_JUVENTUS_MILAN,2026,2026-09-06,,Maurizio Mariani,Juventus,Milan,1,1,14,3,5,1,7,1,10,11,1,3,0,0,full_time
+I1_20260907_CAGLIARI_LECCE,2026,2026-09-07,,Juan Luca Sacchi,Cagliari,Lecce,1,0,20,10,9,3,7,5,9,13,1,3,0,0,full_time
+I1_20260907_UDINESE_LAZIO,2026,2026-09-07,,Paride Tremolada,Udinese,Lazio,1,2,10,19,6,6,2,8,13,9,5,1,0,0,full_time
+I1_20260911_VENEZIA_FIORENTI,2026,2026-09-11,,Francesco Fourneau,Venezia,Fiorentina,2,4,10,19,3,10,2,4,11,6,2,1,0,0,full_time
+I1_20260912_GENOA_FROSINON,2026,2026-09-12,,Antonio Rapuano,Genoa,Frosinone,1,1,17,26,5,6,8,9,12,12,3,2,1,0,full_time
+I1_20260912_LAZIO_MILAN,2026,2026-09-12,,Matteo Marcenaro,Lazio,Milan,2,2,8,16,6,7,2,5,15,14,2,3,0,0,full_time
+I1_20260912_ATALANTA_CAGLIARI,2026,2026-09-12,,Alberto Arena,Atalanta,Cagliari,1,2,22,5,4,5,3,2,9,8,0,0,0,0,full_time
+I1_20260913_LECCE_MONZA,2026,2026-09-13,,Valerio Crezzini,Lecce,Monza,3,2,7,19,3,11,4,6,14,13,2,0,0,0,full_time
+I1_20260913_NAPOLI_BOLOGNA,2026,2026-09-13,,Kevin Bonacina,Napoli,Bologna,1,0,14,5,3,2,10,0,15,10,0,1,0,0,full_time
+I1_20260913_SASSUOLO_JUVENTUS,2026,2026-09-13,,Juan Luca Sacchi,Sassuolo,Juventus,3,2,10,19,6,8,3,10,8,13,2,2,0,0,full_time
+I1_20260914_COMO_PARMA,2026,2026-09-14,,Giuseppe Mucera,Como,Parma,2,1,29,12,7,4,11,4,8,4,1,0,0,0,full_time
+I1_20260914_TORINO_ROMA,2026,2026-09-14,,Fabio Maresca,Torino,Roma,0,2,8,14,3,5,1,8,7,20,0,2,0,0,full_time
+I1_20260914_INTER_UDINESE,2026,2026-09-14,,Luca Pairetto,Inter,Udinese,5,3,27,6,12,5,10,1,9,9,1,1,0,0,full_time
+I1_20260918_MONZA_SASSUOLO,2026,2026-09-18,,Daniele Perenzoni,Monza,Sassuolo,2,1,15,20,6,8,7,5,13,6,4,1,0,0,full_time
+I1_20260919_BOLOGNA_TORINO,2026,2026-09-19,,Marco Guida,Bologna,Torino,1,1,11,14,1,3,1,6,18,12,0,3,0,0,full_time
+I1_20260919_UDINESE_CAGLIARI,2026,2026-09-19,,Gianluca Manganiello,Udinese,Cagliari,0,1,26,5,5,2,16,1,10,8,2,0,0,0,full_time
+I1_20260919_ROMA_INTER,2026,2026-09-19,,Davide Massa,Roma,Inter,2,2,18,16,4,5,4,2,13,7,3,3,0,0,full_time
+I1_20260919_VENEZIA_LAZIO,2026,2026-09-19,,Simone Sozza,Venezia,Lazio,0,2,17,12,6,2,7,2,14,8,6,0,0,0,full_time
+I1_20260920_FIORENTI_NAPOLI,2026,2026-09-20,,Daniele Doveri,Fiorentina,Napoli,1,1,17,13,4,5,4,5,11,9,3,0,0,0,full_time
+I1_20260920_FROSINON_COMO,2026,2026-09-20,,Daniele Chiffi,Frosinone,Como,2,0,22,27,6,8,7,8,21,8,3,2,0,0,full_time
+I1_20260920_PARMA_GENOA,2026,2026-09-20,,Maurizio Mariani,Parma,Genoa,2,1,5,12,2,5,2,5,17,14,3,3,0,0,full_time
+I1_20260920_JUVENTUS_ATALANTA,2026,2026-09-20,,Luca Zufferli,Juventus,Atalanta,2,0,14,11,5,2,4,5,10,10,1,2,0,0,full_time
+I1_20260920_MILAN_LECCE,2026,2026-09-20,,Federico La Penna,Milan,Lecce,3,0,10,6,4,3,2,3,9,15,0,1,0,0,full_time
+I1_20261010_GENOA_FIORENTI,2026,2026-10-10,,Fabio Maresca,Genoa,Fiorentina,2,1,10,13,4,3,3,4,11,10,5,3,0,0,full_time
+I1_20261010_INTER_PARMA,2026,2026-10-10,,Kevin Bonacina,Inter,Parma,3,0,19,9,6,2,3,1,13,9,0,0,0,0,full_time
+I1_20261010_NAPOLI_FROSINON,2026,2026-10-10,,Ermanno Feliciani,Napoli,Frosinone,3,0,19,17,8,1,6,4,8,12,2,0,0,0,full_time
+I1_20261011_COMO_ROMA,2026,2026-10-11,,Michael Fabbri,Como,Roma,0,0,19,9,4,2,6,2,9,9,2,3,0,1,full_time
+I1_20261011_LAZIO_MONZA,2026,2026-10-11,,Giuseppe Collu,Lazio,Monza,3,1,17,14,7,6,7,6,10,9,3,1,0,1,full_time
+I1_20261011_LECCE_BOLOGNA,2026,2026-10-11,,Luca Pairetto,Lecce,Bologna,1,2,19,9,5,5,10,3,17,8,3,2,0,0,full_time
+I1_20261011_SASSUOLO_MILAN,2026,2026-10-11,,Francesco Fourneau,Sassuolo,Milan,1,1,10,11,4,6,3,5,13,11,1,4,0,0,full_time
+I1_20261011_CAGLIARI_JUVENTUS,2026,2026-10-11,,Matteo Marcenaro,Cagliari,Juventus,1,1,4,22,2,10,1,9,8,8,2,1,0,0,full_time
+I1_20261012_ATALANTA_VENEZIA,2026,2026-10-12,,Paride Tremolada,Atalanta,Venezia,3,1,22,19,11,4,8,7,14,6,0,2,1,0,full_time
+I1_20261012_TORINO_UDINESE,2026,2026-10-12,,Valerio Crezzini,Torino,Udinese,2,1,12,15,4,1,4,3,4,10,0,1,0,0,full_time
+I1_20261016_FROSINON_SASSUOLO,2026,2026-10-16,,Matteo Marchetti,Frosinone,Sassuolo,4,2,21,14,10,6,5,4,13,11,0,1,0,0,full_time
+I1_20261017_VENEZIA_NAPOLI,2026,2026-10-17,,Juan Luca Sacchi,Venezia,Napoli,1,0,9,29,4,10,0,12,7,6,2,0,0,0,full_time
+I1_20261017_BOLOGNA_INTER,2026,2026-10-17,,Daniele Doveri,Bologna,Inter,1,3,11,17,4,8,2,6,8,11,4,3,0,0,full_time
+I1_20261017_ROMA_GENOA,2026,2026-10-17,,Rosario Abisso,Roma,Genoa,2,0,15,9,5,1,5,3,10,7,2,3,0,0,full_time
+I1_20261018_UDINESE_LECCE,2026,2026-10-18,,Marco Guida,Udinese,Lecce,0,3,14,17,2,11,1,4,10,11,1,0,0,0,full_time
+I1_20261018_FIORENTI_COMO,2026,2026-10-18,,Marco Di Bello,Fiorentina,Como,1,3,19,16,7,8,11,5,12,12,2,3,0,0,full_time
+I1_20261018_MILAN_ATALANTA,2026,2026-10-18,,Daniele Chiffi,Milan,Atalanta,3,2,11,12,6,4,2,2,3,10,1,2,0,0,full_time
+I1_20261018_JUVENTUS_LAZIO,2026,2026-10-18,,Davide Massa,Juventus,Lazio,0,3,9,9,2,3,5,7,8,7,0,2,0,0,full_time
+I1_20261019_MONZA_CAGLIARI,2026,2026-10-19,,Andrea Calzavara,Monza,Cagliari,4,0,14,16,6,5,2,7,10,14,1,2,0,0,full_time
+I1_20261019_PARMA_TORINO,2026,2026-10-19,,Giovanni Ayroldi,Parma,Torino,0,3,25,9,8,3,6,2,7,16,3,2,0,0,full_time
+I1_20261023_TORINO_MONZA,2026,2026-10-23,,Andrea Zanotti,Torino,Monza,3,2,17,7,7,3,3,4,8,4,1,0,0,0,full_time
+I1_20261024_CAGLIARI_BOLOGNA,2026,2026-10-24,,Kevin Bonacina,Cagliari,Bologna,0,2,4,10,1,5,1,6,25,13,3,1,0,0,full_time
+I1_20261024_COMO_SASSUOLO,2026,2026-10-24,,Davide Di Marco,Como,Sassuolo,2,0,14,7,6,0,6,4,14,10,2,2,0,0,full_time
+I1_20261024_NAPOLI_ROMA,2026,2026-10-24,,Andrea Colombo,Napoli,Roma,3,3,15,24,9,4,2,11,6,11,1,4,0,0,full_time
+I1_20261024_LAZIO_PARMA,2026,2026-10-24,,Alberto Arena,Lazio,Parma,2,1,21,10,5,4,8,3,5,12,1,1,0,0,full_time
+I1_20261025_INTER_FIORENTI,2026,2026-10-25,,Maurizio Mariani,Inter,Fiorentina,2,1,33,7,11,2,6,1,13,14,0,3,0,0,full_time
+I1_20261025_ATALANTA_FROSINON,2026,2026-10-25,,Livio Marinelli,Atalanta,Frosinone,4,4,22,24,9,10,8,9,7,13,1,4,0,0,full_time
+I1_20261025_GENOA_VENEZIA,2026,2026-10-25,,Simone Sozza,Genoa,Venezia,1,0,7,19,4,5,2,10,12,11,1,0,0,0,full_time
+I1_20261025_LECCE_JUVENTUS,2026,2026-10-25,,Fabio Maresca,Lecce,Juventus,0,2,16,8,4,2,5,3,10,12,1,0,1,0,full_time
+I1_20261025_UDINESE_MILAN,2026,2026-10-25,,Matteo Marcenaro,Udinese,Milan,0,2,12,19,5,7,5,4,11,13,1,2,0,0,full_time
+I1_20261027_SASSUOLO_LAZIO,2026,2026-10-27,,Luca Zufferli,Sassuolo,Lazio,2,6,9,16,1,8,2,1,7,13,1,1,1,0,full_time
+I1_20261027_ROMA_CAGLIARI,2026,2026-10-27,,Ermanno Feliciani,Roma,Cagliari,4,2,20,19,8,8,7,8,8,8,0,1,0,0,full_time
+I1_20261027_TORINO_COMO,2026,2026-10-27,,Giuseppe Collu,Torino,Como,1,3,11,18,5,5,5,6,10,3,1,0,0,0,full_time
+I1_20261028_MILAN_BOLOGNA,2026,2026-10-28,,Juan Luca Sacchi,Milan,Bologna,2,4,8,9,3,5,2,3,10,16,0,2,0,0,full_time
+I1_20261028_PARMA_UDINESE,2026,2026-10-28,,Davide Massa,Parma,Udinese,0,0,8,20,2,5,3,6,12,14,1,2,0,0,full_time
+I1_20261028_VENEZIA_INTER,2026,2026-10-28,,Luca Pairetto,Venezia,Inter,0,2,12,16,4,2,3,6,5,9,0,2,0,0,full_time
+I1_20261028_GENOA_JUVENTUS,2026,2026-10-28,,Daniele Doveri,Genoa,Juventus,2,0,14,17,2,4,6,9,5,8,0,1,0,0,full_time
+I1_20261028_MONZA_NAPOLI,2026,2026-10-28,,Giovanni Ayroldi,Monza,Napoli,1,4,12,16,5,7,2,2,14,6,3,0,0,0,full_time
+I1_20261029_FROSINON_LECCE,2026,2026-10-29,,Rosario Abisso,Frosinone,Lecce,5,1,26,15,9,6,10,3,10,17,0,3,0,0,full_time
+I1_20261029_FIORENTI_ATALANTA,2026,2026-10-29,,Federico La Penna,Fiorentina,Atalanta,2,2,14,2,4,5,8,2,10,13,3,2,0,0,full_time
+I1_20261031_BOLOGNA_MONZA,2026,2026-10-31,,Andrea Zanotti,Bologna,Monza,2,1,10,6,5,4,5,2,13,19,4,3,0,0,full_time
+I1_20261031_UDINESE_ROMA,2026,2026-10-31,,Fabio Maresca,Udinese,Roma,2,5,15,14,7,9,7,4,11,9,1,1,0,0,full_time
+I1_20261031_MILAN_INTER,2026,2026-10-31,,Marco Guida,Milan,Inter,3,1,7,19,4,8,3,11,8,14,2,1,0,0,full_time
+I1_20261101_COMO_VENEZIA,2026,2026-11-01,,Maria Caputi,Como,Venezia,1,0,19,7,4,1,8,1,5,9,1,2,0,0,full_time
+I1_20261101_FROSINON_TORINO,2026,2026-11-01,,Giuseppe Mucera,Frosinone,Torino,2,0,20,12,8,3,7,7,14,13,1,3,0,0,full_time
+I1_20261101_LAZIO_CAGLIARI,2026,2026-11-01,,Andrea Colombo,Lazio,Cagliari,2,1,11,9,4,3,2,2,7,18,1,4,0,1,full_time
+I1_20261101_LECCE_GENOA,2026,2026-11-01,,Matteo Marchetti,Lecce,Genoa,1,2,18,13,7,3,6,3,19,9,2,1,0,0,full_time
+I1_20261101_JUVENTUS_NAPOLI,2026,2026-11-01,,Simone Sozza,Juventus,Napoli,2,0,18,8,4,1,13,4,9,12,3,3,0,1,full_time
+I1_20261102_SASSUOLO_FIORENTI,2026,2026-11-02,,Matteo Marcenaro,Sassuolo,Fiorentina,2,4,7,15,2,6,5,3,12,15,2,3,0,0,full_time
+I1_20261102_ATALANTA_PARMA,2026,2026-11-02,,Valerio Crezzini,Atalanta,Parma,0,3,20,6,6,3,8,4,8,10,0,0,0,0,full_time
+I1_20261106_VENEZIA_UDINESE,2026,2026-11-06,,Juan Luca Sacchi,Venezia,Udinese,2,1,15,13,4,5,3,7,11,6,1,1,0,0,full_time
+I1_20261107_CAGLIARI_FROSINON,2026,2026-11-07,,Giovanni Ayroldi,Cagliari,Frosinone,1,0,14,29,4,9,3,13,14,12,1,0,0,0,full_time
+I1_20261107_TORINO_LECCE,2026,2026-11-07,,Ermanno Feliciani,Torino,Lecce,1,1,9,6,2,1,4,5,11,16,3,3,0,0,full_time
+I1_20261107_PARMA_BOLOGNA,2026,2026-11-07,,Luca Zufferli,Parma,Bologna,1,2,11,33,2,10,1,15,11,13,0,2,0,0,full_time
+I1_20261107_ROMA_SASSUOLO,2026,2026-11-07,,Marco Di Bello,Roma,Sassuolo,3,0,28,6,9,1,12,1,8,13,3,2,1,0,full_time
+I1_20261108_NAPOLI_LAZIO,2026,2026-11-08,,Luca Pairetto,Napoli,Lazio,1,1,15,15,6,6,6,6,12,11,3,1,0,0,full_time
+I1_20261108_GENOA_MILAN,2026,2026-11-08,,Davide Massa,Genoa,Milan,1,2,17,6,5,2,3,0,14,13,2,4,0,0,full_time
+I1_20261108_MONZA_ATALANTA,2026,2026-11-08,,Claudio Allegretta,Monza,Atalanta,0,1,22,13,7,7,7,2,11,6,4,2,0,0,full_time
+I1_20261108_INTER_COMO,2026,2026-11-08,,Daniele Chiffi,Inter,Como,2,0,14,5,4,1,4,2,13,6,1,0,0,0,full_time
+I1_20261108_FIORENTI_JUVENTUS,2026,2026-11-08,,Andrea Colombo,Fiorentina,Juventus,2,2,22,18,6,6,5,12,16,18,1,3,0,0,full_time
+I1_20261121_COMO_CAGLIARI,2026,2026-11-21,,Andrea Calzavara,Como,Cagliari,2,0,10,6,6,1,3,3,6,12,0,0,0,0,full_time
+I1_20261121_LAZIO_LECCE,2026,2026-11-21,,Matteo Marcenaro,Lazio,Lecce,3,0,10,10,6,2,9,3,11,13,1,2,0,0,full_time
+I1_20261121_PARMA_ROMA,2026,2026-11-21,,Simone Sozza,Parma,Roma,1,5,17,19,6,9,3,8,6,9,1,0,0,0,full_time
+I1_20261121_NAPOLI_TORINO,2026,2026-11-21,,Antonio Rapuano,Napoli,Torino,1,0,22,12,10,2,8,5,13,8,2,1,0,0,full_time
+I1_20261122_JUVENTUS_VENEZIA,2026,2026-11-22,,Alberto Arena,Juventus,Venezia,4,0,12,13,8,1,5,2,11,11,0,0,0,0,full_time
+I1_20261122_BOLOGNA_UDINESE,2026,2026-11-22,,Livio Marinelli,Bologna,Udinese,1,1,18,11,4,3,8,4,13,11,1,2,0,0,full_time
+I1_20261122_SASSUOLO_GENOA,2026,2026-11-22,,Maria Caputi,Sassuolo,Genoa,0,2,25,11,7,5,5,3,11,9,1,0,0,0,full_time
+I1_20261122_MILAN_FROSINON,2026,2026-11-22,,Luca Pairetto,Milan,Frosinone,5,1,12,15,8,3,2,9,6,17,1,4,0,0,full_time
+I1_20261122_ATALANTA_INTER,2026,2026-11-22,,Fabio Maresca,Atalanta,Inter,4,4,15,16,10,6,5,6,9,10,2,1,0,0,full_time
+I1_20261123_MONZA_FIORENTI,2026,2026-11-23,,Daniele Doveri,Monza,Fiorentina,3,0,13,17,5,8,3,7,8,13,0,1,0,0,full_time
+I1_20261127_VENEZIA_BOLOGNA,2026,2026-11-27,,Andrea Colombo,Venezia,Bologna,0,0,14,13,5,6,3,6,11,11,3,3,0,0,full_time
+I1_20261128_FROSINON_PARMA,2026,2026-11-28,,Kevin Bonacina,Frosinone,Parma,3,0,22,14,10,4,10,5,19,7,1,3,0,0,full_time
+I1_20261128_TORINO_LAZIO,2026,2026-11-28,,Daniele Chiffi,Torino,Lazio,1,2,12,20,7,4,3,8,13,11,1,0,0,0,full_time
+I1_20261128_INTER_GENOA,2026,2026-11-28,,Giovanni Ayroldi,Inter,Genoa,4,0,15,11,4,3,4,7,6,4,2,1,0,0,full_time
+I1_20261129_UDINESE_FIORENTI,2026,2026-11-29,,Federico La Penna,Udinese,Fiorentina,1,0,14,7,4,3,3,4,12,11,1,2,0,0,full_time
+I1_20261129_SASSUOLO_NAPOLI,2026,2026-11-29,,Marco Guida,Sassuolo,Napoli,0,0,11,21,1,8,1,10,9,8,2,1,0,0,full_time
+I1_20261129_ROMA_MONZA,2026,2026-11-29,,Giuseppe Collu,Roma,Monza,4,0,19,15,8,3,3,4,9,8,2,1,0,0,full_time
+I1_20261129_COMO_JUVENTUS,2026,2026-11-29,,Maurizio Mariani,Como,Juventus,3,0,18,6,8,1,11,3,8,6,2,0,0,1,full_time
+I1_20261130_LECCE_ATALANTA,2026,2026-11-30,,Mattia Drigo,Lecce,Atalanta,1,2,20,8,8,4,10,2,13,10,3,1,0,0,full_time
+I1_20261130_CAGLIARI_MILAN,2026,2026-11-30,,Marco Di Bello,Cagliari,Milan,0,1,13,14,3,4,2,7,9,11,2,1,0,0,full_time

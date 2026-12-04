@@ -1,0 +1,264 @@
+{
+  "oid": "ait3n9616mft25464eqxqihas",
+  "slug": "https://eredivisie.com/competition/match/psv-heerenveen/",
+  "date": "2026-10-09",
+  "status": "full_time",
+  "attendance": 33300,
+  "referee": "Joey Kooij",
+  "home_team": "PSV",
+  "away_team": "sc Heerenveen",
+  "home_score": 2,
+  "away_score": 0,
+  "home": {
+    "passes_accurate": {
+      "total": 436,
+      "first_half": 263,
+      "second_half": 173
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 19,
+      "first_half": 7,
+      "second_half": 12
+    },
+    "fouls_won": {
+      "total": 9,
+      "first_half": 1,
+      "second_half": 8
+    },
+    "goalKicks": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 54,
+      "first_half": 60,
+      "second_half": 47
+    },
+    "saves": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 16,
+      "first_half": 10,
+      "second_half": 6
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 508,
+      "first_half": 300,
+      "second_half": 208
+    },
+    "shots": {
+      "total": 16,
+      "first_half": 10,
+      "second_half": 6
+    },
+    "tackles": {
+      "total": 18,
+      "first_half": 11,
+      "second_half": 7
+    },
+    "totalThrows": {
+      "total": 19,
+      "first_half": 10,
+      "second_half": 9
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 353,
+      "first_half": 161,
+      "second_half": 192
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 10,
+      "first_half": 2,
+      "second_half": 8
+    },
+    "fouls_won": {
+      "total": 19,
+      "first_half": 7,
+      "second_half": 12
+    },
+    "goalKicks": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "ownGoals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 45,
+      "first_half": 39,
+      "second_half": 52
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 20,
+      "first_half": 15,
+      "second_half": 5
+    },
+    "passes": {
+      "total": 421,
+      "first_half": 190,
+      "second_half": 231
+    },
+    "shots": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "tackles": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "totalThrows": {
+      "total": 15,
+      "first_half": 4,
+      "second_half": 11
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 29,
+      "team": "home",
+      "player": "G. Til",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 68,
+      "team": "away",
+      "player": "M. Linday",
+      "assist": "",
+      "type": "own_goal",
+      "period": 2
+    }
+  ]
+}

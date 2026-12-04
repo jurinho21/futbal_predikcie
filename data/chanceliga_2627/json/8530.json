@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8530-sig-fcz",
+  "meta": {
+    "home_team": "SK Sigma Olomouc",
+    "away_team": "FC Zlín",
+    "round": "26. kolo, Základní část | sobota 20/03/2027 | Andrův stadión",
+    "stadium": "Andrův stadión"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 11
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 31
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 196,
+        "away": 173
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.4,
+        "away": 71.6
+      },
+      "possession": {
+        "home": 53.6,
+        "away": 39.2
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8530
+}

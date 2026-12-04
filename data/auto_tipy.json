@@ -1,0 +1,1236 @@
+{
+ "snapshots": [
+  "Tipsport 2026-12-04 00:00 · Fortuna 2026-12-04 01:48",
+  "Tipsport 2026-12-04 09:19 · Fortuna 2026-12-04 01:48",
+  "Tipsport 2026-12-04 09:19 · Fortuna 2026-12-04 10:47",
+  "Tipsport 2026-12-04 09:19 · Fortuna 2026-12-04 11:23",
+  "Tipsport 2026-12-04 13:09 · Fortuna 2026-12-04 11:23",
+  "Tipsport 2026-12-04 20:02 · Fortuna 2026-12-04 20:13",
+  "Tipsport 2026-12-04 20:29 · Fortuna 2026-12-04 20:28",
+  "Tipsport 2026-12-04 20:29 · Fortuna 2026-12-04 20:28 · Niké 2026-12-04 20:46"
+ ],
+ "reads": {
+  "Tipsport": "2026-12-04 20:29",
+  "Fortuna": "2026-12-04 20:28",
+  "Niké": "2026-12-04 20:46"
+ },
+ "seen": {
+  "Tipsport|chanceliga:FK Pardubice_SK Slavia Praha": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|eredivisie:Telstar_FC Groningen": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|serie_a:Bologna_Roma": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|bundesliga:Bayern Munich_Paderborn": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|ligue1:Toulouse FC_PSG": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|la_liga:Alaves_Espanol": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|primeira_liga:Sp Lisbon_Maritimo": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|premier_league:Chelsea_Liverpool": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|chanceliga:SK Sigma Olomouc_SK Artis Brno": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|chanceliga:1.FC Slovácko_FK Jablonec": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|chanceliga:FC Slovan Liberec_FC Zbrojovka Brno": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|bundesliga:RB Leipzig_Mainz": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|serie_a:Monza_Como": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|bundesliga:Augsburg_FC Koln": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|bundesliga:Freiburg_Hoffenheim": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|bundesliga:Leverkusen_M'gladbach": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|bundesliga:Union Berlin_Hamburg": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|premier_league:Aston Villa_Crystal Palace": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|premier_league:Bournemouth_Hull": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|premier_league:Leeds_Ipswich": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|premier_league:Man United_Coventry": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|la_liga:Santander_La Coruna": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|la_liga:Vallecano_Levante": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|eredivisie:Willem II_Feyenoord": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|primeira_liga:Nacional_Benfica": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|ligue1:LOSC_AJ Auxerre": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|chanceliga:AC Sparta Praha_FK Mladá Boleslav": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|serie_a:Frosinone_Inter": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|premier_league:Nott'm Forest_Brighton": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|bundesliga:Ein Frankfurt_Werder Bremen": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|la_liga:Villarreal_Sociedad": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|eredivisie:Sparta Rotterdam_N.E.C. Nijmegen": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|primeira_liga:Santa Clara_Porto": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|eredivisie:AZ_PSV": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|ligue1:RC Lens_Havre AC": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|ligue1:AS Monaco_Angers SCO": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|ligue1:Paris FC_LE Mans FC": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|ligue1:Strasbourg_FC Lorient": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|serie_a:Napoli_Lecce": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|premier_league:Brentford_Man City": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|la_liga:Barcelona_Celta": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|eredivisie:Fortuna Sittard_PEC Zwolle": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|primeira_liga:Sp Braga_Arouca": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|chanceliga:Bohemians Praha 1905_FC Zlín": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|serie_a:Genoa_Torino": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|eredivisie:sc Heerenveen_SC Cambuur": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|la_liga:Osasuna_Elche": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|eredivisie:Ajax_FC Utrecht": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|eredivisie:Go Ahead Eagles_FC Twente": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|premier_league:Everton_Fulham": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|premier_league:Newcastle_Sunderland": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|ligue1:Troyes_OL": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|serie_a:Lazio_Atalanta": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|chanceliga:FC Viktoria Plzeň_FK Teplice": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|bundesliga:Schalke 04_Dortmund": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|la_liga:Ath Bilbao_Real Madrid": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|eredivisie:ADO Den Haag_Excelsior Rotterdam": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|ligue1:Rennes_Brest": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|bundesliga:Elversberg_Stuttgart": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|premier_league:Tottenham_Arsenal": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|serie_a:Juventus_Udinese": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|chanceliga:FC Baník Ostrava_FC Hradec Králové": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|la_liga:Getafe_Valencia": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|serie_a:Milan_Parma": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|ligue1:OM_OGC Nice": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|la_liga:Ath Madrid_Betis": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|serie_a:Venezia_Sassuolo": {
+   "date": "2026-12-07 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|serie_a:Fiorentina_Cagliari": {
+   "date": "2026-12-07 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|la_liga:Sevilla_Malaga": {
+   "date": "2026-12-07 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Tipsport|nikeliga:KFC Komárno_MFK Dukla Banská Bystrica": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|nikeliga:MFK Zemplín Michalovce_ŠK Slovan Bratislava": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|nikeliga:MFK Ružomberok_AS Trenčín": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|nikeliga:MŠK Žilina_FC Spartak Trnava": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|nikeliga:FC DAC 1904 Dunajská Streda_MFK Skalica": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Tipsport|nikeliga:FC Košice_FK Železiarne Podbrezová": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|bundesliga:Bayern Munich_Paderborn": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|chanceliga:FK Pardubice_SK Slavia Praha": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|eredivisie:Telstar_FC Groningen": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|la_liga:Alaves_Espanol": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|ligue1:Toulouse FC_PSG": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|serie_a:Bologna_Roma": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|primeira_liga:Sp Lisbon_Maritimo": {
+   "date": "2026-12-04 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|premier_league:Chelsea_Liverpool": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|premier_league:Man United_Coventry": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|premier_league:Leeds_Ipswich": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|premier_league:Bournemouth_Hull": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|premier_league:Aston Villa_Crystal Palace": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|premier_league:Nott'm Forest_Brighton": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|premier_league:Brentford_Man City": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|bundesliga:Freiburg_Hoffenheim": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|bundesliga:Leverkusen_M'gladbach": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|bundesliga:Ein Frankfurt_Werder Bremen": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|bundesliga:Augsburg_FC Koln": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|bundesliga:RB Leipzig_Mainz": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|bundesliga:Union Berlin_Hamburg": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|la_liga:Santander_La Coruna": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|la_liga:Vallecano_Levante": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|la_liga:Villarreal_Sociedad": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|la_liga:Barcelona_Celta": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|serie_a:Monza_Como": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|serie_a:Frosinone_Inter": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|serie_a:Napoli_Lecce": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|ligue1:LOSC_AJ Auxerre": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|ligue1:RC Lens_Havre AC": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|ligue1:AS Monaco_Angers SCO": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|ligue1:Paris FC_LE Mans FC": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|ligue1:Strasbourg_FC Lorient": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|chanceliga:AC Sparta Praha_FK Mladá Boleslav": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|chanceliga:SK Sigma Olomouc_SK Artis Brno": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|chanceliga:1.FC Slovácko_FK Jablonec": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|chanceliga:FC Slovan Liberec_FC Zbrojovka Brno": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|eredivisie:AZ_PSV": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|eredivisie:Fortuna Sittard_PEC Zwolle": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|eredivisie:Sparta Rotterdam_N.E.C. Nijmegen": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|eredivisie:Willem II_Feyenoord": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|primeira_liga:Nacional_Benfica": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|primeira_liga:Santa Clara_Porto": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|primeira_liga:Sp Braga_Arouca": {
+   "date": "2026-12-05 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|premier_league:Everton_Fulham": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|premier_league:Newcastle_Sunderland": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|premier_league:Tottenham_Arsenal": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|ligue1:OM_OGC Nice": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|ligue1:Rennes_Brest": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|ligue1:Troyes_OL": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|bundesliga:Schalke 04_Dortmund": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|bundesliga:Elversberg_Stuttgart": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|la_liga:Osasuna_Elche": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|la_liga:Ath Bilbao_Real Madrid": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|la_liga:Getafe_Valencia": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|la_liga:Ath Madrid_Betis": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|serie_a:Genoa_Torino": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|serie_a:Lazio_Atalanta": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|serie_a:Juventus_Udinese": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|serie_a:Milan_Parma": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  },
+  "Fortuna|serie_a:Venezia_Sassuolo": {
+   "date": "2026-12-07 12:00",
+   "markets": [
+    "corners",
+    "shots_on_target"
+   ]
+  },
+  "Fortuna|serie_a:Fiorentina_Cagliari": {
+   "date": "2026-12-07 12:00",
+   "markets": [
+    "corners",
+    "shots_on_target"
+   ]
+  },
+  "Fortuna|la_liga:Sevilla_Malaga": {
+   "date": "2026-12-07 12:00",
+   "markets": [
+    "corners",
+    "shots_on_target"
+   ]
+  },
+  "Fortuna|primeira_liga:Estrela_Gil Vicente": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|primeira_liga:Rio Ave_Casa Pia": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|eredivisie:ADO Den Haag_Excelsior Rotterdam": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|eredivisie:Ajax_FC Utrecht": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|chanceliga:FC Baník Ostrava_FC Hradec Králové": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target"
+   ]
+  },
+  "Fortuna|chanceliga:Bohemians Praha 1905_FC Zlín": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target"
+   ]
+  },
+  "Fortuna|chanceliga:FC Viktoria Plzeň_FK Teplice": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target"
+   ]
+  },
+  "Fortuna|eredivisie:Go Ahead Eagles_FC Twente": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|eredivisie:sc Heerenveen_SC Cambuur": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|primeira_liga:Estoril_Guimaraes": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|primeira_liga:Famalicao_Academico Viseu": {
+   "date": "2026-12-06 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Fortuna|primeira_liga:Alverca_Moreirense": {
+   "date": "2026-12-07 12:00",
+   "markets": [
+    "corners"
+   ]
+  },
+  "Niké|nikeliga:MŠK Žilina_FC Spartak Trnava": {
+   "date": "2026-12-05 18:00",
+   "markets": [
+    "corners",
+    "fouls",
+    "shots_on_target",
+    "yellow_cards"
+   ]
+  }
+ }
+}

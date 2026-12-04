@@ -1,0 +1,277 @@
+{
+  "oid": "aeynaoyx07tbkpuv52ge66d5g",
+  "slug": "https://eredivisie.com/competition/match/cambuur-nec/",
+  "date": "2026-09-12",
+  "status": "full_time",
+  "attendance": 13454,
+  "referee": "Ingmar Oostrom",
+  "home_team": "SC Cambuur",
+  "away_team": "N.E.C. Nijmegen",
+  "home_score": 3,
+  "away_score": 0,
+  "home": {
+    "passes_accurate": {
+      "total": 169,
+      "first_half": 73,
+      "second_half": 96
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 16,
+      "first_half": 10,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 18,
+      "first_half": 12,
+      "second_half": 6
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 37,
+      "first_half": 32,
+      "second_half": 42
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 27,
+      "first_half": 19,
+      "second_half": 8
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "passes": {
+      "total": 258,
+      "first_half": 112,
+      "second_half": 146
+    },
+    "shots": {
+      "total": 16,
+      "first_half": 8,
+      "second_half": 8
+    },
+    "tackles": {
+      "total": 23,
+      "first_half": 12,
+      "second_half": 11
+    },
+    "totalThrows": {
+      "total": 21,
+      "first_half": 7,
+      "second_half": 14
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 340,
+      "first_half": 187,
+      "second_half": 153
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 18,
+      "first_half": 12,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 16,
+      "first_half": 10,
+      "second_half": 6
+    },
+    "goalKicks": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 62,
+      "first_half": 67,
+      "second_half": 57
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 22,
+      "first_half": 12,
+      "second_half": 10
+    },
+    "passes": {
+      "total": 429,
+      "first_half": 233,
+      "second_half": 196
+    },
+    "shots": {
+      "total": 10,
+      "first_half": 3,
+      "second_half": 7
+    },
+    "tackles": {
+      "total": 12,
+      "first_half": 8,
+      "second_half": 4
+    },
+    "totalThrows": {
+      "total": 23,
+      "first_half": 12,
+      "second_half": 11
+    },
+    "yellow_cards": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "formation": {
+      "total": 3421,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 21,
+      "team": "home",
+      "player": "I. Hamache",
+      "assist": "B. van Duijl",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 54,
+      "team": "home",
+      "player": "I. Hamache",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 92,
+      "team": "home",
+      "player": "I. Henstra",
+      "assist": "J. Amofa",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

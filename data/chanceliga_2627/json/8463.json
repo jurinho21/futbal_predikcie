@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8463-fcz-plz",
+  "meta": {
+    "home_team": "FC Zlín",
+    "away_team": "FC Viktoria Plzeň",
+    "round": "18. kolo, Základní část | pondělí 14/12/2026, 17:00 | Letná |",
+    "date": "14/12/2026 17:00",
+    "stadium": "Letná"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 11,
+        "away": 31
+      },
+      "góly_proti": {
+        "home": 31,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 173,
+        "away": 259
+      },
+      "úspěšnost_přihrávek": {
+        "home": 71.6,
+        "away": 83
+      },
+      "possession": {
+        "home": 39.2,
+        "away": 51.1
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8463
+}

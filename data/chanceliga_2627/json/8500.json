@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8500-art-zbr",
+  "meta": {
+    "home_team": "SK Artis Brno",
+    "away_team": "FC Zbrojovka Brno",
+    "round": "22. kolo, Základní část | sobota 20/02/2027 | ShipEx Aréna",
+    "stadium": "ShipEx Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 22,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 30,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 181,
+        "away": 168
+      },
+      "úspěšnost_přihrávek": {
+        "home": 77.5,
+        "away": 74.9
+      },
+      "possession": {
+        "home": 44.8,
+        "away": 43.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8500
+}

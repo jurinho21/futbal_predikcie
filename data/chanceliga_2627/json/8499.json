@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8499-hkr-fcz",
+  "meta": {
+    "home_team": "FC Hradec Králové",
+    "away_team": "FC Zlín",
+    "round": "22. kolo, Základní část | sobota 20/02/2027 | FINEP Arena",
+    "stadium": "FINEP Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 20,
+        "away": 11
+      },
+      "góly_proti": {
+        "home": 24,
+        "away": 31
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 211,
+        "away": 173
+      },
+      "úspěšnost_přihrávek": {
+        "home": 82.7,
+        "away": 71.6
+      },
+      "possession": {
+        "home": 51,
+        "away": 39.2
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8499
+}

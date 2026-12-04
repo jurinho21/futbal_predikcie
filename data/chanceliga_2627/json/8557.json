@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8557-tep-fcb",
+  "meta": {
+    "home_team": "FK Teplice",
+    "away_team": "FC Baník Ostrava",
+    "round": "29. kolo, Základní část | sobota 17/04/2027 | AGC Aréna Na Stínadlech",
+    "stadium": "AGC Aréna Na Stínadlech"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 26,
+        "away": 14
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 31
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 238,
+        "away": 212
+      },
+      "úspěšnost_přihrávek": {
+        "home": 79,
+        "away": 79.3
+      },
+      "possession": {
+        "home": 45.5,
+        "away": 49.6
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8557
+}

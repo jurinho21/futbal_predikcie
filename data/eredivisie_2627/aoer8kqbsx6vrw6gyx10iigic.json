@@ -1,0 +1,315 @@
+{
+  "oid": "aoer8kqbsx6vrw6gyx10iigic",
+  "slug": "https://eredivisie.com/competition/match/cambuur-az/",
+  "date": "2026-10-18",
+  "status": "full_time",
+  "attendance": 14741,
+  "referee": "Stan Teuben",
+  "home_team": "SC Cambuur",
+  "away_team": "AZ",
+  "home_score": 2,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 219,
+      "first_half": 155,
+      "second_half": 64
+    },
+    "shots_blocked": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 7,
+      "second_half": 4
+    },
+    "fouls_won": {
+      "total": 14,
+      "first_half": 7,
+      "second_half": 7
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "shots_on_target": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 35,
+      "first_half": 42,
+      "second_half": 28
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "secondYellow": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 35,
+      "first_half": 12,
+      "second_half": 23
+    },
+    "passes": {
+      "total": 296,
+      "first_half": 191,
+      "second_half": 105
+    },
+    "totalRedCard": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "tackles": {
+      "total": 21,
+      "first_half": 4,
+      "second_half": 17
+    },
+    "totalThrows": {
+      "total": 12,
+      "first_half": 8,
+      "second_half": 4
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 2,
+      "second_half": 8
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 450,
+      "first_half": 210,
+      "second_half": 240
+    },
+    "shots_blocked": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "fouls": {
+      "total": 15,
+      "first_half": 7,
+      "second_half": 8
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 7,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 64,
+      "first_half": 57,
+      "second_half": 71
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 16,
+      "first_half": 9,
+      "second_half": 7
+    },
+    "passes": {
+      "total": 533,
+      "first_half": 258,
+      "second_half": 275
+    },
+    "shots": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "tackles": {
+      "total": 17,
+      "first_half": 10,
+      "second_half": 7
+    },
+    "totalThrows": {
+      "total": 23,
+      "first_half": 11,
+      "second_half": 12
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "tackles_won": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 7,
+      "team": "home",
+      "player": "N. Binder",
+      "assist": "J. Çeka",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 26,
+      "team": "away",
+      "player": "R. Daal",
+      "assist": "P. Koopmeiners",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 39,
+      "team": "home",
+      "player": "I. Hamache",
+      "assist": "B. van Duijl",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 83,
+      "team": "away",
+      "player": "M. Meerdink",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 2
+    }
+  ]
+}

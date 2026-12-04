@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8553-fkj-art",
+  "meta": {
+    "home_team": "FK Jablonec",
+    "away_team": "SK Artis Brno",
+    "round": "29. kolo, Základní část | sobota 17/04/2027 | Stadion Střelnice",
+    "stadium": "Stadion Střelnice"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 22
+      },
+      "góly_proti": {
+        "home": 21,
+        "away": 30
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 240,
+        "away": 181
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.8,
+        "away": 77.5
+      },
+      "possession": {
+        "home": 53,
+        "away": 44.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8553
+}

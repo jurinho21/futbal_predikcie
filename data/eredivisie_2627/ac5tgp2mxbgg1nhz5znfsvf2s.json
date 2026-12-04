@@ -1,0 +1,283 @@
+{
+  "oid": "ac5tgp2mxbgg1nhz5znfsvf2s",
+  "slug": "https://eredivisie.com/competition/match/ado-den-haag-fortuna-sittard/",
+  "date": "2026-09-06",
+  "status": "full_time",
+  "attendance": 13596,
+  "referee": "Ingmar Oostrom",
+  "home_team": "ADO Den Haag",
+  "away_team": "Fortuna Sittard",
+  "home_score": 2,
+  "away_score": 3,
+  "home": {
+    "passes_accurate": {
+      "total": 410,
+      "first_half": 197,
+      "second_half": 213
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 17,
+      "first_half": 8,
+      "second_half": 9
+    },
+    "fouls_won": {
+      "total": 16,
+      "first_half": 7,
+      "second_half": 9
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 58,
+      "first_half": 50,
+      "second_half": 67
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 13,
+      "first_half": 7,
+      "second_half": 6
+    },
+    "offsides": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 473,
+      "first_half": 222,
+      "second_half": 251
+    },
+    "shots": {
+      "total": 11,
+      "first_half": 3,
+      "second_half": 8
+    },
+    "tackles": {
+      "total": 21,
+      "first_half": 11,
+      "second_half": 10
+    },
+    "totalThrows": {
+      "total": 17,
+      "first_half": 8,
+      "second_half": 9
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 286,
+      "first_half": 192,
+      "second_half": 94
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 16,
+      "first_half": 7,
+      "second_half": 9
+    },
+    "fouls_won": {
+      "total": 17,
+      "first_half": 8,
+      "second_half": 9
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 13,
+      "first_half": 3,
+      "second_half": 10
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 41,
+      "first_half": 49,
+      "second_half": 33
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "substitutions": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "clearances": {
+      "total": 31,
+      "first_half": 10,
+      "second_half": 21
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 357,
+      "first_half": 225,
+      "second_half": 132
+    },
+    "shots": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "tackles": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "totalThrows": {
+      "total": 21,
+      "first_half": 10,
+      "second_half": 11
+    },
+    "yellow_cards": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "formation": {
+      "total": 532,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 29,
+      "team": "away",
+      "player": "M. Ihattaren",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 34,
+      "team": "away",
+      "player": "L. Zeefuik",
+      "assist": "M. Ihattaren",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 59,
+      "team": "home",
+      "player": "Y. Eduardo",
+      "assist": "E. Rottier",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 62,
+      "team": "away",
+      "player": "M. Ihattaren",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 91,
+      "team": "home",
+      "player": "J. Bal",
+      "assist": "J. Kilo",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

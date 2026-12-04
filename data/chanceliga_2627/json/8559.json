@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8559-lib-plz",
+  "meta": {
+    "home_team": "FC Slovan Liberec",
+    "away_team": "FC Viktoria Plzeň",
+    "round": "30. kolo, Základní část | sobota 24/04/2027 | Stadión U Nisy",
+    "stadium": "Stadión U Nisy"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 31
+      },
+      "góly_proti": {
+        "home": 12,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 274,
+        "away": 259
+      },
+      "úspěšnost_přihrávek": {
+        "home": 74.3,
+        "away": 83
+      },
+      "possession": {
+        "home": 45.3,
+        "away": 51.1
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8559
+}

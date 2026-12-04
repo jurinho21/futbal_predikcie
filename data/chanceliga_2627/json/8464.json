@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8464-sks-lib",
+  "meta": {
+    "home_team": "SK Slavia Praha",
+    "away_team": "FC Slovan Liberec",
+    "round": "18. kolo, Základní část | neděle 13/12/2026, 18:00 | Fortuna Arena |",
+    "date": "13/12/2026 18:00",
+    "stadium": "Fortuna Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 41,
+        "away": 24
+      },
+      "góly_proti": {
+        "home": 10,
+        "away": 12
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 310,
+        "away": 274
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.3,
+        "away": 74.3
+      },
+      "possession": {
+        "home": 57.3,
+        "away": 45.3
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8464
+}

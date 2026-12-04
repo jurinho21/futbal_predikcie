@@ -1,0 +1,339 @@
+{
+  "oid": "an09vtj26jcuqqt71dr5yy2ac",
+  "slug": "https://eredivisie.com/competition/match/telstar-feyenoord/",
+  "date": "2026-10-17",
+  "status": "full_time",
+  "attendance": 5463,
+  "referee": "Jeroen Manschot",
+  "home_team": "Telstar",
+  "away_team": "Feyenoord",
+  "home_score": 3,
+  "away_score": 4,
+  "home": {
+    "passes_accurate": {
+      "total": 430,
+      "first_half": 176,
+      "second_half": 254
+    },
+    "shots_blocked": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "corners_taken": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "fouls": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "shots_on_target": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 51,
+      "first_half": 46,
+      "second_half": 56
+    },
+    "saves": {
+      "total": 6,
+      "first_half": 5,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "passes": {
+      "total": 490,
+      "first_half": 207,
+      "second_half": 283
+    },
+    "shots": {
+      "total": 23,
+      "first_half": 12,
+      "second_half": 11
+    },
+    "tackles": {
+      "total": 25,
+      "first_half": 8,
+      "second_half": 17
+    },
+    "totalThrows": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "tackles_won": {
+      "total": 14,
+      "first_half": 5,
+      "second_half": 9
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 401,
+      "first_half": 209,
+      "second_half": 192
+    },
+    "shots_blocked": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "corners_taken": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "fouls": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 7,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "goals": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "shots_on_target": {
+      "total": 11,
+      "first_half": 9,
+      "second_half": 2
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 48,
+      "first_half": 53,
+      "second_half": 43
+    },
+    "saves": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 17,
+      "first_half": 5,
+      "second_half": 12
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 451,
+      "first_half": 233,
+      "second_half": 218
+    },
+    "shots": {
+      "total": 21,
+      "first_half": 12,
+      "second_half": 9
+    },
+    "tackles": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "totalThrows": {
+      "total": 16,
+      "first_half": 9,
+      "second_half": 7
+    },
+    "yellow_cards": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "corners": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "tackles_won": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 1,
+      "team": "away",
+      "player": "G. Diarra",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 21,
+      "team": "away",
+      "player": "Nacho Ferri",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 30,
+      "team": "home",
+      "player": "T. Owusu",
+      "assist": "N. Shenkman",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 32,
+      "team": "away",
+      "player": "S. Steijn",
+      "assist": "G. Read",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 37,
+      "team": "home",
+      "player": "P. Brouwer",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 57,
+      "team": "away",
+      "player": "S. Steijn",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 2
+    },
+    {
+      "minute": 69,
+      "team": "home",
+      "player": "N. Shenkman",
+      "assist": "S. Valk",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

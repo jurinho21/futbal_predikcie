@@ -1,0 +1,32 @@
+tip_id,recorded_at,match_id,home_team,away_team,match_date,market,bet_type,line,direction,model_prob,model_odds,bm_odds,edge,stake,status,actual_value,profit,recommendation,flag,other_odds,closing_odds,closing_other_odds,book,model_version,closing_at,rules_version
+9e068362d2a9,2026-12-04 02:00,SP1_20261204_ALAVES_ESPANOL,Alaves,Espanol,2026-12-04 21:00,fouls,home,13.5,O,0.5091,1.96,2.3,0.1709,1.0,pending,,,recommend,,U=1.52,2.3,U=1.52,Fortuna,e824545,2026-12-04 10:46,15b56cd
+2e85fdae8f17,2026-12-04 02:00,SP1_20261206_ATHBILBA_REALMADR,Ath Bilbao,Real Madrid,2026-12-06 16:15,corners,home,5.5,O,0.436,2.29,2.91,0.2688,1.0,pending,,,watch,,U=1.36,,,Tipsport,e824545,,15b56cd
+dcff917f6642,2026-12-04 02:00,SP1_20261206_ATHMADRI_BETIS,Ath Madrid,Betis,2026-12-06 21:00,corners,total,12.5,O,0.3276,3.05,3.7,0.2121,1.0,pending,,,watch,,U=1.24,,,Tipsport,e824545,,15b56cd
+8c33fe0280c5,2026-12-04 02:21,SP1_20261206_ATHBILBA_REALMADR,Ath Bilbao,Real Madrid,2026-12-06 16:15,corners,1x2,0,1,0.4642,2.15,2.5,0.1605,1.0,pending,,,watch,,X=7.88;2=1.73,,,Tipsport,e824545,,15b56cd
+7da8dc49a7b8,2026-12-04 02:00,SP1_20261205_VALLECAN_LEVANTE,Vallecano,Levante,2026-12-05 16:15,corners,total,12.5,O,0.307,3.26,3.76,0.1543,1.0,pending,,,watch,,U=1.23,,,Tipsport,e824545,,15b56cd
+6db94a1445ca,2026-12-04 02:00,SP1_20261207_SEVILLA_MALAGA,Sevilla,Malaga,2026-12-07 21:00,corners,home,4.5,U,0.4026,2.48,2.82,0.1353,1.0,pending,,,watch,,O=1.38,,,Tipsport,e824545,,15b56cd
+b734435c8967,2026-12-04 02:00,SP1_20261205_BARCELON_CELTA,Barcelona,Celta,2026-12-05 21:00,corners,away,2.5,O,0.4592,2.18,2.43,0.1159,1.0,pending,,,watch,,U=1.49,,,Tipsport,e824545,,15b56cd
+01742469339a,2026-12-04 02:00,SP1_20261204_ALAVES_ESPANOL,Alaves,Espanol,2026-12-04 21:00,yellow_cards,total,6.5,O,0.3288,3.04,3.36,0.1048,1.0,pending,,,watch,,U=1.28,3.36,U=1.28,Tipsport,e824545,2026-12-04 09:10,15b56cd
+4d3b62467faf,2026-12-04 10:57,SP1_20261205_BARCELON_CELTA,Barcelona,Celta,2026-12-05 21:00,shots_on_target,home,7.5,U,0.4997,2.0,2.25,0.1243,1.0,pending,,,recommend,,O=1.55,,,Fortuna,e824545,,15b56cd
+f79a97582cbe,2026-12-04 10:57,SP1_20261205_SANTANDE_LACORUNA,Santander,La Coruna,2026-12-05 14:00,shots_on_target,1x2,0,1,0.6687,1.5,1.68,0.1234,1.0,pending,,,recommend,,X=9.0;2=2.55,,,Fortuna,e824545,,15b56cd
+a7976a04bb84,2026-12-04 11:34,SP1_20261207_SEVILLA_MALAGA,Sevilla,Malaga,2026-12-07 21:00,shots_on_target,away,3.5,O,0.4037,2.48,2.85,0.1505,1.0,pending,,,recommend,,U=1.35,,,Fortuna,e824545,,15b56cd
+55fab0c7db80,2026-12-04 11:34,SP1_20261206_GETAFE_VALENCIA,Getafe,Valencia,2026-12-06 18:30,shots_on_target,away,2.5,U,0.4507,2.22,2.55,0.1493,1.0,pending,,,recommend,,O=1.42,,,Fortuna,e824545,,15b56cd
+edb04dac26b7,2026-12-04 11:34,SP1_20261206_ATHBILBA_REALMADR,Ath Bilbao,Real Madrid,2026-12-06 16:15,shots_on_target,home,4.5,O,0.4857,2.06,2.3,0.1171,1.0,pending,,,recommend,,U=1.52,,,Fortuna,e824545,,15b56cd
+aba757e0a37c,2026-12-04 11:34,SP1_20261206_ATHMADRI_BETIS,Ath Madrid,Betis,2026-12-06 21:00,fouls,total,20.5,U,0.4633,2.16,3.0,0.3899,1.0,pending,,,recommend,veľký edge,O=1.32,,,Fortuna,e824545,,15b56cd
+56d1b22de2e9,2026-12-04 11:34,SP1_20261206_ATHBILBA_REALMADR,Ath Bilbao,Real Madrid,2026-12-06 16:15,shots_on_target,1x2,0,1,0.3318,3.01,3.6,0.1945,1.0,pending,,,watch,,X=9.5;2=1.4,,,Fortuna,e824545,,15b56cd
+fee9bfc74286,2026-12-04 11:34,SP1_20261206_ATHMADRI_BETIS,Ath Madrid,Betis,2026-12-06 21:00,yellow_cards,1x2,0,X,0.2609,3.83,4.5,0.1741,1.0,pending,,,watch,,1=2.75;2=1.9,,,Fortuna,e824545,,15b56cd
+db06a69a4a1e,2026-12-04 11:34,SP1_20261207_SEVILLA_MALAGA,Sevilla,Malaga,2026-12-07 21:00,shots_on_target,away,4.5,O,0.2345,4.26,5.0,0.1725,1.0,pending,,,watch,,U=1.13,,,Fortuna,e824545,,15b56cd
+49513048f2ea,2026-12-04 11:34,SP1_20261206_GETAFE_VALENCIA,Getafe,Valencia,2026-12-06 18:30,yellow_cards,1x2,0,X,0.2425,4.12,4.75,0.1519,1.0,pending,,,watch,,1=2.6;2=1.9,,,Fortuna,e824545,,15b56cd
+677397065c11,2026-12-04 11:34,SP1_20261206_ATHMADRI_BETIS,Ath Madrid,Betis,2026-12-06 21:00,yellow_cards,away,2.5,U,0.6576,1.52,1.75,0.1508,1.0,pending,,,watch,,O=1.95,,,Fortuna,e824545,,15b56cd
+fbd9ee552e78,2026-12-04 11:34,SP1_20261206_ATHBILBA_REALMADR,Ath Bilbao,Real Madrid,2026-12-06 16:15,fouls,away,8.5,U,0.473,2.11,2.4,0.1352,1.0,pending,,,watch,,O=1.48,,,Fortuna,e824545,,15b56cd
+7ed60581d8e3,2026-12-04 11:34,SP1_20261206_GETAFE_VALENCIA,Getafe,Valencia,2026-12-06 18:30,yellow_cards,away,2.5,U,0.5774,1.73,1.95,0.1259,1.0,pending,,,watch,,O=1.78,,,Fortuna,e824545,,15b56cd
+a55bf586fd13,2026-12-04 11:34,SP1_20261206_ATHBILBA_REALMADR,Ath Bilbao,Real Madrid,2026-12-06 16:15,yellow_cards,1x2,0,X,0.2607,3.84,4.25,0.108,1.0,pending,,,watch,,1=2.05;2=2.55,,,Fortuna,e824545,,15b56cd
+900d76c3e187,2026-12-04 11:34,SP1_20261206_OSASUNA_ELCHE,Osasuna,Elche,2026-12-06 14:00,yellow_cards,home,2.5,O,0.4158,2.41,2.65,0.1019,1.0,pending,,,watch,,U=1.42,,,Fortuna,e824545,,15b56cd
+1fbf5d92c626,2026-12-04 20:32,SP1_20261205_BARCELON_CELTA,Barcelona,Celta,2026-12-05 21:00,fouls,total,24.5,O,0.4004,2.5,2.95,0.1812,1.0,pending,,,recommend,,U=1.35,,,Fortuna,e824545,,15b56cd
+a1c40c617df4,2026-12-04 20:32,SP1_20261205_SANTANDE_LACORUNA,Santander,La Coruna,2026-12-05 14:00,fouls,total,21.5,U,0.3687,2.71,3.2,0.1798,1.0,pending,,,recommend,,O=1.3,,,Fortuna,e824545,,15b56cd
+ad308e2ebe67,2026-12-04 20:32,SP1_20261205_BARCELON_CELTA,Barcelona,Celta,2026-12-05 21:00,yellow_cards,home,1.5,O,0.5523,1.81,2.45,0.3531,1.0,pending,,,watch,podozrivý edge,U=1.5,,,Fortuna,e824545,,15b56cd
+feac637c35a9,2026-12-04 20:32,SP1_20261205_BARCELON_CELTA,Barcelona,Celta,2026-12-05 21:00,yellow_cards,1x2,0,1,0.3306,3.02,4.01,0.3257,1.0,pending,,,watch,veľký edge,X=3.98;2=1.65,,,Tipsport,e824545,,15b56cd
+c5553db6d7f7,2026-12-04 20:32,SP1_20261205_VILLARRE_SOCIEDAD,Villarreal,Sociedad,2026-12-05 18:30,yellow_cards,total,3.5,U,0.4431,2.26,2.87,0.2717,1.0,pending,,,watch,,O=1.35,,,Fortuna,e824545,,15b56cd
+ca6da31d2bbb,2026-12-04 20:32,SP1_20261205_VILLARRE_SOCIEDAD,Villarreal,Sociedad,2026-12-05 18:30,yellow_cards,1x2,0,X,0.269,3.72,4.5,0.2105,1.0,pending,,,watch,,1=2.95;2=1.8,,,Fortuna,e824545,,15b56cd
+b138617fdf90,2026-12-04 20:32,SP1_20261205_SANTANDE_LACORUNA,Santander,La Coruna,2026-12-05 14:00,yellow_cards,total,3.5,U,0.4064,2.46,2.97,0.207,1.0,pending,,,watch,,O=1.34,,,Tipsport,e824545,,15b56cd
+4982bcd165dd,2026-12-04 20:32,SP1_20261205_SANTANDE_LACORUNA,Santander,La Coruna,2026-12-05 14:00,yellow_cards,1x2,0,X,0.263,3.8,4.5,0.1835,1.0,pending,,,watch,,1=2.6;2=1.95,,,Fortuna,e824545,,15b56cd

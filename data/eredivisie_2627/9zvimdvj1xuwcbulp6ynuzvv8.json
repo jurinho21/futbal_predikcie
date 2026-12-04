@@ -1,0 +1,285 @@
+{
+  "oid": "9zvimdvj1xuwcbulp6ynuzvv8",
+  "slug": "https://eredivisie.com/competition/match/telstar-sparta-rotterdam/",
+  "date": "2026-08-14",
+  "status": "full_time",
+  "attendance": 5320,
+  "referee": "Ingmar Oostrom",
+  "home_team": "Telstar",
+  "away_team": "Sparta Rotterdam",
+  "home_score": 1,
+  "away_score": 3,
+  "home": {
+    "passes_accurate": {
+      "total": 425,
+      "first_half": 206,
+      "second_half": 219
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "fouls_won": {
+      "total": 17,
+      "first_half": 8,
+      "second_half": 9
+    },
+    "goalKicks": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 60,
+      "first_half": 53,
+      "second_half": 68
+    },
+    "saves": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 19,
+      "first_half": 13,
+      "second_half": 6
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 509,
+      "first_half": 248,
+      "second_half": 261
+    },
+    "shots": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 7,
+      "second_half": 11
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 256,
+      "first_half": 172,
+      "second_half": 84
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 3,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 17,
+      "first_half": 8,
+      "second_half": 9
+    },
+    "fouls_won": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "assists": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 4,
+      "first_half": 4,
+      "second_half": 0
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "possession": {
+      "total": 39,
+      "first_half": 46,
+      "second_half": 31
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 56,
+      "first_half": 17,
+      "second_half": 39
+    },
+    "passes": {
+      "total": 326,
+      "first_half": 203,
+      "second_half": 123
+    },
+    "shots": {
+      "total": 16,
+      "first_half": 9,
+      "second_half": 7
+    },
+    "tackles": {
+      "total": 23,
+      "first_half": 6,
+      "second_half": 17
+    },
+    "totalThrows": {
+      "total": 13,
+      "first_half": 8,
+      "second_half": 5
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 2,
+      "second_half": 8
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 6,
+      "team": "away",
+      "player": "M. Young",
+      "assist": "N. Þórisson",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 53,
+      "team": "away",
+      "player": "N. Þórisson",
+      "assist": "S. Mito",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 91,
+      "team": "home",
+      "player": "A. Soualhia",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 97,
+      "team": "away",
+      "player": "R. van Cruijsen",
+      "assist": "B. Kuipers",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

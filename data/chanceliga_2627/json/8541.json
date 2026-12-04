@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8541-fcz-art",
+  "meta": {
+    "home_team": "FC Zlín",
+    "away_team": "SK Artis Brno",
+    "round": "27. kolo, Základní část | sobota 03/04/2027 | Letná",
+    "stadium": "Letná"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 11,
+        "away": 22
+      },
+      "góly_proti": {
+        "home": 31,
+        "away": 30
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 173,
+        "away": 181
+      },
+      "úspěšnost_přihrávek": {
+        "home": 71.6,
+        "away": 77.5
+      },
+      "possession": {
+        "home": 39.2,
+        "away": 44.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8541
+}

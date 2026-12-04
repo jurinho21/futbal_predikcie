@@ -1,0 +1,328 @@
+{
+  "oid": "b026n3822x4cr5zfrxl1brlsk",
+  "slug": "https://eredivisie.com/competition/match/feyenoord-excelsior/",
+  "date": "2026-11-21",
+  "status": "full_time",
+  "attendance": 47500,
+  "referee": "Robin Hensgens",
+  "home_team": "Feyenoord",
+  "away_team": "Excelsior Rotterdam",
+  "home_score": 2,
+  "away_score": 3,
+  "home": {
+    "passes_accurate": {
+      "total": 563,
+      "first_half": 321,
+      "second_half": 242
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "fouls": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "fouls_won": {
+      "total": 19,
+      "first_half": 4,
+      "second_half": 15
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 71,
+      "first_half": 71,
+      "second_half": 70
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 10,
+      "first_half": 3,
+      "second_half": 7
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 13,
+      "first_half": 4,
+      "second_half": 9
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 653,
+      "first_half": 371,
+      "second_half": 282
+    },
+    "shots": {
+      "total": 16,
+      "first_half": 5,
+      "second_half": 11
+    },
+    "tackles": {
+      "total": 17,
+      "first_half": 7,
+      "second_half": 10
+    },
+    "totalThrows": {
+      "total": 24,
+      "first_half": 14,
+      "second_half": 10
+    },
+    "corners": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "tackles_won": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 176,
+      "first_half": 98,
+      "second_half": 78
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 19,
+      "first_half": 4,
+      "second_half": 15
+    },
+    "fouls_won": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 15,
+      "first_half": 6,
+      "second_half": 9
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "ownGoals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 28,
+      "first_half": 28,
+      "second_half": 29
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 41,
+      "first_half": 21,
+      "second_half": 20
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 268,
+      "first_half": 151,
+      "second_half": 117
+    },
+    "shots": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "tackles": {
+      "total": 11,
+      "first_half": 3,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 12,
+      "first_half": 6,
+      "second_half": 6
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 2,
+      "team": "home",
+      "player": "G. Read",
+      "assist": "J. Schaken",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 6,
+      "team": "away",
+      "player": "Mario Domínguez",
+      "assist": "Á. Þorsteinsson",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 40,
+      "team": "away",
+      "player": "I. Yegoian",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 1
+    },
+    {
+      "minute": 58,
+      "team": "away",
+      "player": "C. Widell",
+      "assist": "A. Sliti",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 67,
+      "team": "away",
+      "player": "J. Plug",
+      "assist": "",
+      "type": "own_goal",
+      "period": 2
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8485-sks-acs",
+  "meta": {
+    "home_team": "SK Slavia Praha",
+    "away_team": "AC Sparta Praha",
+    "round": "20. kolo, Základní část | sobota 06/02/2027 | Fortuna Arena",
+    "stadium": "Fortuna Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 41,
+        "away": 30
+      },
+      "góly_proti": {
+        "home": 10,
+        "away": 17
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 310,
+        "away": 262
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.3,
+        "away": 86.8
+      },
+      "possession": {
+        "home": 57.3,
+        "away": 61.9
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8485
+}

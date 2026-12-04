@@ -1,0 +1,314 @@
+{
+  "oid": "apte3gvd022n8621h69ju6k9g",
+  "slug": "https://eredivisie.com/competition/match/willem-ii-cambuur/",
+  "date": "2026-10-24",
+  "status": "full_time",
+  "attendance": 14900,
+  "referee": "Dennis Johan Higler",
+  "home_team": "Willem II",
+  "away_team": "SC Cambuur",
+  "home_score": 1,
+  "away_score": 6,
+  "home": {
+    "passes_accurate": {
+      "total": 268,
+      "first_half": 94,
+      "second_half": 174
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "fouls": {
+      "total": 17,
+      "first_half": 11,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "ownGoals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 51,
+      "first_half": 40,
+      "second_half": 62
+    },
+    "saves": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 26,
+      "first_half": 14,
+      "second_half": 12
+    },
+    "passes": {
+      "total": 371,
+      "first_half": 144,
+      "second_half": 227
+    },
+    "shots": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "tackles": {
+      "total": 23,
+      "first_half": 8,
+      "second_half": 15
+    },
+    "totalThrows": {
+      "total": 23,
+      "first_half": 7,
+      "second_half": 16
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "tackles_won": {
+      "total": 14,
+      "first_half": 5,
+      "second_half": 9
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 263,
+      "first_half": 165,
+      "second_half": 98
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "fouls_won": {
+      "total": 15,
+      "first_half": 9,
+      "second_half": 6
+    },
+    "assists": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 7,
+      "first_half": 5,
+      "second_half": 2
+    },
+    "goals": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "shots_on_target": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "possession": {
+      "total": 48,
+      "first_half": 59,
+      "second_half": 37
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 34,
+      "first_half": 14,
+      "second_half": 20
+    },
+    "passes": {
+      "total": 371,
+      "first_half": 226,
+      "second_half": 145
+    },
+    "shots": {
+      "total": 19,
+      "first_half": 11,
+      "second_half": 8
+    },
+    "tackles": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 11,
+      "second_half": 7
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 4141,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 9,
+      "team": "away",
+      "player": "N. Binder",
+      "assist": "M. Costarelli",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 13,
+      "team": "away",
+      "player": "I. Hamache",
+      "assist": "M. Costarelli",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 18,
+      "team": "home",
+      "player": "N. Tjoe-A-On",
+      "assist": "",
+      "type": "own_goal",
+      "period": 1
+    },
+    {
+      "minute": 58,
+      "team": "away",
+      "player": "N. Binder",
+      "assist": "I. Hamache",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 62,
+      "team": "away",
+      "player": "R. El Arguioui",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 82,
+      "team": "home",
+      "player": "A. Zarrouk",
+      "assist": "D. Haen",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 89,
+      "team": "away",
+      "player": "J. Çeka",
+      "assist": "W. Kooistra",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8555-hkr-fcs",
+  "meta": {
+    "home_team": "FC Hradec Králové",
+    "away_team": "1.FC Slovácko",
+    "round": "29. kolo, Základní část | sobota 17/04/2027 | FINEP Arena",
+    "stadium": "FINEP Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 20,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 24,
+        "away": 32
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 211,
+        "away": 220
+      },
+      "úspěšnost_přihrávek": {
+        "home": 82.7,
+        "away": 84.1
+      },
+      "possession": {
+        "home": 51,
+        "away": 53.4
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8555
+}

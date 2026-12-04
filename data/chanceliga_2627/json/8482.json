@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8482-art-fkp",
+  "meta": {
+    "home_team": "SK Artis Brno",
+    "away_team": "FK Pardubice",
+    "round": "20. kolo, Základní část | sobota 06/02/2027 | ShipEx Aréna",
+    "stadium": "ShipEx Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 22,
+        "away": 20
+      },
+      "góly_proti": {
+        "home": 30,
+        "away": 22
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 181,
+        "away": 224
+      },
+      "úspěšnost_přihrávek": {
+        "home": 77.5,
+        "away": 79.3
+      },
+      "possession": {
+        "home": 44.8,
+        "away": 46.7
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8482
+}

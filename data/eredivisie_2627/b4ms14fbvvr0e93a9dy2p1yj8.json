@@ -1,0 +1,290 @@
+{
+  "oid": "b4ms14fbvvr0e93a9dy2p1yj8",
+  "slug": "https://eredivisie.com/competition/match/cambuur-sparta-rotterdam/",
+  "date": "2026-11-28",
+  "status": "full_time",
+  "attendance": 14117,
+  "referee": "Martin van den Kerkhof",
+  "home_team": "SC Cambuur",
+  "away_team": "Sparta Rotterdam",
+  "home_score": 2,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 370,
+      "first_half": 197,
+      "second_half": 173
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "fouls": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "fouls_won": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 55,
+      "first_half": 55,
+      "second_half": 54
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 33,
+      "first_half": 16,
+      "second_half": 17
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 462,
+      "first_half": 247,
+      "second_half": 215
+    },
+    "shots": {
+      "total": 17,
+      "first_half": 10,
+      "second_half": 7
+    },
+    "tackles": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "totalThrows": {
+      "total": 17,
+      "first_half": 9,
+      "second_half": 8
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "tackles_won": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 290,
+      "first_half": 151,
+      "second_half": 139
+    },
+    "shots_blocked": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 16,
+      "first_half": 11,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 45,
+      "first_half": 44,
+      "second_half": 45
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 43,
+      "first_half": 21,
+      "second_half": 22
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 379,
+      "first_half": 202,
+      "second_half": 177
+    },
+    "shots": {
+      "total": 14,
+      "first_half": 3,
+      "second_half": 11
+    },
+    "tackles": {
+      "total": 22,
+      "first_half": 10,
+      "second_half": 12
+    },
+    "totalThrows": {
+      "total": 15,
+      "first_half": 5,
+      "second_half": 10
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 14,
+      "first_half": 5,
+      "second_half": 9
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 16,
+      "team": "home",
+      "player": "I. Hamache",
+      "assist": "M. Costarelli",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 47,
+      "team": "away",
+      "player": "M. Zonneveld",
+      "assist": "J. Baas",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 50,
+      "team": "home",
+      "player": "R. El Arguioui",
+      "assist": "I. Hamache",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 64,
+      "team": "away",
+      "player": "J. Ideho",
+      "assist": "M. van Bergen",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

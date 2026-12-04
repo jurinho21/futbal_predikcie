@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8488-boh-sig",
+  "meta": {
+    "home_team": "Bohemians Praha 1905",
+    "away_team": "SK Sigma Olomouc",
+    "round": "21. kolo, Základní část | sobota 13/02/2027 | Ďolíček",
+    "stadium": "Ďolíček"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 24
+      },
+      "góly_proti": {
+        "home": 18,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 219,
+        "away": 196
+      },
+      "úspěšnost_přihrávek": {
+        "home": 78.6,
+        "away": 84.4
+      },
+      "possession": {
+        "home": 48.8,
+        "away": 53.6
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8488
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8481-sig-fcb",
+  "meta": {
+    "home_team": "SK Sigma Olomouc",
+    "away_team": "FC Baník Ostrava",
+    "round": "20. kolo, Základní část | sobota 06/02/2027 | Andrův stadión",
+    "stadium": "Andrův stadión"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 14
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 31
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 196,
+        "away": 212
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.4,
+        "away": 79.3
+      },
+      "possession": {
+        "home": 53.6,
+        "away": 49.6
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8481
+}

@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8455-acs-mbl",
+  "meta": {
+    "home_team": "AC Sparta Praha",
+    "away_team": "FK Mladá Boleslav",
+    "round": "17. kolo, Základní část | sobota 05/12/2026, 18:00 | epet ARENA |",
+    "date": "05/12/2026 18:00",
+    "stadium": "epet ARENA"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 30,
+        "away": 26
+      },
+      "góly_proti": {
+        "home": 17,
+        "away": 17
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 262,
+        "away": 197
+      },
+      "úspěšnost_přihrávek": {
+        "home": 86.8,
+        "away": 84.7
+      },
+      "possession": {
+        "home": 61.9,
+        "away": 55.1
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8455
+}

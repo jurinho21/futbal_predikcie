@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8502-sks-tep",
+  "meta": {
+    "home_team": "SK Slavia Praha",
+    "away_team": "FK Teplice",
+    "round": "22. kolo, Základní část | sobota 20/02/2027 | Fortuna Arena",
+    "stadium": "Fortuna Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 41,
+        "away": 26
+      },
+      "góly_proti": {
+        "home": 10,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 310,
+        "away": 238
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.3,
+        "away": 79
+      },
+      "possession": {
+        "home": 57.3,
+        "away": 45.5
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8502
+}

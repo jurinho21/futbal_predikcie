@@ -1,0 +1,300 @@
+{
+  "oid": "a4fiv529f5uc2b9x1ykjnr8d0",
+  "slug": "https://eredivisie.com/competition/match/go-ahead-eagles-ado-den-haag/",
+  "date": "2026-08-23",
+  "status": "full_time",
+  "attendance": 9524,
+  "referee": "Sander van der Eijk",
+  "home_team": "Go Ahead Eagles",
+  "away_team": "ADO Den Haag",
+  "home_score": 3,
+  "away_score": 1,
+  "home": {
+    "passes_accurate": {
+      "total": 342,
+      "first_half": 217,
+      "second_half": 125
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "fouls": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "fouls_won": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "assists": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "possession": {
+      "total": 46,
+      "first_half": 54,
+      "second_half": 37
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 21,
+      "first_half": 12,
+      "second_half": 9
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "passes": {
+      "total": 428,
+      "first_half": 263,
+      "second_half": 165
+    },
+    "shots": {
+      "total": 11,
+      "first_half": 1,
+      "second_half": 10
+    },
+    "tackles": {
+      "total": 10,
+      "first_half": 2,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 12,
+      "second_half": 6
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "tackles_won": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 413,
+      "first_half": 176,
+      "second_half": 237
+    },
+    "shots_blocked": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "fouls_won": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "shots_on_target": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 53,
+      "first_half": 45,
+      "second_half": 62
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 8,
+      "first_half": 1,
+      "second_half": 7
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 42,
+      "first_half": 18,
+      "second_half": 24
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 495,
+      "first_half": 215,
+      "second_half": 280
+    },
+    "shots": {
+      "total": 16,
+      "first_half": 5,
+      "second_half": 11
+    },
+    "tackles": {
+      "total": 16,
+      "first_half": 3,
+      "second_half": 13
+    },
+    "totalThrows": {
+      "total": 16,
+      "first_half": 8,
+      "second_half": 8
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 12,
+      "first_half": 3,
+      "second_half": 9
+    },
+    "formation": {
+      "total": 442,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 38,
+      "team": "home",
+      "player": "S. Tengstedt",
+      "assist": "A. Sampsted",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 64,
+      "team": "home",
+      "player": "V. Edvardsen",
+      "assist": "S. Tengstedt",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 78,
+      "team": "away",
+      "player": "E. Rottier",
+      "assist": "M. Hokke",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 91,
+      "team": "home",
+      "player": "S. Sigurðarson",
+      "assist": "D. James",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

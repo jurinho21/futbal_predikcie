@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8542-sks-fkj",
+  "meta": {
+    "home_team": "SK Slavia Praha",
+    "away_team": "FK Jablonec",
+    "round": "27. kolo, Základní část | sobota 03/04/2027 | Fortuna Arena",
+    "stadium": "Fortuna Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 41,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 10,
+        "away": 21
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 310,
+        "away": 240
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.3,
+        "away": 81.8
+      },
+      "possession": {
+        "home": 57.3,
+        "away": 53
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8542
+}

@@ -1,0 +1,29 @@
+tip_id,recorded_at,match_id,home_team,away_team,match_date,market,bet_type,line,direction,model_prob,model_odds,bm_odds,edge,stake,status,actual_value,profit,recommendation,flag,other_odds,closing_odds,closing_other_odds,book,model_version,closing_at,rules_version
+ca675f954540,2026-12-04 02:00,b7fvw6cvgv1kf6b49i9n2c8wk,Telstar,FC Groningen,2026-12-04 20:00,shots_on_target,away,6.5,O,0.424,2.36,3.0,0.272,1.0,pending,,,recommend,,U=1.32,2.95,U=1.32,Fortuna,e824545,2026-12-04 10:45,15b56cd
+9fb5b0c0841c,2026-12-04 02:00,b5ot1odoystslg7wg8pxjo1sk,AZ,PSV,2026-12-05 20:00,shots_on_target,1x2,0,1,0.5758,1.74,2.15,0.238,1.0,pending,,,recommend,,X=6.75;2=2.05,,,Tipsport,e824545,,15b56cd
+1214af311a47,2026-12-04 02:00,b4zctz9h5i1fnrb3jd5ox1iqc,ADO Den Haag,Excelsior Rotterdam,2026-12-06 16:45,fouls,total,21.5,U,0.5916,1.69,2.01,0.1891,1.0,pending,,,recommend,,O=1.72,,,Tipsport,e824545,,15b56cd
+b75964bf3526,2026-12-04 02:21,b7fvw6cvgv1kf6b49i9n2c8wk,Telstar,FC Groningen,2026-12-04 20:00,shots_on_target,1x2,0,2,0.6325,1.58,1.78,0.1259,1.0,pending,,,recommend,,1=2.54;X=6.72,1.78,1=2.54;X=6.72,Tipsport,e824545,2026-12-04 09:10,15b56cd
+caece8940a52,2026-12-04 02:00,b7fvw6cvgv1kf6b49i9n2c8wk,Telstar,FC Groningen,2026-12-04 20:00,shots_on_target,away,7.5,O,0.3018,3.31,4.5,0.3581,1.0,pending,,,watch,veľký edge,U=1.14,4.5,U=1.15,Fortuna,e824545,2026-12-04 10:45,15b56cd
+d582eeff304b,2026-12-04 02:00,b5ot1odoystslg7wg8pxjo1sk,AZ,PSV,2026-12-05 20:00,yellow_cards,home,1.5,U,0.552,1.81,2.35,0.2972,1.0,pending,,,watch,,O=1.53,,,Tipsport,e824545,,15b56cd
+abb5aa7867a1,2026-12-04 02:00,b7skc2d50kyi6wc8yr63wnbis,Willem II,Feyenoord,2026-12-05 16:30,yellow_cards,1x2,0,2,0.389,2.57,3.31,0.2876,1.0,pending,,,watch,,1=1.94;X=3.44,,,Tipsport,e824545,,15b56cd
+5e731dd83451,2026-12-04 02:27,b7skc2d50kyi6wc8yr63wnbis,Willem II,Feyenoord,2026-12-05 16:30,yellow_cards,away,1.5,O,0.4962,2.02,2.48,0.2306,1.0,pending,,,watch,,U=1.47,,,Tipsport,e824545,,15b56cd
+43b2bd9d1f92,2026-12-04 02:00,b6e060951g9dw51kn0ebogil0,Go Ahead Eagles,FC Twente,2026-12-06 14:30,shots_on_target,1x2,0,1,0.2869,3.49,4.1,0.1763,1.0,pending,,,watch,,X=7.92;2=1.36,,,Tipsport,e824545,,15b56cd
+fd34b04cf414,2026-12-04 02:27,b4zctz9h5i1fnrb3jd5ox1iqc,ADO Den Haag,Excelsior Rotterdam,2026-12-06 16:45,yellow_cards,total,2.5,U,0.4761,2.1,2.42,0.1522,1.0,pending,,,watch,,O=1.5,,,Tipsport,e824545,,15b56cd
+3358c8fc8cb9,2026-12-04 02:00,b61aw21c2jtbwqvdtxnu9ec5w,Fortuna Sittard,PEC Zwolle,2026-12-05 21:00,yellow_cards,total,2.5,U,0.4667,2.14,2.42,0.1294,1.0,pending,,,watch,,O=1.5,,,Tipsport,e824545,,15b56cd
+34028594e7cc,2026-12-04 02:00,b61aw21c2jtbwqvdtxnu9ec5w,Fortuna Sittard,PEC Zwolle,2026-12-05 21:00,shots_on_target,total,8.5,O,0.6284,1.59,1.78,0.1186,1.0,pending,,,watch,,U=1.93,,,Tipsport,e824545,,15b56cd
+61996f784624,2026-12-04 02:21,b61aw21c2jtbwqvdtxnu9ec5w,Fortuna Sittard,PEC Zwolle,2026-12-05 21:00,yellow_cards,1x2,0,X,0.3147,3.18,3.52,0.1077,1.0,pending,,,watch,,1=3.03;2=2.03,,,Tipsport,e824545,,15b56cd
+1c0b5c9b222d,2026-12-04 02:00,b7fvw6cvgv1kf6b49i9n2c8wk,Telstar,FC Groningen,2026-12-04 20:00,yellow_cards,1x2,0,X,0.3163,3.16,3.5,0.1071,1.0,pending,,,watch,,1=2.9;2=2.1,3.5,1=2.9;2=2.1,Fortuna,e824545,2026-12-04 10:45,15b56cd
+7c0d1ab7db52,2026-12-04 02:27,b7fvw6cvgv1kf6b49i9n2c8wk,Telstar,FC Groningen,2026-12-04 20:00,yellow_cards,total,2.5,U,0.4932,2.03,2.24,0.1048,1.0,pending,,,watch,,O=1.56,2.24,O=1.56,Fortuna,e824545,2026-12-04 10:45,15b56cd
+32458936b976,2026-12-04 02:21,b6qo5iiasff5l9ttbxk0jy61g,sc Heerenveen,SC Cambuur,2026-12-06 12:15,yellow_cards,1x2,0,X,0.3201,3.12,3.44,0.1011,1.0,pending,,,watch,,1=3.23;2=1.97,,,Tipsport,e824545,,15b56cd
+c31aebcca89f,2026-12-04 10:02,b4zctz9h5i1fnrb3jd5ox1iqc,ADO Den Haag,Excelsior Rotterdam,2026-12-06 16:45,yellow_cards,1x2,0,X,0.3177,3.15,3.47,0.1024,1.0,pending,,,watch,,1=2.61;2=2.31,,,Tipsport,e824545,,15b56cd
+35a783f6d1e8,2026-12-04 10:57,b5ot1odoystslg7wg8pxjo1sk,AZ,PSV,2026-12-05 20:00,corners,1x2,0,1,0.6053,1.65,2.12,0.2832,1.0,pending,,,watch,,X=7.8;2=1.96,,,Fortuna,e824545,,15b56cd
+5c4ab69123e8,2026-12-04 10:57,b5ot1odoystslg7wg8pxjo1sk,AZ,PSV,2026-12-05 20:00,corners,home,4.5,O,0.6425,1.56,1.83,0.1758,1.0,pending,,,watch,,U=1.87,,,Fortuna,e824545,,15b56cd
+b0b990edc69d,2026-12-04 11:34,b4zctz9h5i1fnrb3jd5ox1iqc,ADO Den Haag,Excelsior Rotterdam,2026-12-06 16:45,corners,home,5.5,U,0.665,1.5,1.7,0.1305,1.0,pending,,,watch,,O=2.03,,,Fortuna,e824545,,15b56cd
+30da2b110f0b,2026-12-04 20:19,b5ot1odoystslg7wg8pxjo1sk,AZ,PSV,2026-12-05 20:00,fouls,home,9.5,U,0.5951,1.68,2.25,0.339,1.0,pending,,,recommend,veľký edge,O=1.52,,,Fortuna,e824545,,15b56cd
+64960a021d05,2026-12-04 20:19,b5ot1odoystslg7wg8pxjo1sk,AZ,PSV,2026-12-05 20:00,fouls,1x2,0,2,0.6631,1.51,1.85,0.2267,1.0,pending,,,recommend,,1=2.1;X=11.0,,,Fortuna,e824545,,15b56cd
+936ed7b51dcb,2026-12-04 20:19,b7skc2d50kyi6wc8yr63wnbis,Willem II,Feyenoord,2026-12-05 16:30,shots_on_target,home,3.5,O,0.4434,2.26,2.5,0.1085,1.0,pending,,,recommend,,U=1.42,,,Fortuna,e824545,,15b56cd
+8d88aad209c3,2026-12-04 20:19,b5ot1odoystslg7wg8pxjo1sk,AZ,PSV,2026-12-05 20:00,shots_on_target,home,6.5,O,0.3678,2.72,3.0,0.1034,1.0,pending,,,recommend,,U=1.3,,,Fortuna,e824545,,15b56cd
+619ff2a3276a,2026-12-04 20:19,b5ot1odoystslg7wg8pxjo1sk,AZ,PSV,2026-12-05 20:00,yellow_cards,1x2,0,X,0.2844,3.52,4.0,0.1376,1.0,pending,,,watch,,1=2.35;2=2.25,,,Fortuna,e824545,,15b56cd
+4514117b6da1,2026-12-04 20:19,b5c2mg9c24xjhrr8v9434m8t0,Ajax,FC Utrecht,2026-12-06 14:30,corners,away,3.5,O,0.55,1.82,2.05,0.1275,1.0,pending,,,watch,,U=1.69,,,Tipsport,e824545,,15b56cd
+8977692bf8e8,2026-12-04 20:19,b7skc2d50kyi6wc8yr63wnbis,Willem II,Feyenoord,2026-12-05 16:30,corners,home,2.5,O,0.6949,1.44,1.59,0.1049,1.0,pending,,,watch,,U=2.23,,,Tipsport,e824545,,15b56cd
+ad37957d82b0,2026-12-04 20:19,b6qo5iiasff5l9ttbxk0jy61g,sc Heerenveen,SC Cambuur,2026-12-06 12:15,corners,home,6.5,U,0.6362,1.57,1.73,0.1006,1.0,pending,,,watch,,O=1.99,,,Tipsport,e824545,,15b56cd

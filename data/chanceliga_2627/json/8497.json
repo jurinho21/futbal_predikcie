@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8497-fcs-boh",
+  "meta": {
+    "home_team": "1.FC Slovácko",
+    "away_team": "Bohemians Praha 1905",
+    "round": "22. kolo, Základní část | sobota 20/02/2027 | Městský fotbalový stadion Miroslava Valenty",
+    "stadium": "Městský fotbalový stadion Miroslava Valenty"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 32,
+        "away": 18
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 220,
+        "away": 219
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.1,
+        "away": 78.6
+      },
+      "possession": {
+        "home": 53.4,
+        "away": 48.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8497
+}

@@ -1,0 +1,314 @@
+{
+  "oid": "b1tedaynnj5epetkzl3324fmc",
+  "slug": "https://eredivisie.com/competition/match/ado-den-haag-utrecht/",
+  "date": "2026-11-29",
+  "status": "full_time",
+  "attendance": 14187,
+  "referee": "Serdar Gözübüyük",
+  "home_team": "ADO Den Haag",
+  "away_team": "FC Utrecht",
+  "home_score": 3,
+  "away_score": 4,
+  "home": {
+    "passes_accurate": {
+      "total": 425,
+      "first_half": 152,
+      "second_half": 273
+    },
+    "shots_blocked": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "fouls_won": {
+      "total": 17,
+      "first_half": 8,
+      "second_half": 9
+    },
+    "assists": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 10,
+      "first_half": 3,
+      "second_half": 7
+    },
+    "possession": {
+      "total": 59,
+      "first_half": 45,
+      "second_half": 72
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 19,
+      "first_half": 14,
+      "second_half": 5
+    },
+    "passes": {
+      "total": 501,
+      "first_half": 190,
+      "second_half": 311
+    },
+    "shots": {
+      "total": 22,
+      "first_half": 8,
+      "second_half": 14
+    },
+    "tackles": {
+      "total": 16,
+      "first_half": 12,
+      "second_half": 4
+    },
+    "totalThrows": {
+      "total": 19,
+      "first_half": 7,
+      "second_half": 12
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 11,
+      "first_half": 7,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 282,
+      "first_half": 186,
+      "second_half": 96
+    },
+    "shots_blocked": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 18,
+      "first_half": 8,
+      "second_half": 10
+    },
+    "fouls_won": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "assists": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "goals": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 40,
+      "first_half": 54,
+      "second_half": 27
+    },
+    "saves": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 39,
+      "first_half": 7,
+      "second_half": 32
+    },
+    "passes": {
+      "total": 349,
+      "first_half": 224,
+      "second_half": 125
+    },
+    "shots": {
+      "total": 8,
+      "first_half": 6,
+      "second_half": 2
+    },
+    "tackles": {
+      "total": 12,
+      "first_half": 4,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 14,
+      "first_half": 6,
+      "second_half": 8
+    },
+    "yellow_cards": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 6,
+      "team": "away",
+      "player": "N. Amrabat",
+      "assist": "J. van Overeem",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 7,
+      "team": "home",
+      "player": "Y. Eduardo",
+      "assist": "J. Kilo",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 42,
+      "team": "away",
+      "player": "A. Stepanov",
+      "assist": "Y. Cathline",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 48,
+      "team": "away",
+      "player": "Y. Cathline",
+      "assist": "D. de Wit",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 52,
+      "team": "home",
+      "player": "E. Rottier",
+      "assist": "J. Kilo",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 54,
+      "team": "away",
+      "player": "A. Stepanov",
+      "assist": "P. Kloosterboer",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 66,
+      "team": "home",
+      "player": "Y. Eduardo",
+      "assist": "C. Peupion",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "oid": "ax8ps6jye30ycd633dyqdamms",
+  "slug": "https://eredivisie.com/competition/match/heerenveen-feyenoord/",
+  "date": "2026-11-08",
+  "status": "full_time",
+  "attendance": 23041,
+  "referee": "Danny Desmond Makkelie",
+  "home_team": "sc Heerenveen",
+  "away_team": "Feyenoord",
+  "home_score": 5,
+  "away_score": 3,
+  "home": {
+    "passes_accurate": {
+      "total": 415,
+      "first_half": 213,
+      "second_half": 202
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "goalKicks": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_on_target": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 49,
+      "first_half": 45,
+      "second_half": 54
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 20,
+      "first_half": 10,
+      "second_half": 10
+    },
+    "passes": {
+      "total": 488,
+      "first_half": 249,
+      "second_half": 239
+    },
+    "shots": {
+      "total": 18,
+      "first_half": 8,
+      "second_half": 10
+    },
+    "tackles": {
+      "total": 14,
+      "first_half": 8,
+      "second_half": 6
+    },
+    "totalThrows": {
+      "total": 15,
+      "first_half": 3,
+      "second_half": 12
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 7,
+      "second_half": 2
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 428,
+      "first_half": 266,
+      "second_half": 162
+    },
+    "shots_blocked": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "fouls": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 50,
+      "first_half": 54,
+      "second_half": 45
+    },
+    "saves": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 28,
+      "first_half": 12,
+      "second_half": 16
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 505,
+      "first_half": 304,
+      "second_half": 201
+    },
+    "shots": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 2,
+      "second_half": 11
+    },
+    "totalThrows": {
+      "total": 20,
+      "first_half": 10,
+      "second_half": 10
+    },
+    "corners": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "tackles_won": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 25,
+      "team": "away",
+      "player": "A. Hadj Moussa",
+      "assist": "Nacho Ferri",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 31,
+      "team": "away",
+      "player": "Nacho Ferri",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 1
+    },
+    {
+      "minute": 48,
+      "team": "home",
+      "player": "M. Willemsen",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 47,
+      "team": "home",
+      "player": "L. Smans",
+      "assist": "M. Linday",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 61,
+      "team": "home",
+      "player": "R. Meerveld",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 69,
+      "team": "away",
+      "player": "S. Steijn",
+      "assist": "Nacho Ferri",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 84,
+      "team": "home",
+      "player": "R. Meerveld",
+      "assist": "J. Trenskow",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 93,
+      "team": "home",
+      "player": "R. Meerveld",
+      "assist": "L. Oyen",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

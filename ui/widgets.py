@@ -1,50 +1,20 @@
 """UI widgety pre Streamlit app — show_market, render_match, value bets, backtest, helpers."""
 
-import re
 import json
 import pandas as pd
 import streamlit as st
 from pathlib import Path
-from datetime import datetime
 
 from config import (
     MARKETS, MARKET_LABELS, MARKET_LINES, TEAM_LINES,
     X1X2_KEYS, X1X2_LABELS, TEAM_STAT_LABELS, EDGE_GREEN, EDGE_YELLOW,
 )
-from nikeliga_model import fair_odds
-from nikeliga_tips import save_tips
-from predictions import cached_predict, MOT_OPTIONS
-from github_sync import get_github_token
-
-
-# ---------------------------------------------------------------------------
-# DATE PARSING
-# ---------------------------------------------------------------------------
-
-def parse_match_date(date_str: str):
-    """Parsuje dátum vo formátoch: Niké liga (DD.MM.YYYY), Chance liga (DD/MM/YYYY), Eredivisie (YYYY-MM-DD)."""
-    m = re.search(r"(\d{2})/(\d{2})/(\d{4})\s+(\d{2}):(\d{2})", date_str)
-    if m:
-        day, mon, year, hour, minute = (int(x) for x in m.groups())
-        try:
-            return datetime(year, mon, day, hour, minute)
-        except ValueError:
-            pass
-    m = re.search(r"(\d{2})\.(\d{2})\.(\d{4}),?\s*(\d{2}):(\d{2})", date_str)
-    if m:
-        day, mon, year, hour, minute = (int(x) for x in m.groups())
-        try:
-            return datetime(year, mon, day, hour, minute)
-        except ValueError:
-            pass
-    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", date_str.strip())
-    if m:
-        year, mon, day = int(m.group(1)), int(m.group(2)), int(m.group(3))
-        try:
-            return datetime(year, mon, day, 23, 59)
-        except ValueError:
-            pass
-    return None
+from model.core import fair_odds
+from model.tips import save_tips
+from model.policy import classify_bet, estimate_counter_odds, RECOMMEND
+from model.predictions import cached_predict, MOT_OPTIONS
+from common.github_sync import get_github_token
+from common.schema import parse_match_date  # noqa: F401 — používa app.py cez ui.widgets
 
 
 # ---------------------------------------------------------------------------
@@ -77,21 +47,6 @@ def _form_html(form_str: str) -> str:
     return " ".join(parts) if parts else "—"
 
 
-def _fill_counterpart(source_key: str, direction: str, line: float,
-                      match_key: str, section_key: str):
-    """Callback: z Over kurzu dopočíta Under pre tú istú hranicu a naopak."""
-    ko = st.session_state.get(source_key, 0.0)
-    margin = st.session_state.get("bm_margin", 0.08)
-    other_dir = "U" if direction == "O" else "O"
-    other_key = f"{match_key}_{section_key}_{other_dir}{line}"
-    if not ko or ko <= 1.01:
-        st.session_state[other_key] = 0.0
-        return
-    fair_p = (1.0 / ko) / (1.0 + margin)
-    other_gross = (1.0 - fair_p) * (1.0 + margin)
-    st.session_state[other_key] = round(1.0 / other_gross, 2) if other_gross > 0.01 else 0.0
-
-
 def _show_ou_block(match_key: str, section_key: str, ou: dict, show_lines: list,
                    market: str, label_prefix: str, hit_rates: dict | None = None):
     """Zobrazí tabuľku fair kurzov + vstupy pre kurzy bookmakera a edge summary."""
@@ -112,9 +67,9 @@ def _show_ou_block(match_key: str, section_key: str, ou: dict, show_lines: list,
 
     col_table, col_input = st.columns([2, 2])
     with col_table:
-        st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
     with col_input:
-        st.markdown("**Kurz bookmakera** — zadaj jeden, druhý sa dopočíta:")
+        st.markdown("**Kurz bookmakera** — zadaj len skutočné kurzy:")
         for line in show_lines:
             p_o = ou.get(f"O{line}")
             p_u = ou.get(f"U{line}")
@@ -127,16 +82,18 @@ def _show_ou_block(match_key: str, section_key: str, ou: dict, show_lines: list,
                 st.number_input(
                     f"O{line}", min_value=0.0, max_value=50.0, value=0.0,
                     step=0.05, format="%.2f", key=over_key,
-                    on_change=_fill_counterpart,
-                    args=(over_key, "O", line, match_key, section_key),
                 )
             with c2:
                 st.number_input(
                     f"U{line}", min_value=0.0, max_value=50.0, value=0.0,
                     step=0.05, format="%.2f", key=under_key,
-                    on_change=_fill_counterpart,
-                    args=(under_key, "U", line, match_key, section_key),
                 )
+            margin = st.session_state.get("bm_margin", 0.08)
+            ko, ku = st.session_state.get(over_key, 0.0), st.session_state.get(under_key, 0.0)
+            for have, missing, side in ((ko, ku, "U"), (ku, ko, "O")):
+                est = estimate_counter_odds(have, margin)
+                if est and not missing:
+                    st.caption(f"Odhad {side}{line} z marže: {est:.2f} (len orientačne, do value betov nejde)")
 
     value_bets = []
     for line in show_lines:
@@ -167,7 +124,7 @@ def _show_referee_stats(ref_info: dict, market: str):
     league_away  = ref_info.get("league_avg_away")
     stat_label   = TEAM_STAT_LABELS.get(market, market)
 
-    with st.expander(f"🟨 Rozhodca — {n} zápasov v dátach", expanded=False):
+    with st.expander(f"🟨 Rozhodca — {n} zápasov v sezóne, v modeli {ref_info.get('model_n', n)}", expanded=False):
         c1, c2, c3 = st.columns(3)
 
         def _delta(ref_val, league_val):
@@ -276,7 +233,7 @@ def _last5_form(df: pd.DataFrame, team: str, side: str, h_col: str, a_col: str) 
 def show_market(match_key: str, market: str, label: str, pred_data: dict,
                 n_lines: int, home_team: str = "", away_team: str = "", df=None):
     lam = pred_data["lambda_total"]
-    ou = pred_data.get("over_under_blended") or pred_data["over_under"]
+    ou = pred_data["over_under"]
 
     all_lines = MARKET_LINES.get(market, [])
     sorted_lines = sorted(all_lines, key=lambda l: abs(l - lam))
@@ -313,7 +270,7 @@ def show_market(match_key: str, market: str, label: str, pred_data: dict,
             st.caption(f"Forma vonku ({away_team}): {_last5_totals(df, away_team, 'away', _hc, _ac)}")
             st.caption(f"Forma doma ({away_team}): {_last5_totals(df, away_team, 'home', _hc, _ac)}")
 
-    if ref_info and ref_info.get("n", 0) > 0:
+    if ref_info and max(ref_info.get("n", 0), ref_info.get("model_n", 0)) > 0:
         _show_referee_stats(ref_info, market)
 
     x1x2_key       = X1X2_KEYS.get(market)
@@ -324,8 +281,8 @@ def show_market(match_key: str, market: str, label: str, pred_data: dict,
         st.divider()
         lam_h = pred_data["lambda_home"]
         lam_a = pred_data["lambda_away"]
-        ou_h  = pred_data.get("over_under_home_blended") or pred_data["over_under_home"]
-        ou_a  = pred_data.get("over_under_away_blended") or pred_data["over_under_away"]
+        ou_h  = pred_data["over_under_home"]
+        ou_a  = pred_data["over_under_away"]
         team_lines = TEAM_LINES[market]
         lines_h = sorted(sorted(team_lines, key=lambda l: abs(l - lam_h))[:n_lines])
         lines_a = sorted(sorted(team_lines, key=lambda l: abs(l - lam_a))[:n_lines])
@@ -428,7 +385,7 @@ def show_market(match_key: str, market: str, label: str, pred_data: dict,
             h2h_df["Dátum"] = h2h_df["Dátum"].apply(
                 lambda s: d.strftime("%d.%m.%Y") if (d := parse_match_date(str(s))) else s
             )
-        st.dataframe(h2h_df, hide_index=True, use_container_width=True)
+        st.dataframe(h2h_df, hide_index=True, width="stretch")
 
 
 # ---------------------------------------------------------------------------
@@ -437,7 +394,7 @@ def show_market(match_key: str, market: str, label: str, pred_data: dict,
 
 @st.fragment
 def render_match(match: dict, df, n_lines: int, league_name: str,
-                 needs_ref_select: bool, data_v: float = 0.0):
+                 needs_ref_select: bool, data_v: float = 0.0, history=None):
     """Každý zápas je samostatný fragment — interakcia v ňom nespúšťa rerender ostatných."""
     home = match["home"]
     away = match["away"]
@@ -454,7 +411,7 @@ def render_match(match: dict, df, n_lines: int, league_name: str,
 
     try:
         pred = cached_predict(df, home, away, referee or None, mot_h, mot_a,
-                              data_v=data_v, league=league_name)
+                              data_v=data_v, league=league_name, _history=history)
     except Exception:
         pred = None
 
@@ -517,13 +474,13 @@ def _collect_value_bets(upcoming: list, all_predictions: dict) -> list[dict]:
                     bm = st.session_state.get(ss_key, 0.0)
                     if bm <= 1.01:
                         continue
-                    p = (mp.get("over_under_blended") or mp.get("over_under", {})).get(f"{d}{line}")
+                    p = mp.get("over_under", {}).get(f"{d}{line}")
                     if p and (edge := p * bm - 1) > 0.02:
                         rows.append({**base, "Zápas": label, "Market": mlabel,
                                      "Stávka": f"Totál {d}{line}", "_p": p, "Kurz": bm, "_edge": edge,
                                      "_market": market, "_bet_type": "total", "_line": line, "_direction": d,
                                      "_ss_key": ss_key})
-            for side, ou_key in [("home", "over_under_home_blended"), ("away", "over_under_away_blended")]:
+            for side, ou_key in [("home", "over_under_home"), ("away", "over_under_away")]:
                 team = home if side == "home" else away
                 for line in TEAM_LINES.get(market, []):
                     for d in ("O", "U"):
@@ -550,7 +507,11 @@ def _collect_value_bets(upcoming: list, all_predictions: dict) -> list[dict]:
                                  "Stávka": f"1X2 {outlabel}", "_p": p, "Kurz": bm, "_edge": edge,
                                  "_market": market, "_bet_type": "1x2", "_line": 0.0, "_direction": outcome,
                                  "_ss_key": ss_key})
-    return sorted(rows, key=lambda r: -r["_edge"])
+    for r in rows:
+        c = classify_bet(r["_market"], r["_bet_type"], r["_direction"], r["_p"], r["_edge"])
+        r["_rec"], r["_flag"], r["_stake_factor"], r["_reason"] = c.recommendation, c.flag, c.stake_factor, c.reason
+    # odporúčané hore, v rámci skupiny podľa edge
+    return sorted(rows, key=lambda r: (r["_rec"] != RECOMMEND, -r["_edge"]))
 
 
 def show_value_bets(upcoming: list, all_predictions: dict, data_dir: Path):
@@ -565,9 +526,9 @@ def show_value_bets(upcoming: list, all_predictions: dict, data_dir: Path):
     ):
         c1, c2 = st.columns([5, 1])
         with c1:
-            st.caption("Označ tipy ktoré chceš uložiť do histórie, potom klikni 💾 Uložiť vybrané.")
+            st.caption("Označ tipy, ktoré chceš uložiť do histórie (aj sledované, vtedy ide o virtuálny vklad), potom klikni 💾 Uložiť vybrané.")
         with c2:
-            st.button("🔄 Obnoviť", key="refresh_vbets", use_container_width=True)
+            st.button("🔄 Obnoviť", key="refresh_vbets", width="stretch")
 
         if vbets:
             vdf = pd.DataFrame(vbets)
@@ -580,6 +541,9 @@ def show_value_bets(upcoming: list, all_predictions: dict, data_dir: Path):
                 "Model": vdf["_p"].map(lambda p: f"{fair_odds(p):.2f}"),
                 "Kurz": vdf["Kurz"].map(lambda k: f"{k:.2f}"),
                 "Edge": vdf["_edge"].map(lambda e: f"{e:+.1%}"),
+                "Odporúčanie": [("✅ odporúčať" if r == RECOMMEND else "👁 sledovať")
+                                + (f" ⚠ {f}" if f else "") for r, f in zip(vdf["_rec"], vdf["_flag"])],
+                "Dôvod": vdf["_reason"],
             })
             edited = st.data_editor(
                 display_df,
@@ -587,8 +551,8 @@ def show_value_bets(upcoming: list, all_predictions: dict, data_dir: Path):
                     "💾": st.column_config.CheckboxColumn("💾", width="small"),
                     "🗑️": st.column_config.CheckboxColumn("🗑️", width="small"),
                 },
-                disabled=["Zápas", "Market", "Stávka", "Model", "Kurz", "Edge"],
-                hide_index=True, use_container_width=True, key="vbets_editor",
+                disabled=["Zápas", "Market", "Stávka", "Model", "Kurz", "Edge", "Odporúčanie", "Dôvod"],
+                hide_index=True, width="stretch", key="vbets_editor",
             )
 
             to_save   = edited.index[edited["💾"]].tolist()
@@ -598,7 +562,7 @@ def show_value_bets(upcoming: list, all_predictions: dict, data_dir: Path):
             with col_s:
                 if to_save:
                     stake = st.number_input("Stake (€)", min_value=0.0, step=1.0, value=0.0, key="vbets_stake")
-                    if st.button(f"💾 Uložiť {len(to_save)} vybraných", key="save_vbets_btn", use_container_width=True):
+                    if st.button(f"💾 Uložiť {len(to_save)} vybraných", key="save_vbets_btn", width="stretch"):
                         if stake <= 0:
                             st.warning("Zadaj stake pred uložením.")
                         else:
@@ -614,13 +578,20 @@ def show_value_bets(upcoming: list, all_predictions: dict, data_dir: Path):
                                 "model_prob": vbets[i]["_p"],
                                 "bm_odds":    vbets[i]["Kurz"],
                                 "edge":       vbets[i]["_edge"],
+                                "recommendation": vbets[i]["_rec"],
+                                "flag":       vbets[i]["_flag"],
                             } for i in to_save]
-                            n_saved = save_tips(data_dir, tips_to_save, stake=stake, github_token=get_github_token())
+                            # veľký edge na overenom trhu -> znížený vklad; sledované tipy idú s rovnakým virtuálnym vkladom
+                            n_saved = 0
+                            for factor in sorted({vbets[i]["_stake_factor"] for i in to_save}):
+                                grp = [t for t, i in zip(tips_to_save, to_save) if vbets[i]["_stake_factor"] == factor]
+                                n_saved += save_tips(data_dir, grp, stake=round(stake * factor, 2),
+                                                     github_token=get_github_token())
                             st.success(f"Uložených {n_saved} tipov.")
                             st.rerun()
             with col_d:
                 if to_delete:
-                    if st.button(f"🗑️ Vymazať {len(to_delete)} vybraných", key="del_vbets_btn", use_container_width=True):
+                    if st.button(f"🗑️ Vymazať {len(to_delete)} vybraných", key="del_vbets_btn", width="stretch"):
                         st.session_state["_vbets_to_delete"] = [vbets[i]["_ss_key"] for i in to_delete]
                         st.rerun()
 
@@ -652,7 +623,7 @@ def show_backtest(bt_df: pd.DataFrame):
         with c1:
             st.bar_chart(calib.set_index("Bucket")[["Model P", "Skutočná P"]])
         with c2:
-            st.dataframe(calib.round(3), hide_index=True, use_container_width=True)
+            st.dataframe(calib.round(3), hide_index=True, width="stretch")
         st.divider()
     if x1x2_df.empty:
         return
@@ -680,7 +651,7 @@ def show_backtest(bt_df: pd.DataFrame):
             })
         c1, c2 = st.columns([2, 3])
         with c1:
-            st.dataframe(pd.DataFrame(outcome_rows), hide_index=True, use_container_width=True)
+            st.dataframe(pd.DataFrame(outcome_rows), hide_index=True, width="stretch")
         with c2:
             freq_df = pd.DataFrame(outcome_rows).set_index("Výsledok")[["Model P (avg)", "Skutočná P"]]
             st.bar_chart(freq_df)

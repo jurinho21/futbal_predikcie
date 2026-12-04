@@ -1,0 +1,280 @@
+{
+  "oid": "a8nnc75olo4cewkjoki2euadw",
+  "slug": "https://eredivisie.com/competition/match/telstar-ajax/",
+  "date": "2026-08-30",
+  "status": "full_time",
+  "attendance": 5146,
+  "referee": "Dennis Johan Higler",
+  "home_team": "Telstar",
+  "away_team": "Ajax",
+  "home_score": 0,
+  "away_score": 4,
+  "home": {
+    "passes_accurate": {
+      "total": 328,
+      "first_half": 140,
+      "second_half": 188
+    },
+    "shots_blocked": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "goalKicks": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "goals_conceded": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 42,
+      "first_half": 33,
+      "second_half": 52
+    },
+    "saves": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 26,
+      "first_half": 19,
+      "second_half": 7
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 397,
+      "first_half": 172,
+      "second_half": 225
+    },
+    "shots": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "tackles": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "totalThrows": {
+      "total": 12,
+      "first_half": 3,
+      "second_half": 9
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "formation": {
+      "total": 3421,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 477,
+      "first_half": 309,
+      "second_half": 168
+    },
+    "shots_blocked": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "assists": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 8,
+      "first_half": 1,
+      "second_half": 7
+    },
+    "goals": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "possession": {
+      "total": 57,
+      "first_half": 66,
+      "second_half": 47
+    },
+    "saves": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 13,
+      "first_half": 3,
+      "second_half": 10
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 538,
+      "first_half": 340,
+      "second_half": 198
+    },
+    "shots": {
+      "total": 12,
+      "first_half": 4,
+      "second_half": 8
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 2,
+      "second_half": 11
+    },
+    "totalThrows": {
+      "total": 9,
+      "first_half": 7,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "formation": {
+      "total": 4411,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 37,
+      "team": "away",
+      "player": "D. Klaassen",
+      "assist": "S. Berghuis",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 56,
+      "team": "away",
+      "player": "S. Berghuis",
+      "assist": "O. Gloukh",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 60,
+      "team": "away",
+      "player": "T. Arokodare",
+      "assist": "S. Berghuis",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 78,
+      "team": "away",
+      "player": "Marcos Leonardo",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8461-plz-tep",
+  "meta": {
+    "home_team": "FC Viktoria Plzeň",
+    "away_team": "FK Teplice",
+    "round": "17. kolo, Základní část | neděle 06/12/2026, 15:00 | Doosan Aréna |",
+    "date": "06/12/2026 15:00",
+    "stadium": "Doosan Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 31,
+        "away": 26
+      },
+      "góly_proti": {
+        "home": 23,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 259,
+        "away": 238
+      },
+      "úspěšnost_přihrávek": {
+        "home": 83,
+        "away": 79
+      },
+      "possession": {
+        "home": 51.1,
+        "away": 45.5
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8461
+}

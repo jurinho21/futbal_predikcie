@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8494-zbr-sks",
+  "meta": {
+    "home_team": "FC Zbrojovka Brno",
+    "away_team": "SK Slavia Praha",
+    "round": "21. kolo, Základní část | sobota 13/02/2027 | ShipEx Aréna",
+    "stadium": "ShipEx Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 41
+      },
+      "góly_proti": {
+        "home": 23,
+        "away": 10
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 168,
+        "away": 310
+      },
+      "úspěšnost_přihrávek": {
+        "home": 74.9,
+        "away": 81.3
+      },
+      "possession": {
+        "home": 43.8,
+        "away": 57.3
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8494
+}

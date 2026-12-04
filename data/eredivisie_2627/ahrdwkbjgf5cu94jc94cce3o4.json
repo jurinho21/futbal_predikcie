@@ -1,0 +1,261 @@
+{
+  "oid": "ahrdwkbjgf5cu94jc94cce3o4",
+  "slug": "https://eredivisie.com/competition/match/az-telstar/",
+  "date": "2026-09-20",
+  "status": "full_time",
+  "attendance": 18459,
+  "referee": "Sander van der Eijk",
+  "home_team": "AZ",
+  "away_team": "Telstar",
+  "home_score": 1,
+  "away_score": 0,
+  "home": {
+    "passes_accurate": {
+      "total": 513,
+      "first_half": 297,
+      "second_half": 216
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "fouls": {
+      "total": 15,
+      "first_half": 4,
+      "second_half": 11
+    },
+    "fouls_won": {
+      "total": 12,
+      "first_half": 8,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "possession": {
+      "total": 62,
+      "first_half": 63,
+      "second_half": 59
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 24,
+      "first_half": 10,
+      "second_half": 14
+    },
+    "passes": {
+      "total": 603,
+      "first_half": 344,
+      "second_half": 259
+    },
+    "shots": {
+      "total": 17,
+      "first_half": 3,
+      "second_half": 14
+    },
+    "tackles": {
+      "total": 19,
+      "first_half": 8,
+      "second_half": 11
+    },
+    "totalThrows": {
+      "total": 19,
+      "first_half": 11,
+      "second_half": 8
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "tackles_won": {
+      "total": 12,
+      "first_half": 8,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 283,
+      "first_half": 153,
+      "second_half": 130
+    },
+    "shots_blocked": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 12,
+      "first_half": 8,
+      "second_half": 4
+    },
+    "fouls_won": {
+      "total": 14,
+      "first_half": 4,
+      "second_half": 10
+    },
+    "goalKicks": {
+      "total": 13,
+      "first_half": 7,
+      "second_half": 6
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "shots_on_target": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 38,
+      "first_half": 36,
+      "second_half": 40
+    },
+    "saves": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "shots_off_target": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 18,
+      "first_half": 7,
+      "second_half": 11
+    },
+    "offsides": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "passes": {
+      "total": 358,
+      "first_half": 189,
+      "second_half": 169
+    },
+    "shots": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "tackles": {
+      "total": 19,
+      "first_half": 10,
+      "second_half": 9
+    },
+    "totalThrows": {
+      "total": 19,
+      "first_half": 9,
+      "second_half": 10
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "formation": {
+      "total": 3421,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 19,
+      "team": "home",
+      "player": "M. Meerdink",
+      "assist": "V. Byskov",
+      "type": "goal",
+      "period": 1
+    }
+  ]
+}

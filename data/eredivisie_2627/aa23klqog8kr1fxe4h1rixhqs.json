@@ -1,0 +1,331 @@
+{
+  "oid": "aa23klqog8kr1fxe4h1rixhqs",
+  "slug": "https://eredivisie.com/competition/match/utrecht-go-ahead-eagles/",
+  "date": "2026-09-08",
+  "status": "full_time",
+  "attendance": 22490,
+  "referee": "Martin van den Kerkhof",
+  "home_team": "FC Utrecht",
+  "away_team": "Go Ahead Eagles",
+  "home_score": 3,
+  "away_score": 3,
+  "home": {
+    "passes_accurate": {
+      "total": 368,
+      "first_half": 198,
+      "second_half": 170
+    },
+    "shots_blocked": {
+      "total": 8,
+      "first_half": 7,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "fouls": {
+      "total": 16,
+      "first_half": 8,
+      "second_half": 8
+    },
+    "fouls_won": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 52,
+      "first_half": 47,
+      "second_half": 57
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 23,
+      "first_half": 9,
+      "second_half": 14
+    },
+    "passes": {
+      "total": 451,
+      "first_half": 233,
+      "second_half": 218
+    },
+    "shots": {
+      "total": 19,
+      "first_half": 10,
+      "second_half": 9
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "totalThrows": {
+      "total": 16,
+      "first_half": 4,
+      "second_half": 12
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 343,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 336,
+      "first_half": 229,
+      "second_half": 107
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 14,
+      "first_half": 8,
+      "second_half": 6
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners_conceded": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "shots_on_target": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 47,
+      "first_half": 52,
+      "second_half": 42
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "clearances": {
+      "total": 30,
+      "first_half": 7,
+      "second_half": 23
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 422,
+      "first_half": 266,
+      "second_half": 156
+    },
+    "shots": {
+      "total": 13,
+      "first_half": 6,
+      "second_half": 7
+    },
+    "tackles": {
+      "total": 14,
+      "first_half": 6,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 5,
+      "second_half": 13
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 18,
+      "team": "away",
+      "player": "M. Suray",
+      "assist": "V. Edvardsen",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 49,
+      "team": "away",
+      "player": "S. Tengstedt",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 58,
+      "team": "away",
+      "player": "V. Edvardsen",
+      "assist": "S. Tengstedt",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 63,
+      "team": "home",
+      "player": "D. de Wit",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 77,
+      "team": "home",
+      "player": "M. Didden",
+      "assist": "D. van den Berg",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 90,
+      "team": "home",
+      "player": "A. Stepanov",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 2
+    }
+  ]
+}

@@ -1,0 +1,1467 @@
+[
+  {
+    "id": 8327,
+    "url": "https://www.chanceliga.cz/zapas/8327-plz-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8328,
+    "url": "https://www.chanceliga.cz/zapas/8328-art-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8329,
+    "url": "https://www.chanceliga.cz/zapas/8329-fkj-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8330,
+    "url": "https://www.chanceliga.cz/zapas/8330-sks-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8331,
+    "url": "https://www.chanceliga.cz/zapas/8331-hkr-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8332,
+    "url": "https://www.chanceliga.cz/zapas/8332-fcz-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8333,
+    "url": "https://www.chanceliga.cz/zapas/8333-tep-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8334,
+    "url": "https://www.chanceliga.cz/zapas/8334-zbr-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8335,
+    "url": "https://www.chanceliga.cz/zapas/8335-plz-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8336,
+    "url": "https://www.chanceliga.cz/zapas/8336-lib-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8337,
+    "url": "https://www.chanceliga.cz/zapas/8337-acs-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8338,
+    "url": "https://www.chanceliga.cz/zapas/8338-boh-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8339,
+    "url": "https://www.chanceliga.cz/zapas/8339-fcb-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8340,
+    "url": "https://www.chanceliga.cz/zapas/8340-fkp-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8341,
+    "url": "https://www.chanceliga.cz/zapas/8341-fcs-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8342,
+    "url": "https://www.chanceliga.cz/zapas/8342-sig-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8343,
+    "url": "https://www.chanceliga.cz/zapas/8343-mbl-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8344,
+    "url": "https://www.chanceliga.cz/zapas/8344-art-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8345,
+    "url": "https://www.chanceliga.cz/zapas/8345-fkj-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8346,
+    "url": "https://www.chanceliga.cz/zapas/8346-sks-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8347,
+    "url": "https://www.chanceliga.cz/zapas/8347-hkr-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8348,
+    "url": "https://www.chanceliga.cz/zapas/8348-fcz-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8349,
+    "url": "https://www.chanceliga.cz/zapas/8349-tep-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8350,
+    "url": "https://www.chanceliga.cz/zapas/8350-zbr-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8351,
+    "url": "https://www.chanceliga.cz/zapas/8351-plz-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8352,
+    "url": "https://www.chanceliga.cz/zapas/8352-lib-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8353,
+    "url": "https://www.chanceliga.cz/zapas/8353-acs-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8354,
+    "url": "https://www.chanceliga.cz/zapas/8354-boh-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8355,
+    "url": "https://www.chanceliga.cz/zapas/8355-fcb-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8356,
+    "url": "https://www.chanceliga.cz/zapas/8356-fkp-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8357,
+    "url": "https://www.chanceliga.cz/zapas/8357-fcs-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8358,
+    "url": "https://www.chanceliga.cz/zapas/8358-zbr-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8359,
+    "url": "https://www.chanceliga.cz/zapas/8359-sig-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8360,
+    "url": "https://www.chanceliga.cz/zapas/8360-mbl-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8361,
+    "url": "https://www.chanceliga.cz/zapas/8361-art-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8362,
+    "url": "https://www.chanceliga.cz/zapas/8362-fkj-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8363,
+    "url": "https://www.chanceliga.cz/zapas/8363-sks-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8364,
+    "url": "https://www.chanceliga.cz/zapas/8364-hkr-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8365,
+    "url": "https://www.chanceliga.cz/zapas/8365-fcz-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8366,
+    "url": "https://www.chanceliga.cz/zapas/8366-tep-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8367,
+    "url": "https://www.chanceliga.cz/zapas/8367-plz-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8368,
+    "url": "https://www.chanceliga.cz/zapas/8368-boh-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8369,
+    "url": "https://www.chanceliga.cz/zapas/8369-fcb-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8370,
+    "url": "https://www.chanceliga.cz/zapas/8370-fkp-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8371,
+    "url": "https://www.chanceliga.cz/zapas/8371-lib-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8372,
+    "url": "https://www.chanceliga.cz/zapas/8372-zbr-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8373,
+    "url": "https://www.chanceliga.cz/zapas/8373-acs-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8374,
+    "url": "https://www.chanceliga.cz/zapas/8374-tep-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8375,
+    "url": "https://www.chanceliga.cz/zapas/8375-fcs-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8376,
+    "url": "https://www.chanceliga.cz/zapas/8376-sig-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8377,
+    "url": "https://www.chanceliga.cz/zapas/8377-mbl-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8378,
+    "url": "https://www.chanceliga.cz/zapas/8378-art-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8379,
+    "url": "https://www.chanceliga.cz/zapas/8379-fkj-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8380,
+    "url": "https://www.chanceliga.cz/zapas/8380-hkr-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8381,
+    "url": "https://www.chanceliga.cz/zapas/8381-fcz-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8382,
+    "url": "https://www.chanceliga.cz/zapas/8382-sks-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8383,
+    "url": "https://www.chanceliga.cz/zapas/8383-plz-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8384,
+    "url": "https://www.chanceliga.cz/zapas/8384-lib-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8385,
+    "url": "https://www.chanceliga.cz/zapas/8385-boh-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8386,
+    "url": "https://www.chanceliga.cz/zapas/8386-fcb-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8387,
+    "url": "https://www.chanceliga.cz/zapas/8387-fcz-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8388,
+    "url": "https://www.chanceliga.cz/zapas/8388-zbr-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8389,
+    "url": "https://www.chanceliga.cz/zapas/8389-acs-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8390,
+    "url": "https://www.chanceliga.cz/zapas/8390-tep-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8391,
+    "url": "https://www.chanceliga.cz/zapas/8391-fkp-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8392,
+    "url": "https://www.chanceliga.cz/zapas/8392-fcs-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8393,
+    "url": "https://www.chanceliga.cz/zapas/8393-sig-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8394,
+    "url": "https://www.chanceliga.cz/zapas/8394-mbl-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8395,
+    "url": "https://www.chanceliga.cz/zapas/8395-art-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8396,
+    "url": "https://www.chanceliga.cz/zapas/8396-hkr-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8397,
+    "url": "https://www.chanceliga.cz/zapas/8397-fkj-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8398,
+    "url": "https://www.chanceliga.cz/zapas/8398-sks-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8399,
+    "url": "https://www.chanceliga.cz/zapas/8399-plz-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8400,
+    "url": "https://www.chanceliga.cz/zapas/8400-tep-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8401,
+    "url": "https://www.chanceliga.cz/zapas/8401-zbr-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8402,
+    "url": "https://www.chanceliga.cz/zapas/8402-lib-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8403,
+    "url": "https://www.chanceliga.cz/zapas/8403-boh-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8404,
+    "url": "https://www.chanceliga.cz/zapas/8404-acs-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8405,
+    "url": "https://www.chanceliga.cz/zapas/8405-hkr-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8406,
+    "url": "https://www.chanceliga.cz/zapas/8406-fcz-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8407,
+    "url": "https://www.chanceliga.cz/zapas/8407-fcs-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8408,
+    "url": "https://www.chanceliga.cz/zapas/8408-sig-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8409,
+    "url": "https://www.chanceliga.cz/zapas/8409-mbl-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8410,
+    "url": "https://www.chanceliga.cz/zapas/8410-fkj-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8411,
+    "url": "https://www.chanceliga.cz/zapas/8411-art-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8412,
+    "url": "https://www.chanceliga.cz/zapas/8412-sks-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8413,
+    "url": "https://www.chanceliga.cz/zapas/8413-fkp-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8414,
+    "url": "https://www.chanceliga.cz/zapas/8414-fcb-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8415,
+    "url": "https://www.chanceliga.cz/zapas/8415-plz-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8416,
+    "url": "https://www.chanceliga.cz/zapas/8416-sks-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8417,
+    "url": "https://www.chanceliga.cz/zapas/8417-hkr-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8418,
+    "url": "https://www.chanceliga.cz/zapas/8418-fcz-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8419,
+    "url": "https://www.chanceliga.cz/zapas/8419-tep-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8420,
+    "url": "https://www.chanceliga.cz/zapas/8420-zbr-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8421,
+    "url": "https://www.chanceliga.cz/zapas/8421-lib-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8422,
+    "url": "https://www.chanceliga.cz/zapas/8422-acs-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8423,
+    "url": "https://www.chanceliga.cz/zapas/8423-boh-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8424,
+    "url": "https://www.chanceliga.cz/zapas/8424-fcb-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8425,
+    "url": "https://www.chanceliga.cz/zapas/8425-fkp-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8426,
+    "url": "https://www.chanceliga.cz/zapas/8426-fcs-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8427,
+    "url": "https://www.chanceliga.cz/zapas/8427-sig-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8428,
+    "url": "https://www.chanceliga.cz/zapas/8428-mbl-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8429,
+    "url": "https://www.chanceliga.cz/zapas/8429-art-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8430,
+    "url": "https://www.chanceliga.cz/zapas/8430-fkj-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8431,
+    "url": "https://www.chanceliga.cz/zapas/8431-plz-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8432,
+    "url": "https://www.chanceliga.cz/zapas/8432-lib-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8433,
+    "url": "https://www.chanceliga.cz/zapas/8433-zbr-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8434,
+    "url": "https://www.chanceliga.cz/zapas/8434-tep-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8435,
+    "url": "https://www.chanceliga.cz/zapas/8435-fcz-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8436,
+    "url": "https://www.chanceliga.cz/zapas/8436-hkr-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8437,
+    "url": "https://www.chanceliga.cz/zapas/8437-fkj-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8438,
+    "url": "https://www.chanceliga.cz/zapas/8438-sks-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8439,
+    "url": "https://www.chanceliga.cz/zapas/8439-boh-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8440,
+    "url": "https://www.chanceliga.cz/zapas/8440-acs-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8441,
+    "url": "https://www.chanceliga.cz/zapas/8441-art-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8442,
+    "url": "https://www.chanceliga.cz/zapas/8442-sig-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8443,
+    "url": "https://www.chanceliga.cz/zapas/8443-fcs-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8444,
+    "url": "https://www.chanceliga.cz/zapas/8444-mbl-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8445,
+    "url": "https://www.chanceliga.cz/zapas/8445-fcb-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8446,
+    "url": "https://www.chanceliga.cz/zapas/8446-fkp-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8447,
+    "url": "https://www.chanceliga.cz/zapas/8447-zbr-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8448,
+    "url": "https://www.chanceliga.cz/zapas/8448-tep-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8449,
+    "url": "https://www.chanceliga.cz/zapas/8449-fcz-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8450,
+    "url": "https://www.chanceliga.cz/zapas/8450-hkr-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8451,
+    "url": "https://www.chanceliga.cz/zapas/8451-sks-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8452,
+    "url": "https://www.chanceliga.cz/zapas/8452-fkj-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8453,
+    "url": "https://www.chanceliga.cz/zapas/8453-art-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8454,
+    "url": "https://www.chanceliga.cz/zapas/8454-mbl-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8455,
+    "url": "https://www.chanceliga.cz/zapas/8455-acs-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8456,
+    "url": "https://www.chanceliga.cz/zapas/8456-sig-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8457,
+    "url": "https://www.chanceliga.cz/zapas/8457-fcs-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8458,
+    "url": "https://www.chanceliga.cz/zapas/8458-fkp-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8459,
+    "url": "https://www.chanceliga.cz/zapas/8459-fcb-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8460,
+    "url": "https://www.chanceliga.cz/zapas/8460-boh-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8461,
+    "url": "https://www.chanceliga.cz/zapas/8461-plz-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8462,
+    "url": "https://www.chanceliga.cz/zapas/8462-lib-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8463,
+    "url": "https://www.chanceliga.cz/zapas/8463-fcz-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8464,
+    "url": "https://www.chanceliga.cz/zapas/8464-sks-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8465,
+    "url": "https://www.chanceliga.cz/zapas/8465-tep-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8466,
+    "url": "https://www.chanceliga.cz/zapas/8466-fkj-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8467,
+    "url": "https://www.chanceliga.cz/zapas/8467-art-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8468,
+    "url": "https://www.chanceliga.cz/zapas/8468-mbl-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8469,
+    "url": "https://www.chanceliga.cz/zapas/8469-sig-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8470,
+    "url": "https://www.chanceliga.cz/zapas/8470-hkr-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8471,
+    "url": "https://www.chanceliga.cz/zapas/8471-fkp-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8472,
+    "url": "https://www.chanceliga.cz/zapas/8472-fcs-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8473,
+    "url": "https://www.chanceliga.cz/zapas/8473-acs-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8474,
+    "url": "https://www.chanceliga.cz/zapas/8474-fcb-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8475,
+    "url": "https://www.chanceliga.cz/zapas/8475-boh-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8476,
+    "url": "https://www.chanceliga.cz/zapas/8476-plz-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8477,
+    "url": "https://www.chanceliga.cz/zapas/8477-lib-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8478,
+    "url": "https://www.chanceliga.cz/zapas/8478-zbr-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8479,
+    "url": "https://www.chanceliga.cz/zapas/8479-fcs-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8480,
+    "url": "https://www.chanceliga.cz/zapas/8480-mbl-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8481,
+    "url": "https://www.chanceliga.cz/zapas/8481-sig-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8482,
+    "url": "https://www.chanceliga.cz/zapas/8482-art-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8483,
+    "url": "https://www.chanceliga.cz/zapas/8483-hkr-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8484,
+    "url": "https://www.chanceliga.cz/zapas/8484-fcz-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8485,
+    "url": "https://www.chanceliga.cz/zapas/8485-sks-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8486,
+    "url": "https://www.chanceliga.cz/zapas/8486-fkj-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8487,
+    "url": "https://www.chanceliga.cz/zapas/8487-fkp-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8488,
+    "url": "https://www.chanceliga.cz/zapas/8488-boh-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8489,
+    "url": "https://www.chanceliga.cz/zapas/8489-fcb-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8490,
+    "url": "https://www.chanceliga.cz/zapas/8490-plz-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8491,
+    "url": "https://www.chanceliga.cz/zapas/8491-lib-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8492,
+    "url": "https://www.chanceliga.cz/zapas/8492-acs-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8493,
+    "url": "https://www.chanceliga.cz/zapas/8493-tep-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8494,
+    "url": "https://www.chanceliga.cz/zapas/8494-zbr-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8495,
+    "url": "https://www.chanceliga.cz/zapas/8495-sig-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8496,
+    "url": "https://www.chanceliga.cz/zapas/8496-mbl-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8497,
+    "url": "https://www.chanceliga.cz/zapas/8497-fcs-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8498,
+    "url": "https://www.chanceliga.cz/zapas/8498-fkp-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8499,
+    "url": "https://www.chanceliga.cz/zapas/8499-hkr-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8500,
+    "url": "https://www.chanceliga.cz/zapas/8500-art-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8501,
+    "url": "https://www.chanceliga.cz/zapas/8501-fkj-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8502,
+    "url": "https://www.chanceliga.cz/zapas/8502-sks-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8503,
+    "url": "https://www.chanceliga.cz/zapas/8503-boh-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8504,
+    "url": "https://www.chanceliga.cz/zapas/8504-fcb-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8505,
+    "url": "https://www.chanceliga.cz/zapas/8505-acs-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8506,
+    "url": "https://www.chanceliga.cz/zapas/8506-zbr-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8507,
+    "url": "https://www.chanceliga.cz/zapas/8507-lib-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8508,
+    "url": "https://www.chanceliga.cz/zapas/8508-tep-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8509,
+    "url": "https://www.chanceliga.cz/zapas/8509-fcz-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8510,
+    "url": "https://www.chanceliga.cz/zapas/8510-plz-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8511,
+    "url": "https://www.chanceliga.cz/zapas/8511-mbl-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8512,
+    "url": "https://www.chanceliga.cz/zapas/8512-sig-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8513,
+    "url": "https://www.chanceliga.cz/zapas/8513-fkj-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8514,
+    "url": "https://www.chanceliga.cz/zapas/8514-fcs-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8515,
+    "url": "https://www.chanceliga.cz/zapas/8515-fcb-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8516,
+    "url": "https://www.chanceliga.cz/zapas/8516-fkp-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8517,
+    "url": "https://www.chanceliga.cz/zapas/8517-art-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8518,
+    "url": "https://www.chanceliga.cz/zapas/8518-sks-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8519,
+    "url": "https://www.chanceliga.cz/zapas/8519-zbr-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8520,
+    "url": "https://www.chanceliga.cz/zapas/8520-lib-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8521,
+    "url": "https://www.chanceliga.cz/zapas/8521-tep-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8522,
+    "url": "https://www.chanceliga.cz/zapas/8522-plz-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8523,
+    "url": "https://www.chanceliga.cz/zapas/8523-boh-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8524,
+    "url": "https://www.chanceliga.cz/zapas/8524-hkr-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8525,
+    "url": "https://www.chanceliga.cz/zapas/8525-fcz-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8526,
+    "url": "https://www.chanceliga.cz/zapas/8526-acs-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8527,
+    "url": "https://www.chanceliga.cz/zapas/8527-fkp-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8528,
+    "url": "https://www.chanceliga.cz/zapas/8528-mbl-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8529,
+    "url": "https://www.chanceliga.cz/zapas/8529-fkj-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8530,
+    "url": "https://www.chanceliga.cz/zapas/8530-sig-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8531,
+    "url": "https://www.chanceliga.cz/zapas/8531-art-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8532,
+    "url": "https://www.chanceliga.cz/zapas/8532-boh-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8533,
+    "url": "https://www.chanceliga.cz/zapas/8533-fcb-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8534,
+    "url": "https://www.chanceliga.cz/zapas/8534-fcs-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8535,
+    "url": "https://www.chanceliga.cz/zapas/8535-acs-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8536,
+    "url": "https://www.chanceliga.cz/zapas/8536-plz-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8537,
+    "url": "https://www.chanceliga.cz/zapas/8537-lib-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8538,
+    "url": "https://www.chanceliga.cz/zapas/8538-tep-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8539,
+    "url": "https://www.chanceliga.cz/zapas/8539-zbr-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8540,
+    "url": "https://www.chanceliga.cz/zapas/8540-hkr-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8541,
+    "url": "https://www.chanceliga.cz/zapas/8541-fcz-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8542,
+    "url": "https://www.chanceliga.cz/zapas/8542-sks-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8543,
+    "url": "https://www.chanceliga.cz/zapas/8543-acs-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8544,
+    "url": "https://www.chanceliga.cz/zapas/8544-boh-lib",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8545,
+    "url": "https://www.chanceliga.cz/zapas/8545-fcb-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8546,
+    "url": "https://www.chanceliga.cz/zapas/8546-fkp-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8547,
+    "url": "https://www.chanceliga.cz/zapas/8547-fcs-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8548,
+    "url": "https://www.chanceliga.cz/zapas/8548-sig-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8549,
+    "url": "https://www.chanceliga.cz/zapas/8549-mbl-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8550,
+    "url": "https://www.chanceliga.cz/zapas/8550-art-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8551,
+    "url": "https://www.chanceliga.cz/zapas/8551-plz-boh",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8552,
+    "url": "https://www.chanceliga.cz/zapas/8552-lib-acs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8553,
+    "url": "https://www.chanceliga.cz/zapas/8553-fkj-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8554,
+    "url": "https://www.chanceliga.cz/zapas/8554-sks-sig",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8555,
+    "url": "https://www.chanceliga.cz/zapas/8555-hkr-fcs",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8556,
+    "url": "https://www.chanceliga.cz/zapas/8556-fcz-mbl",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8557,
+    "url": "https://www.chanceliga.cz/zapas/8557-tep-fcb",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8558,
+    "url": "https://www.chanceliga.cz/zapas/8558-zbr-fkp",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8559,
+    "url": "https://www.chanceliga.cz/zapas/8559-lib-plz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8560,
+    "url": "https://www.chanceliga.cz/zapas/8560-mbl-art",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8561,
+    "url": "https://www.chanceliga.cz/zapas/8561-sig-fkj",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8562,
+    "url": "https://www.chanceliga.cz/zapas/8562-fcs-sks",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8563,
+    "url": "https://www.chanceliga.cz/zapas/8563-fkp-hkr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8564,
+    "url": "https://www.chanceliga.cz/zapas/8564-fcb-fcz",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8565,
+    "url": "https://www.chanceliga.cz/zapas/8565-boh-tep",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 8566,
+    "url": "https://www.chanceliga.cz/zapas/8566-acs-zbr",
+    "finished": true,
+    "stage": 1
+  },
+  {
+    "id": 7566,
+    "url": "https://www.chanceliga.cz/zapas/7566-fcz-mbl",
+    "finished": true
+  },
+  {
+    "id": 555,
+    "url": "https://www.chanceliga.cz/zapas/555-sks-uhh",
+    "finished": true
+  },
+  {
+    "id": 782,
+    "url": "https://www.chanceliga.cz/zapas/782-zbr-sks",
+    "finished": true
+  },
+  {
+    "id": 752,
+    "url": "https://www.chanceliga.cz/zapas/752-zbr-drn",
+    "finished": true
+  },
+  {
+    "id": 367,
+    "url": "https://www.chanceliga.cz/zapas/367-zbr-sks",
+    "finished": true
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8552-lib-acs",
+  "meta": {
+    "home_team": "FC Slovan Liberec",
+    "away_team": "AC Sparta Praha",
+    "round": "29. kolo, Základní část | sobota 17/04/2027 | Stadión U Nisy",
+    "stadium": "Stadión U Nisy"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 30
+      },
+      "góly_proti": {
+        "home": 12,
+        "away": 17
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 274,
+        "away": 262
+      },
+      "úspěšnost_přihrávek": {
+        "home": 74.3,
+        "away": 86.8
+      },
+      "possession": {
+        "home": 45.3,
+        "away": 61.9
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8552
+}

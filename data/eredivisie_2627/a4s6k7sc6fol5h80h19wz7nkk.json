@@ -1,0 +1,331 @@
+{
+  "oid": "a4s6k7sc6fol5h80h19wz7nkk",
+  "slug": "https://eredivisie.com/competition/match/psv-groningen/",
+  "date": "2026-08-23",
+  "status": "full_time",
+  "attendance": 34800,
+  "referee": "Allard Lindhout",
+  "home_team": "PSV",
+  "away_team": "FC Groningen",
+  "home_score": 5,
+  "away_score": 1,
+  "home": {
+    "passes_accurate": {
+      "total": 517,
+      "first_half": 269,
+      "second_half": 248
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 3,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "fouls": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 4,
+      "first_half": 4,
+      "second_half": 0
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 12,
+      "first_half": 6,
+      "second_half": 6
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 62,
+      "first_half": 64,
+      "second_half": 59
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 11,
+      "first_half": 4,
+      "second_half": 7
+    },
+    "passes": {
+      "total": 563,
+      "first_half": 297,
+      "second_half": 266
+    },
+    "shots": {
+      "total": 24,
+      "first_half": 14,
+      "second_half": 10
+    },
+    "tackles": {
+      "total": 14,
+      "first_half": 7,
+      "second_half": 7
+    },
+    "totalThrows": {
+      "total": 15,
+      "first_half": 9,
+      "second_half": 6
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 286,
+      "first_half": 140,
+      "second_half": 146
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 4,
+      "first_half": 4,
+      "second_half": 0
+    },
+    "fouls_won": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 15,
+      "first_half": 8,
+      "second_half": 7
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "ownGoals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 38,
+      "first_half": 36,
+      "second_half": 40
+    },
+    "saves": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "shots_off_target": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 24,
+      "first_half": 13,
+      "second_half": 11
+    },
+    "passes": {
+      "total": 354,
+      "first_half": 173,
+      "second_half": 181
+    },
+    "shots": {
+      "total": 7,
+      "first_half": 5,
+      "second_half": 2
+    },
+    "tackles": {
+      "total": 14,
+      "first_half": 8,
+      "second_half": 6
+    },
+    "totalThrows": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 9,
+      "team": "away",
+      "player": "B. Willumsson",
+      "assist": "T. van Bergen",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 11,
+      "team": "away",
+      "player": "T. Blokzijl",
+      "assist": "",
+      "type": "own_goal",
+      "period": 1
+    },
+    {
+      "minute": 35,
+      "team": "home",
+      "player": "I. Perišić",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 48,
+      "team": "home",
+      "player": "R. Pepi",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 1
+    },
+    {
+      "minute": 53,
+      "team": "home",
+      "player": "I. Perišić",
+      "assist": "Mauro Júnior",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 56,
+      "team": "home",
+      "player": "S. Dest",
+      "assist": "R. van Bommel",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

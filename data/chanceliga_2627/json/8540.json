@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8540-hkr-mbl",
+  "meta": {
+    "home_team": "FC Hradec Králové",
+    "away_team": "FK Mladá Boleslav",
+    "round": "27. kolo, Základní část | sobota 03/04/2027 | FINEP Arena",
+    "stadium": "FINEP Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 20,
+        "away": 26
+      },
+      "góly_proti": {
+        "home": 24,
+        "away": 17
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 211,
+        "away": 197
+      },
+      "úspěšnost_přihrávek": {
+        "home": 82.7,
+        "away": 84.7
+      },
+      "possession": {
+        "home": 51,
+        "away": 55.1
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8540
+}

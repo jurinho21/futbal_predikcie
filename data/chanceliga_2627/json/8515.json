@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8515-fcb-boh",
+  "meta": {
+    "home_team": "FC Baník Ostrava",
+    "away_team": "Bohemians Praha 1905",
+    "round": "24. kolo, Základní část | sobota 06/03/2027 | Městský stadion Ostrava",
+    "stadium": "Městský stadion Ostrava"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 14,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 31,
+        "away": 18
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 212,
+        "away": 219
+      },
+      "úspěšnost_přihrávek": {
+        "home": 79.3,
+        "away": 78.6
+      },
+      "possession": {
+        "home": 49.6,
+        "away": 48.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8515
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8495-sig-plz",
+  "meta": {
+    "home_team": "SK Sigma Olomouc",
+    "away_team": "FC Viktoria Plzeň",
+    "round": "22. kolo, Základní část | sobota 20/02/2027 | Andrův stadión",
+    "stadium": "Andrův stadión"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 31
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 196,
+        "away": 259
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.4,
+        "away": 83
+      },
+      "possession": {
+        "home": 53.6,
+        "away": 51.1
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8495
+}

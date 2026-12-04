@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8512-sig-tep",
+  "meta": {
+    "home_team": "SK Sigma Olomouc",
+    "away_team": "FK Teplice",
+    "round": "24. kolo, Základní část | sobota 06/03/2027 | Andrův stadión",
+    "stadium": "Andrův stadión"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 26
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 196,
+        "away": 238
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.4,
+        "away": 79
+      },
+      "possession": {
+        "home": 53.6,
+        "away": 45.5
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8512
+}

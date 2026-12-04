@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8561-sig-fkj",
+  "meta": {
+    "home_team": "SK Sigma Olomouc",
+    "away_team": "FK Jablonec",
+    "round": "30. kolo, Základní část | sobota 24/04/2027 | Andrův stadión",
+    "stadium": "Andrův stadión"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 21
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 196,
+        "away": 240
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.4,
+        "away": 81.8
+      },
+      "possession": {
+        "home": 53.6,
+        "away": 53
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8561
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8513-fkj-zbr",
+  "meta": {
+    "home_team": "FK Jablonec",
+    "away_team": "FC Zbrojovka Brno",
+    "round": "24. kolo, Základní část | sobota 06/03/2027 | Stadion Střelnice",
+    "stadium": "Stadion Střelnice"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 21,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 240,
+        "away": 168
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.8,
+        "away": 74.9
+      },
+      "possession": {
+        "home": 53,
+        "away": 43.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8513
+}

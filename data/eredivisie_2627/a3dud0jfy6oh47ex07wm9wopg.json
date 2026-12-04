@@ -1,0 +1,295 @@
+{
+  "oid": "a3dud0jfy6oh47ex07wm9wopg",
+  "slug": "https://eredivisie.com/competition/match/nec-excelsior/",
+  "date": "2026-09-08",
+  "status": "full_time",
+  "attendance": 12344,
+  "referee": "Erwin Blank",
+  "home_team": "N.E.C. Nijmegen",
+  "away_team": "Excelsior Rotterdam",
+  "home_score": 2,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 578,
+      "first_half": 280,
+      "second_half": 298
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "fouls_won": {
+      "total": 15,
+      "first_half": 4,
+      "second_half": 11
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 7,
+      "first_half": 6,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "shots_on_target": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 69,
+      "first_half": 67,
+      "second_half": 70
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 20,
+      "first_half": 5,
+      "second_half": 15
+    },
+    "offsides": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 673,
+      "first_half": 330,
+      "second_half": 343
+    },
+    "shots": {
+      "total": 11,
+      "first_half": 4,
+      "second_half": 7
+    },
+    "tackles": {
+      "total": 21,
+      "first_half": 10,
+      "second_half": 11
+    },
+    "totalThrows": {
+      "total": 29,
+      "first_half": 14,
+      "second_half": 15
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 15,
+      "first_half": 6,
+      "second_half": 9
+    },
+    "formation": {
+      "total": 3421,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 213,
+      "first_half": 117,
+      "second_half": 96
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "fouls": {
+      "total": 16,
+      "first_half": 5,
+      "second_half": 11
+    },
+    "fouls_won": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 11,
+      "first_half": 3,
+      "second_half": 8
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 30,
+      "first_half": 32,
+      "second_half": 29
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 4,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 21,
+      "first_half": 6,
+      "second_half": 15
+    },
+    "passes": {
+      "total": 296,
+      "first_half": 158,
+      "second_half": 138
+    },
+    "shots": {
+      "total": 14,
+      "first_half": 8,
+      "second_half": 6
+    },
+    "tackles": {
+      "total": 27,
+      "first_half": 11,
+      "second_half": 16
+    },
+    "totalThrows": {
+      "total": 14,
+      "first_half": 7,
+      "second_half": 7
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "tackles_won": {
+      "total": 17,
+      "first_half": 5,
+      "second_half": 12
+    },
+    "formation": {
+      "total": 343,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 11,
+      "team": "home",
+      "player": "A. Tahaui",
+      "assist": "W. Willumsson",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 43,
+      "team": "away",
+      "player": "D. Garden",
+      "assist": "I. Yegoian",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 73,
+      "team": "away",
+      "player": "V. Sulzbacher",
+      "assist": "A. Sliti",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 92,
+      "team": "home",
+      "player": "N. Lebreton",
+      "assist": "P. Schuurs",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

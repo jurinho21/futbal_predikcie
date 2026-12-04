@@ -2,7 +2,7 @@
 test_scraper.py — unit testy pre nikeliga_scraper (parsing bez sieťových požiadaviek)
 """
 import pytest
-from nikeliga_scraper import parse_match, _to_num, STAT_MAP
+from scrapers.nikeliga.scraper import parse_match, _to_num, STAT_MAP
 
 # ---------------------------------------------------------------------------
 # Minimálne HTML fixtures

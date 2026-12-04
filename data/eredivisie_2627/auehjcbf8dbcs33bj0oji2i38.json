@@ -1,0 +1,310 @@
+{
+  "oid": "auehjcbf8dbcs33bj0oji2i38",
+  "slug": "https://eredivisie.com/competition/match/excelsior-twente/",
+  "date": "2026-11-01",
+  "status": "full_time",
+  "attendance": 4600,
+  "referee": "Erwin Blank",
+  "home_team": "Excelsior Rotterdam",
+  "away_team": "FC Twente",
+  "home_score": 0,
+  "away_score": 9,
+  "home": {
+    "passes_accurate": {
+      "total": 151,
+      "first_half": 84,
+      "second_half": 67
+    },
+    "fouls": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "fouls_won": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "goalKicks": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "goals_conceded": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "corners_conceded": {
+      "total": 8,
+      "first_half": 6,
+      "second_half": 2
+    },
+    "penGoalsConceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "penaltyConceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "penaltyFaced": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 20,
+      "first_half": 22,
+      "second_half": 18
+    },
+    "saves": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 30,
+      "first_half": 15,
+      "second_half": 15
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 222,
+      "first_half": 117,
+      "second_half": 105
+    },
+    "totalRedCard": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "tackles": {
+      "total": 12,
+      "first_half": 3,
+      "second_half": 9
+    },
+    "totalThrows": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "tackles_won": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 773,
+      "first_half": 342,
+      "second_half": 431
+    },
+    "shots_blocked": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "corners_taken": {
+      "total": 8,
+      "first_half": 6,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "fouls_won": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "assists": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "goals": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "shots_on_target": {
+      "total": 15,
+      "first_half": 8,
+      "second_half": 7
+    },
+    "penaltyWon": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 79,
+      "first_half": 77,
+      "second_half": 81
+    },
+    "shots_off_target": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "offsides": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 856,
+      "first_half": 381,
+      "second_half": 475
+    },
+    "shots": {
+      "total": 28,
+      "first_half": 14,
+      "second_half": 14
+    },
+    "tackles": {
+      "total": 12,
+      "first_half": 6,
+      "second_half": 6
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 9,
+      "second_half": 9
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 8,
+      "first_half": 6,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 12,
+      "team": "away",
+      "player": "W. Weghorst",
+      "assist": "S. Ørjasæter",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 32,
+      "team": "away",
+      "player": "W. Weghorst",
+      "assist": "S. Ørjasæter",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 33,
+      "team": "away",
+      "player": "W. Weghorst",
+      "assist": "S. Ørjasæter",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 39,
+      "team": "away",
+      "player": "T. van den Belt",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 46,
+      "team": "away",
+      "player": "D. Rots",
+      "assist": "S. Ørjasæter",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 49,
+      "team": "away",
+      "player": "J. Bawuah",
+      "assist": "S. Ørjasæter",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 62,
+      "team": "away",
+      "player": "W. Weghorst",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 2
+    },
+    {
+      "minute": 71,
+      "team": "away",
+      "player": "R. Zerrouki",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 2
+    },
+    {
+      "minute": 82,
+      "team": "away",
+      "player": "D. Rots",
+      "assist": "T. van den Belt",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

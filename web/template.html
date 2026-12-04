@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Futbal — fair kurzy</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --text: #1d2330; --muted: #6b7385; --line: #e3e6ec;
+    --accent: #2f6fde; --green: #1f9d55; --green-bg: #e3f6ea; --yellow: #a87b00; --yellow-bg: #fff4d1;
+    --red: #c4373a; --watch-bg: #eef1f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12151b; --card: #1b2029; --text: #e6e9ef; --muted: #8d95a7; --line: #2c3340;
+      --accent: #6b9cf0; --green: #4cc382; --green-bg: #183626; --yellow: #e0b53c; --yellow-bg: #3a3218;
+      --red: #ef6f72; --watch-bg: #232a36;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+  header { padding: 18px 20px 8px; max-width: 1180px; margin: 0 auto; }
+  h1 { margin: 0 0 2px; font-size: 22px; }
+  .muted { color: var(--muted); }
+  main { max-width: 1180px; margin: 0 auto; padding: 0 20px 40px; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 16px; }
+  nav a { padding: 5px 10px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
+          color: var(--text); text-decoration: none; font-size: 13px; }
+  nav a .cnt { color: var(--muted); margin-left: 4px; }
+  nav a.empty { opacity: .5; }
+  section.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; }
+  h2 { font-size: 17px; margin: 0 0 4px; }
+  h3 { font-size: 14px; margin: 14px 0 6px; }
+  details.match { border-top: 1px solid var(--line); }
+  details.match > summary { cursor: pointer; padding: 9px 0; list-style: none; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+  details.match > summary::-webkit-details-marker { display: none; }
+  details.match > summary::before { content: "▸"; color: var(--muted); width: 10px; }
+  details.match[open] > summary::before { content: "▾"; }
+  .when { color: var(--muted); min-width: 100px; font-variant-numeric: tabular-nums; }
+  .teams { font-weight: 600; }
+  .ref { color: var(--muted); font-size: 13px; }
+  .badge { font-size: 12px; padding: 1px 7px; border-radius: 999px; background: var(--green-bg); color: var(--green); }
+  .markets { display: grid; grid-template-columns: repeat(auto-fit, minmax(390px, 1fr)); gap: 12px; padding: 4px 0 14px 22px; }
+  .market { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; overflow-x: auto; min-width: 0; }
+  .market h4 { margin: 0 0 6px; font-size: 14px; display: flex; justify-content: space-between; gap: 8px; }
+  .market h4 span { font-weight: 400; color: var(--muted); font-size: 12px; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  th, td { padding: 2px 3px; text-align: right; white-space: nowrap; }
+  th { font-weight: 500; color: var(--muted); font-size: 12px; border-bottom: 1px solid var(--line); }
+  td.line { text-align: left; font-weight: 600; }
+  td.fair { color: var(--muted); }
+  input.odds { width: 52px; padding: 2px 4px; font: inherit; text-align: right; border: 1px solid var(--line);
+               border-radius: 5px; background: var(--bg); color: var(--text); }
+  input.odds:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  td.edge { min-width: 52px; font-size: 12px; }
+  .e-green { color: var(--green); font-weight: 600; }
+  .e-yellow { color: var(--yellow); font-weight: 600; }
+  .e-neg { color: var(--red); }
+  .sub { margin-top: 8px; }
+  .sub summary { cursor: pointer; color: var(--accent); font-size: 13px; }
+  .teamgrid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 6px; }
+  .teamgrid .tname { font-size: 12px; font-weight: 600; margin-bottom: 2px; overflow: hidden; text-overflow: ellipsis; }
+  .x12 { margin-top: 8px; }
+  .x12 td:first-child { text-align: left; }
+  #value table td, #value table th { text-align: left; }
+  #value table td.num, #value table th.num { text-align: right; }
+  tr.rec td { background: var(--green-bg); }
+  tr.watch td { background: var(--watch-bg); }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  button { font: inherit; padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--text); cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  .note { color: var(--muted); padding: 6px 0; }
+  input.stake { width: 70px; padding: 4px 6px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); }
+  .toolbar label { display: flex; align-items: center; gap: 6px; }
+  .saved-tag { font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .new-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 8px; background: var(--accent); color: #fff; font-size: 11px; font-weight: 600; white-space: nowrap; }
+  .noref-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--watch-bg); font-size: 11px; white-space: nowrap; }
+  #save-msg { margin-top: 8px; font-size: 13px; }
+  #save-msg code { background: var(--watch-bg); padding: 1px 5px; border-radius: 4px; }
+  .sumgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 8px 0 12px; }
+  .sumbox { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .sumbox b { display: block; margin-bottom: 4px; }
+  .sumbox .big { font-size: 20px; font-weight: 600; }
+  .sumbox .stats { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 8px; }
+  #history progress { width: 100%; height: 8px; accent-color: var(--accent); }
+  #history h3 { margin: 22px 0 8px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+  .seg { display: inline-flex; gap: 4px; }
+  .filters button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .filters select { font: inherit; padding: 5px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+  .tiplist td { border-bottom: 1px solid var(--line); }
+  .fold { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin-bottom: 8px; }
+  .fold summary { cursor: pointer; font-weight: 600; }
+  .fold > h3 { display: none; }
+  #history table td, #history table th { text-align: left; }
+  #history table td.num, #history table th.num { text-align: right; }
+  #history tr.grp-day td { padding: 8px 10px; font-size: 15px; font-weight: 700; background: var(--accent); color: #fff; border-top: 14px solid var(--card); }
+  #history tr.grp-day span { font-weight: 400; font-size: 13px; margin-left: 8px; opacity: .85; }
+  #history tr.grp-league td { padding: 5px 10px; font-weight: 600; background: var(--watch-bg); }
+  .st-won { color: var(--green); font-weight: 600; } .st-lost { color: var(--red); } .st-pending { color: var(--yellow); } .st-void { color: var(--muted); }
+  .scroll { overflow-x: auto; }
+  .err { color: var(--red); font-size: 13px; }
+  footer { max-width: 1180px; margin: 0 auto; padding: 0 20px 30px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 560px) {
+    header, main, footer { padding-left: 10px; padding-right: 10px; }
+    section.card { padding: 12px 10px; }
+    .markets { padding-left: 0; grid-template-columns: minmax(0, 1fr); }
+    .market { padding: 8px; }
+    input.odds { width: 46px; }
+    th, td { padding: 2px 2px; }
+    #value-table { overflow-x: auto; }
+  }
+  #value-table { max-height: 520px; overflow: auto; }
+  #best-table th:nth-child(-n+3), #best-table td:nth-child(-n+3) { text-align: left; }
+</style>
+</head>
+<body>
+<header>
+  <h1>⚽ Fair kurzy — nadchádzajúce zápasy</h1>
+  <div class="muted" id="meta"></div>
+</header>
+<main>
+  <nav id="nav"></nav>
+  <section class="card" id="best" hidden>
+    <h2>Najlepšie tipy</h2>
+    <div class="muted" id="best-info"></div>
+    <div class="note" id="best-note" hidden></div>
+    <div id="best-table" class="scroll"></div>
+  </section>
+  <section class="card" id="value">
+    <h2>Value stávky</h2>
+    <div class="muted" id="value-hint">Zadaj kurz bookmakera pri zápase — stávky s edge nad 2 % sa zobrazia tu. Predvolene sú na uloženie zaškrtnuté len najlepšie tipy a ručne zadané kurzy.</div>
+    <div id="value-table"></div>
+    <div class="toolbar">
+      <label>Vklad (€) <input class="stake" id="stake" type="number" min="0" step="1" inputmode="decimal"></label>
+      <label>Kancelária ručných kurzov <select id="manual-book">
+        <option value="">— vyber —</option><option>Niké</option><option>Tipsport</option><option>Fortuna</option><option>iná</option>
+      </select></label>
+      <button id="btn-save" type="button">💾 Uložiť vybrané tipy</button>
+      <button id="btn-clear" type="button">Vymazať ručne zadané kurzy</button>
+    </div>
+    <div id="save-msg" hidden></div>
+  </section>
+  <div id="leagues"></div>
+  <section class="card" id="history">
+    <h2>História tipov</h2>
+    <div id="history-body"></div>
+  </section>
+</main>
+<footer>
+  Fair kurz = 1 / pravdepodobnosť modelu. Edge = pravdepodobnosť × kurz bookmakera − 1.
+  <b>Odporúčané</b> = overený trh podľa config.BET_POLICY s edge aspoň <span id="f-min"></span>; ostatné sa len sledujú.
+  Ručne zadané kurzy sa ukladajú len v tomto prehliadači.
+</footer>
+
+<script type="application/json" id="data">/*__DATA__*/{}</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const P = D.policy;
+const STORE = "futbal-odds-" + D.season;
+const odds = JSON.parse(localStorage.getItem(STORE) || "{}");   // ručne zadané kurzy (prednosť pred predvyplnenými)
+const BOOK = (D.book && D.book.odds) || {};                       // kurzy kancelárií vložené pri generovaní (vyšší z nich)
+const SRC = (D.book && D.book.src) || {};                         // ktorá kancelária má tento kurz
+const BOOK_OF = Object.fromEntries(((D.book && D.book.books) || []).map(b => [b.name, b.odds]));
+const ALT = (D.book && D.book.alt) || {};                         // pravdepodobnosti len z dát tejto sezóny
+const sourceOf = key => !(key in odds) && SRC[key];               // ručne prepísaný kurz nemá kanceláriu
+function bookInfo(key) {                                          // kancelária kurzu a ponuka druhej
+  const name = sourceOf(key);
+  if (!name) return "";
+  const others = Object.entries(BOOK_OF).filter(([n, o]) => n !== name && o[key]).map(([n, o]) => `${n} ${o[key].toFixed(2)}`);
+  return `<div class="muted" style="font-size:12px">${esc(name)}${others.length ? ` (${esc(others.join(", "))})` : ""}</div>`;
+}
+const oddsOf = key => key in odds ? odds[key] : BOOK[key];        // "" = ručne vymazaný predvyplnený kurz
+const allOdds = () => ({...BOOK, ...odds});
+const BETS = {};              // kľúč stávky → {league, match, market, betType, line, dir, p, label}
+let inputs = [];              // vykreslené polia s kurzom: {id, bet, el, cell}
+const SAVED = new Set(D.tips.saved);   // tipy už zapísané v tips.csv (kľúč = tipKey)
+const NEW = new Set(D.tips.new);       // tipy z poslednej dávky zápisu
+const newTag = isNew => isNew ? `<span class="new-tag" title="pridaný ${esc(D.tips.newest)}">nový</span>` : "";
+const REF_MARKETS = new Set(["fouls", "yellow_cards"]);   // rovnako web/autotips.py: REFEREE_MARKETS
+const noRef = r => REF_MARKETS.has(r.market) && !r.match.referee;
+const NOREF_MATCHES = new Set(D.leagues.flatMap(l => l.matches.filter(m => !m.referee).map(m => `${l.key}|${m.home}|${m.away}`)));
+const noRefTag = missing => missing ? `<span class="noref-tag">bez rozhodcu</span>` : "";
+const exported = new Set();           // stiahnuté na uloženie v tejto relácii (čakajú na import)
+const toggled = new Map();            // value stávky, pri ktorých používateľ zmenil zaškrtnutie
+let bestKeys = new Set();             // stávky z tabuľky "Najlepšie tipy"
+// Predvolene sa uloží len to, čo má ručne zadaný kurz, alebo je medzi najlepšími tipmi (nie stovky predvyplnených).
+const isSelected = r => toggled.has(r.key) ? toggled.get(r.key) : (!!odds[r.key] || bestKeys.has(r.key));
+const STAKE_STORE = "futbal-stake";
+
+function tipKey(r) {   // rovnaký kľúč počíta web/build.py: tip_key()
+  return [r.match.id.split(":")[0], r.match.matchId, r.market, r.betType, Number(r.line).toFixed(1), r.dir].join("|");
+}
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct = p => (p * 100).toFixed(1) + " %";
+const fair = p => p > 0 ? (1 / p).toFixed(2) : "—";
+const fmtLine = l => Number(l).toFixed(1);
+
+// JavaScript verzia model/policy.py: classify_bet (pravidlá z config.py)
+function classifyBet(market, betType, direction, prob, edge) {
+  const big = edge > P.edgeSanityMax;
+  if (betType === "1x2") {
+    if (P.x12WatchOutcomes.includes(String(direction))) return {rec: "watch", flag: "", stake: 1, reason: "remíza sa len sleduje"};
+    if (prob < P.x12MinProb) return {rec: "watch", flag: "", stake: 1, reason: `P(model) pod ${Math.round(P.x12MinProb * 100)} %`};
+  }
+  if (edge < P.edgeRecommendMin) return {rec: "watch", flag: "", stake: 1, reason: `edge pod ${Math.round(P.edgeRecommendMin * 100)} %`};
+  if ((P.betPolicy[market + "|" + betType] || "watch") !== "recommend")
+    return {rec: "watch", flag: big ? "podozrivý edge" : "", stake: 1, reason: "trh bez overenej výhody"};
+  if (big) return {rec: "recommend", flag: "veľký edge", stake: P.bigEdgeStakeFactor, reason: "veľký edge na overenom trhu"};
+  return {rec: "recommend", flag: "", stake: 1, reason: "overený trh"};
+}
+
+function edgeClass(e) { return e >= P.edgeGreen ? "e-green" : e >= P.edgeYellow ? "e-yellow" : e < 0 ? "e-neg" : ""; }
+
+function oddsInput(bet) {
+  BETS[bet.key] = bet;
+  const id = "i" + inputs.length;
+  inputs.push({id, bet});
+  const v = oddsOf(bet.key) ? ` value="${oddsOf(bet.key)}"` : "";
+  return `<input class="odds" id="${id}" type="number" inputmode="decimal" min="1" step="0.01"${v} aria-label="Kurz ${esc(bet.label)}">`;
+}
+
+function ouTable(rows, ctx, betType, teamName) {
+  let h = `<table><tr><th style="text-align:left">Línia</th><th>Fair O</th><th>Kurz O</th><th>Edge</th><th>Fair U</th><th>Kurz U</th><th>Edge</th></tr>`;
+  for (const [line, pO, pU] of rows) {
+    const mk = dir => ({
+      key: `${ctx.match.id}|${ctx.market}|${betType}|${dir}${line}`,
+      league: ctx.league.label, match: ctx.match, market: ctx.market, betType, line, dir,
+      p: dir === "O" ? pO : pU,
+      label: `${betType === "total" ? "Totál" : teamName} ${dir}${fmtLine(line)}`,
+    });
+    const o = mk("O"), u = mk("U");
+    h += `<tr><td class="line">${fmtLine(line)}</td>
+      <td class="fair" title="${pct(pO)}">${fair(pO)}</td><td>${oddsInput(o)}</td><td class="edge" data-for="${inputs.length - 1}"></td>
+      <td class="fair" title="${pct(pU)}">${fair(pU)}</td><td>${oddsInput(u)}</td><td class="edge" data-for="${inputs.length - 1}"></td></tr>`;
+  }
+  return h + "</table>";
+}
+
+function x12Table(x12, ctx) {
+  const names = {"1": ctx.match.home, "X": "Rovnako", "2": ctx.match.away};
+  const short = {"1": "dom.", "X": "rem.", "2": "host."};
+  let h = `<div class="x12"><b style="font-size:13px">${esc(D.x12Labels[ctx.market] || D.marketLabels[ctx.market] + " — 1X2")}</b>
+    <table><tr><th style="text-align:left">Výsledok</th><th>P</th><th>Fair</th><th>Kurz</th><th>Edge</th></tr>`;
+  for (const k of ["1", "X", "2"]) {
+    const bet = {key: `${ctx.match.id}|${ctx.market}|1x2|${k}`, league: ctx.league.label, match: ctx.match, market: ctx.market,
+                 betType: "1x2", line: 0, dir: k, p: x12[k], label: `1X2 ${short[k]}`};
+    h += `<tr><td>${k} — ${esc(names[k])}</td><td>${pct(x12[k])}</td><td class="fair">${fair(x12[k])}</td>
+      <td>${oddsInput(bet)}</td><td class="edge" data-for="${inputs.length - 1}"></td></tr>`;
+  }
+  return h + "</table></div>";
+}
+
+function marketBlock(league, match, market, m) {
+  const ctx = {league, match, market};
+  const label = D.marketLabels[market];
+  const lamParts = m.lamH != null ? ` (${m.lamH} : ${m.lamA})` : "";
+  const ref = m.ref ? `<div class="muted" style="font-size:12px">Rozhodca: ${m.ref.n} zápasov, vplyv ×${m.ref.mult}</div>` : "";
+  let h = `<div class="market"><h4>${esc(label)} <span>očakávané ${m.lam}${lamParts}</span></h4>${ref}${ouTable(m.total, ctx, "total")}`;
+  if (m.home && m.away) {
+    const stat = D.teamStatLabels[market] || "";
+    h += `<details class="sub"><summary>Tímové ${esc(stat)}</summary><div class="teamgrid">
+      <div><div class="tname">${esc(match.home)} · ${m.lamH}</div>${ouTable(m.home, ctx, "home", match.home)}</div>
+      <div><div class="tname">${esc(match.away)} · ${m.lamA}</div>${ouTable(m.away, ctx, "away", match.away)}</div>
+    </div></details>`;
+  }
+  if (m.x12) h += x12Table(m.x12, ctx);
+  return h + "</div>";
+}
+
+const FLAG_CODES = {nikeliga: "sk", chanceliga: "cz", eredivisie: "nl", ligue1: "fr", proleague: "be",
+  premier_league: "gb-eng", bundesliga: "de", la_liga: "es", serie_a: "it", primeira_liga: "pt"};
+// Windows nezobrazuje emoji vlajky, preto obrázkové ikony; neznáma liga ostane pri emoji.
+const flagIcon = l => FLAG_CODES[l.key] ? `<span class="fi fi-${FLAG_CODES[l.key]}"></span>` : l.flag;
+
+function render() {
+  const total = D.leagues.reduce((a, l) => a + l.matches.length, 0);
+  document.getElementById("meta").textContent =
+    `Vygenerované ${D.generated} · sezóna ${D.season.slice(0, 2)}/${D.season.slice(2)} · ${total} zápasov v najbližších ${D.days} dňoch`;
+  document.getElementById("f-min").textContent = Math.round(P.edgeRecommendMin * 100) + " %";
+  document.getElementById("nav").innerHTML = D.leagues.map(l =>
+    `<a href="#${l.key}"${l.matches.length ? "" : ' class="empty"'}>${flagIcon(l)} ${esc(l.name)}<span class="cnt">${l.matches.length}</span></a>`).join("")
+    + `<a href="#history">📋 História tipov</a>`;
+  renderHistory();
+
+  let h = "";
+  for (const lg of D.leagues) {
+    const hist = lg.history ? `, model počíta aj ${lg.history} zápasov z minulej sezóny` : "";
+    const fresh = lg.lastPlayed ? `posledný odohraný ${lg.lastPlayed}, dáta ${lg.csvTime}${hist}` : "";
+    h += `<section class="card" id="${lg.key}"><h2>${esc(lg.label.replace(lg.flag, "").trim())} ${flagIcon(lg)}</h2>
+      <div class="muted" style="font-size:12px">${esc(lg.source)}${fresh ? " · " + esc(fresh) : ""}</div>`;
+    if (lg.note) h += `<div class="note">${esc(lg.note)}</div>`;
+    for (const e of lg.errors) h += `<div class="err">Predikcia zlyhala: ${esc(e)}</div>`;
+    for (const match of lg.matches) {
+      const ref = match.referee ? `rozhodca ${esc(match.referee)}` : "rozhodca zatiaľ neznámy";
+      h += `<details class="match" data-match="${esc(match.id)}"><summary>
+          <span class="when">${esc(match.when)}</span><span class="teams">${esc(match.home)} — ${esc(match.away)}</span>
+          <span class="ref">${match.derby ? "derby · " : ""}${ref}</span><span class="badge" hidden></span></summary>
+        <div class="markets"></div></details>`;
+    }
+    h += "</section>";
+  }
+  document.getElementById("leagues").innerHTML = h;
+
+  // Všetky stávky sa zaregistrujú hneď (súhrn value stávok, čistenie starých kurzov),
+  // ale polia s kurzom sa vykreslia až pri otvorení zápasu.
+  const byId = {};
+  for (const lg of D.leagues) for (const match of lg.matches) {
+    byId[match.id] = [lg, match];
+    for (const [mk, m] of Object.entries(match.markets)) marketBlock(lg, match, mk, m);
+  }
+  inputs = [];
+  for (const det of document.querySelectorAll("details.match")) {
+    det.addEventListener("toggle", () => {
+      if (!det.open || det.dataset.rendered) return;
+      det.dataset.rendered = "1";
+      const [lg, match] = byId[det.dataset.match];
+      const first = inputs.length;
+      det.querySelector(".markets").innerHTML =
+        Object.entries(match.markets).map(([mk, m]) => marketBlock(lg, match, mk, m)).join("");
+      for (const cell of det.querySelectorAll("td.edge")) inputs[+cell.dataset.for].cell = cell;
+      for (const it of inputs.slice(first)) {
+        it.el = document.getElementById(it.id);
+        it.el.addEventListener("input", () => onOdds(it));
+        showEdge(it);
+      }
+    });
+  }
+  pruneStore();
+  refreshValue();
+}
+
+function currentOdds(it) { const v = parseFloat(it.el.value); return v > 1.01 ? v : 0; }
+
+function showEdge(it) {
+  const k = currentOdds(it);
+  if (!k) { it.cell.textContent = ""; it.cell.className = "edge"; return; }
+  const e = it.bet.p * k - 1;
+  it.cell.textContent = (e >= 0 ? "+" : "") + (e * 100).toFixed(1) + " %";
+  it.cell.className = "edge " + edgeClass(e);
+}
+
+function onOdds(it) {
+  const k = currentOdds(it);
+  if (k) odds[it.bet.key] = it.el.value;
+  else if (it.bet.key in BOOK) odds[it.bet.key] = "";
+  else delete odds[it.bet.key];
+  localStorage.setItem(STORE, JSON.stringify(odds));
+  showEdge(it);
+  refreshValue();
+}
+
+function pruneStore() {   // kurzy zápasov, ktoré už na stránke nie sú (odohrané), sa zahodia
+  let changed = false;
+  for (const k of Object.keys(odds)) if (!BETS[k]) { delete odds[k]; changed = true; }
+  if (changed) localStorage.setItem(STORE, JSON.stringify(odds));
+}
+
+function valueBets() {
+  const rows = [];
+  for (const [key, val] of Object.entries(allOdds())) {
+    const bet = BETS[key], k = parseFloat(val);
+    if (!bet || !(k > 1.01)) continue;
+    const e = bet.p * k - 1;
+    if (e <= P.edgeShowMin) continue;
+    let cls = classifyBet(bet.market, bet.betType, bet.dir, bet.p, e);
+    const altEdge = key in ALT ? ALT[key] * k - 1 : null;
+    if (cls.rec === "recommend" && !(altEdge != null && altEdge >= P.bestAltMin))
+      cls = {rec: "watch", flag: "", stake: 1, reason: `edge len z tejto sezóny pod ${Math.round(P.bestAltMin * 100)} %`};
+    if (cls.rec === "recommend" && k > P.bestMaxOdds)
+      cls = {rec: "watch", flag: "", stake: 1, reason: `kurz nad ${P.bestMaxOdds.toFixed(2)}`};
+    rows.push({...bet, odds: k, edge: e, altEdge, cls});
+  }
+  return rows.sort((a, b) => (a.cls.rec !== "recommend") - (b.cls.rec !== "recommend") || b.edge - a.edge);
+}
+
+// Najlepšie tipy: len overené trhy, z každého trhu v zápase jedna stávka (línie sú navzájom závislé).
+function bestTable(rows) {
+  let h = `<table><tr><th>#</th><th>Zápas</th><th>Trh a stávka</th><th class="num">Kurz</th><th class="num">P model</th>
+    <th class="num">Fair</th><th class="num">Edge</th><th class="num">Edge len z tejto sezóny</th></tr>`;
+  rows.forEach((r, i) => {
+    h += `<tr><td>${i + 1}</td><td>${esc(r.match.home)} — ${esc(r.match.away)}<div class="muted" style="font-size:12px">${esc(r.league)} · ${esc(r.match.when)}${r.match.derby ? " · derby" : ""}</div></td>
+      <td>${esc(D.marketLabels[r.market])} · ${esc(r.label)}${newTag(NEW.has(tipKey(r)))}${noRefTag(noRef(r))}</td><td class="num">${r.odds.toFixed(2)}${bookInfo(r.key)}</td><td class="num">${pct(r.p)}</td>
+      <td class="num">${fair(r.p)}</td><td class="num ${edgeClass(r.edge)}">+${(r.edge * 100).toFixed(1)} %</td>
+      <td class="num">${r.altEdge == null ? "—" : (r.altEdge >= 0 ? "+" : "") + (r.altEdge * 100).toFixed(1) + " %"}${isRobust(r) ? " ✔" : ""}</td></tr>`;
+  });
+  return h + "</table>";
+}
+
+const isRobust = r => r.altEdge != null && r.altEdge >= P.edgeRecommendMin;
+
+function bestTips(rows) {
+  const seen = new Set(), normal = [];
+  const ranked = [...rows].sort((a, b) => isRobust(b) - isRobust(a) || b.edge - a.edge);   // najprv tie, čo držia v oboch variantoch
+  for (const r of ranked) {
+    if (r.cls.rec !== "recommend") continue;
+    const group = r.betType === "1x2" ? r.key : `${r.match.id}|${r.market}`;
+    if (seen.has(group)) continue;
+    seen.add(group);
+    normal.push(r);
+  }
+  return {normal};
+}
+
+function renderBest(rows) {
+  const box = document.getElementById("best");
+  if (!D.book || !D.book.matches) return;
+  box.hidden = false;
+  const {normal} = bestTips(rows);
+  bestKeys = new Set(normal.map(r => r.key));
+  document.getElementById("best-info").innerHTML =
+    `Kurzy odpísané: ${esc(D.book.fetched)}; zápasov s kurzom ${D.book.matches}. Platí vyšší kurz. Kurzy sa menia — pred stávkou ich skontroluj.
+     Len overené trhy s edge aspoň ${Math.round(P.edgeRecommendMin * 100)} % (a aspoň ${Math.round(P.bestAltMin * 100)} % aj len z dát tejto sezóny) a kurzom najviac ${P.bestMaxOdds.toFixed(2)}, bez limitu počtu, pri stávkach nad/pod najviac jedna na trh a zápas (1X2 bez tohto limitu). Hore sú tie s ✔ (edge aspoň ${Math.round(P.edgeRecommendMin * 100)} % aj bez dát minulej sezóny), v rámci skupiny podľa edge.
+     Edge je odhad modelu, nie zaručený zisk; nad ${Math.round(P.edgeSanityMax * 100)} % buď zvlášť opatrný.
+     Tieto tipy (a ostatné value tipy) sa pri generovaní stránky zapisujú samy, s vkladom 1. Na fauly a karty sa bez známeho rozhodcu tip nezapisuje.`;
+  const note = document.getElementById("best-note");
+  note.hidden = !D.book.note;
+  note.textContent = D.book.note || "";
+  let h = normal.length ? bestTable(normal) : `<div class="note">Žiadna stávka na overenom trhu nespĺňa podmienky.</div>`;
+  document.getElementById("best-table").innerHTML = h;
+}
+
+function refreshValue() {
+  const rows = valueBets();
+  renderBest(rows);
+  document.getElementById("value-hint").hidden = rows.length > 0 && !(D.book && D.book.matches);
+  const perMatch = {};
+  for (const r of rows) if (r.cls.rec === "recommend") perMatch[r.match.id] = (perMatch[r.match.id] || 0) + 1;
+  for (const det of document.querySelectorAll("details.match")) {
+    const n = perMatch[det.dataset.match] || 0, b = det.querySelector(".badge");
+    b.hidden = !n; b.textContent = n ? `${n} odporúčané` : "";
+  }
+  if (!rows.length) { document.getElementById("value-table").innerHTML = ""; return; }
+  let h = `<table><tr><th>Uložiť</th><th></th><th>Zápas</th><th>Trh</th><th>Stávka</th><th class="num">P</th><th class="num">Fair</th>
+    <th class="num">Kurz</th><th class="num">Edge</th><th>Poznámka</th></tr>`;
+  for (const r of rows) {
+    const rec = r.cls.rec === "recommend";
+    const note = [r.cls.flag, r.cls.stake !== 1 ? `vklad ×${r.cls.stake}` : "", rec ? "" : r.cls.reason,
+                  hasAllOther(r) ? "" : "doplň kurz na opačnú stranu"].filter(Boolean).join(" · ");
+    const tk = tipKey(r);
+    const pick = SAVED.has(tk) ? `<span class="saved-tag">💾 uložený</span>`
+      : exported.has(tk) ? `<span class="saved-tag">⏳ čaká na import</span>`
+      : noRef(r) ? `<span class="saved-tag">čaká na rozhodcu</span>`
+      : `<input type="checkbox" data-tip="${esc(r.key)}"${isSelected(r) ? " checked" : ""} aria-label="Uložiť tip">`;
+    h += `<tr class="${rec ? "rec" : "watch"}"><td>${pick}</td><td>${rec ? "✅" : "👁"}</td>
+      <td>${esc(r.match.home)} — ${esc(r.match.away)}<div class="muted" style="font-size:12px">${esc(r.league)} · ${esc(r.match.when)}${r.match.derby ? " · derby" : ""}</div></td>
+      <td>${esc(D.marketLabels[r.market])}</td><td>${esc(r.label)}${newTag(NEW.has(tk))}${noRefTag(noRef(r))}</td><td class="num">${pct(r.p)}</td><td class="num">${fair(r.p)}</td>
+      <td class="num">${r.odds.toFixed(2)}${bookInfo(r.key)}</td><td class="num ${edgeClass(r.edge)}">+${(r.edge * 100).toFixed(1)} %</td><td>${esc(note)}</td></tr>`;
+  }
+  document.getElementById("value-table").innerHTML = h + "</table>";
+  for (const cb of document.querySelectorAll("#value-table input[data-tip]"))
+    cb.addEventListener("change", () => toggled.set(cb.dataset.tip, cb.checked));
+}
+
+// ---------------------------------------------------------------------------
+// Uloženie tipov: stránka nemôže písať na disk → stiahne tipy_*.csv,
+// ktorý zapíše `python -m tools.import_tips` do tips.csv ligy (model/tips.py: save_tips)
+// ---------------------------------------------------------------------------
+const pad = n => String(n).padStart(2, "0");
+const stamp = (d, sep = " ") => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}${sep}${pad(d.getHours())}:${pad(d.getMinutes())}`;
+
+// Skutočné kurzy na ostatné výsledky tej istej stávky (len to, čo používateľ naozaj zadal)
+function otherOdds(r) {
+  const base = `${r.match.id}|${r.market}|${r.betType}|`;
+  const from = BOOK_OF[sourceOf(r.key)];                 // opačné strany od tej istej kancelárie
+  // pri ručnom kurze sa nepreberajú predvyplnené kurzy (mohli by byť od inej kancelárie)
+  const priceOf = key => key in odds ? odds[key] : from && from[key];
+  if (r.betType === "1x2")
+    return ["1", "X", "2"].filter(k => k !== r.dir && parseFloat(priceOf(base + k)) > 1.01)
+      .map(k => `${k}=${parseFloat(priceOf(base + k))}`).join(";");
+  const other = r.dir === "O" ? "U" : "O", v = parseFloat(priceOf(base + other + r.line));
+  return v > 1.01 ? `${other}=${v}` : "";
+}
+const otherNeeded = betType => betType === "1x2" ? 2 : 1;
+const hasAllOther = r => otherOdds(r).split(";").filter(Boolean).length === otherNeeded(r.betType);
+
+function selectedTips() {
+  return valueBets().filter(r => !SAVED.has(tipKey(r)) && !exported.has(tipKey(r)) && !noRef(r) && isSelected(r));
+}
+
+function download(name, lines) {
+  const blob = new Blob(["\ufeff" + lines.join("\n")], {type: "text/csv;charset=utf-8"});
+  const a = Object.assign(document.createElement("a"), {href: URL.createObjectURL(blob), download: name});
+  a.click(); URL.revokeObjectURL(a.href);
+}
+
+function saveTips() {
+  const msg = document.getElementById("save-msg");
+  const stake = parseFloat(document.getElementById("stake").value);
+  const rows = selectedTips();
+  msg.hidden = false;
+  if (!rows.length) { msg.textContent = "Nie je vybraný žiadny nový tip."; return; }
+  if (!(stake > 0)) { msg.textContent = "Zadaj vklad (€) pred uložením."; document.getElementById("stake").focus(); return; }
+  const manualBook = document.getElementById("manual-book").value;
+  if (!manualBook && rows.some(r => !sourceOf(r.key))) {
+    msg.textContent = "Vyber kanceláriu ručne zadaných kurzov."; document.getElementById("manual-book").focus(); return;
+  }
+  localStorage.setItem(STAKE_STORE, String(stake));
+  const now = new Date();
+  const head = ["league_key", "season", "match_id", "home_team", "away_team", "match_date", "market", "bet_type",
+                "line", "direction", "model_prob", "bm_odds", "edge", "stake", "recommendation", "flag", "recorded_at",
+                "other_odds", "book"];
+  const q = v => /[",;\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
+  const lines = [head.join(",")].concat(rows.map(r => [
+    r.match.id.split(":")[0], D.season, r.match.matchId, r.match.home, r.match.away, r.match.date,
+    r.market, r.betType, r.line, r.dir, r.p, r.odds, r.edge.toFixed(4),
+    Math.round(stake * r.cls.stake * 100) / 100, r.cls.rec, r.cls.flag, stamp(now), otherOdds(r), sourceOf(r.key) || manualBook,
+  ].map(q).join(",")));
+  const name = `tipy_${stamp(now, "_").replace(/[-:]/g, "")}.csv`;
+  download(name, lines);
+  rows.forEach(r => exported.add(tipKey(r)));
+  const incomplete = rows.filter(r => !hasAllOther(r)).length;
+  const n = rows.length, word = n === 1 ? "tip" : n < 5 ? "tipy" : "tipov";
+  msg.innerHTML = `Stiahnuté ${n} ${word} do <b>${esc(name)}</b>.
+    ${incomplete ? `<br>⚠ Pri ${incomplete} z nich chýba kurz na opačnú stranu.` : ""}
+    Zapíš ich príkazom <code>python -m tools.import_tips</code> a stránku obnov <code>python -m web.build</code>.`;
+  refreshValue();
+}
+
+// ---------------------------------------------------------------------------
+// História tipov (vygenerovaná z tips.csv všetkých líg)
+// ---------------------------------------------------------------------------
+const money = v => (v >= 0 ? "+" : "") + Number(v).toFixed(2);
+const roi = v => v == null ? "—" : (v >= 0 ? "+" : "") + (v * 100).toFixed(1) + " %";
+const BET_LABEL = {total: "Totál", home: "Domáci", away: "Hostia", "1x2": "1X2"};
+const STATUS_LABEL = {won: "výhra", lost: "prehra", pending: "čaká", void: "vrátené"};
+
+function closingCell(t) {
+  if (!t.closing_odds) return `<span class="muted">—</span>`;
+  const at = s => new Date(String(s).replace(" ", "T"));
+  const hours = t.closing_at ? (at(t.match_date) - at(t.closing_at)) / 36e5 : NaN;
+  const when = hours > 0 ? ` · ${hours < 1 ? "do 1" : Math.round(hours)} h pred výkopom` : "";
+  return `${esc(t.closing_odds)}<div class="muted" style="font-size:12px">${esc(t.closing_other_odds)}${when}</div>`;
+}
+
+function sumBox(title, s) {
+  const n = s.won + s.lost;
+  const stat = (label, value, cls = "") => `<div><div class="muted">${label}</div><div class="big ${cls}">${value}</div></div>`;
+  return `<div class="sumbox"><b>${title}</b><div class="stats">
+    ${stat("Zisk", n ? money(s.profit) + " €" : "—", n ? (s.profit >= 0 ? "e-green" : "e-neg") : "")}
+    ${stat("ROI", roi(s.roi))}
+    ${stat("Výhry / prehry", `${s.won} / ${s.lost}`)}
+    ${stat("Čaká", s.pending)}</div>
+    ${n || s.void ? `<div class="muted">${n ? `úspešnosť ${Math.round(s.won / n * 100)} %` : ""}${s.void ? ` · vrátené ${s.void}` : ""}</div>` : ""}</div>`;
+}
+
+function bandTable(total) {
+  const cell = b => b && b.won + b.lost ? `${b.won}/${b.won + b.lost} · ${roi(b.roi)}` : "—";
+  const best = total.recommend.bands || [], value = total.watch.bands || [];
+  if (!best.length && !value.length) return "";
+  const labels = (best.length ? best : value).map(b => b.label);
+  return `<div class="scroll"><table><tr><th>Edge pri zápise</th><th class="num">Najlepšie: výhry · ROI</th><th class="num">Value: výhry · ROI</th></tr>`
+    + labels.map((l, i) => `<tr><td>${esc(l)}</td><td class="num">${cell(best[i])}</td><td class="num">${cell(value[i])}</td></tr>`).join("")
+    + `</table></div>`;
+}
+
+function dayTable(days) {
+  const cells = s => {
+    const n = s.won + s.lost;
+    return `<td class="num">${n ? `${s.won}/${n}` : "—"}</td><td class="num ${n ? (s.profit >= 0 ? "e-green" : "e-neg") : ""}">${n ? money(s.profit) : "—"}</td>
+      <td class="num">${roi(s.roi)}</td><td class="num">${s.pending || ""}</td>`;
+  };
+  const sub = `<th class="num">Výhry</th><th class="num">Zisk</th><th class="num">ROI</th><th class="num">Čaká</th>`;
+  return `<h3>Po dňoch</h3><div class="scroll"><table><tr><th rowspan="2">Deň zápasu</th><th colspan="4">✅ Najlepšie tipy</th><th colspan="4">👁 Value tipy</th></tr>
+    <tr>${sub}${sub}</tr>` + days.map(d => `<tr><td>${esc(d.label)}</td>${cells(d.recommend)}${cells(d.watch)}</tr>`).join("") + `</table></div>`;
+}
+
+function freezeNote(r) {
+  if (r.changed) return `<div class="err">Pravidlá výberu sa od zmrazenia (${esc(r.since)}) zmenili — počítadlo a porovnania neplatia pre jednu sadu pravidiel.</div>`;
+  const mixed = r.models > 1 ? ` Pozor: sú v nich ${r.models} verzie modelu.` : "";
+  return `<div class="note">Vyhodnotené najlepšie tipy: <b>${r.done} z ${r.target}</b>. Dovtedy výsledky neposudzuj ako dôkaz. Pravidlá výberu sú zmrazené od ${esc(r.since)}.${mixed}</div>
+    <progress value="${r.done}" max="${r.target}"></progress>`;
+}
+
+const MIN_CAL = 30;   // pod týmto počtom sa o kalibrácii nedá nič povedať
+const one = v => Number(v).toFixed(1);
+
+function calTable(total) {
+  const verdict = c => {
+    if (c.n < MIN_CAL) return `málo dát (aspoň ${MIN_CAL} tipov)`;
+    const diff = c.wins - c.model;
+    if (Math.abs(diff) <= 2 * c.sd) return "v medziach náhody";
+    return diff < 0 ? "⚠ model šance nadhodnocuje" : "model šance podhodnocuje";
+  };
+  const row = (name, c) => `<tr><td>${name}</td><td class="num">${c.n}</td><td class="num">${c.n ? c.wins : "—"}</td>
+    <td class="num">${c.n ? `${one(c.model)} ± ${one(2 * c.sd)}` : "—"}</td><td class="num">${c.n ? one(c.book) : "—"}</td><td>${verdict(c)}</td></tr>`;
+  return `<h3>Kontrola pravdepodobností</h3><div class="scroll"><table><tr><th>Tipy</th><th class="num">Vyhodnotené</th><th class="num">Skutočné výhry</th>
+    <th class="num">Čakal model</th><th class="num">Čakala kancelária</th><th>Záver</th></tr>
+    ${row("✅ Najlepšie", total.recommend.cal)}${row("👁 Value", total.watch.cal)}</table></div>
+    <div class="muted" style="font-size:12px">± je približný 95 % rozsah náhody. Tipy z jedného zápasu spolu súvisia, skutočný rozsah môže byť širší.</div>`;
+}
+
+function splitTable(title, firstHead, rows, label) {
+  const cells = s => {
+    const n = s.won + s.lost;
+    return `<td class="num">${n ? `${s.won}/${n} (${one(s.expected)})` : "—"}</td><td class="num ${n ? (s.profit >= 0 ? "e-green" : "e-neg") : ""}">${n ? money(s.profit) : "—"}</td>
+      <td class="num">${roi(s.roi)}</td><td class="num">${s.pending || ""}</td>`;
+  };
+  const sub = `<th class="num">Výhry (model čakal)</th><th class="num">Zisk</th><th class="num">ROI</th><th class="num">Čaká</th>`;
+  return `<h3>${title}</h3><div class="scroll"><table><tr><th rowspan="2">${firstHead}</th><th colspan="4">✅ Najlepšie tipy</th><th colspan="4">👁 Value tipy</th></tr>
+    <tr>${sub}${sub}</tr>` + rows.map(r => `<tr><td>${esc(label(r.key))}</td>${cells(r.recommend)}${cells(r.watch)}</tr>`).join("") + `</table></div>`;
+}
+const marketRow = ([market, betType, side]) => `${D.marketLabels[market] || market} · ${BET_LABEL[betType] || betType} · ` +
+  (betType === "1x2" ? ({"1": "domáci", "X": "remíza", "2": "hostia"}[side] || side) : side === "O" ? "nad" : "pod");
+const versionRow = ([book, version]) => `${book || "neznáma"} · model ${version || "neznámy"}`;
+
+const WEEKDAYS = ["nedeľa", "pondelok", "utorok", "streda", "štvrtok", "piatok", "sobota"];
+const tipCount = n => `${n} ${n === 1 ? "tip" : n >= 2 && n <= 4 ? "tipy" : "tipov"}`;
+
+// Dátum pri tipe príde ako "2026-12-06 15:00" aj "06/12/2026 15:00"; 23:59 znamená neznámy čas.
+function tipDate(text) {
+  const iso = /^(\d{4})-(\d\d)-(\d\d)(?:[ T](\d\d:\d\d))?/.exec(text || "");
+  const sk = iso ? null : /^(\d\d)\/(\d\d)\/(\d{4})(?:\s+(\d\d:\d\d))?/.exec(text || "");
+  if (!iso && !sk) return {day: "", head: "bez dátumu", full: text || ""};
+  const [y, m, d] = iso ? [+iso[1], +iso[2], +iso[3]] : [+sk[3], +sk[2], +sk[1]];
+  const time = (iso || sk)[4];
+  return {day: `${y}-${m}-${d}`, head: `${WEEKDAYS[new Date(y, m - 1, d).getDay()]} ${d}. ${m}.`,
+          full: `${d}. ${m}. ${y}${time && time !== "23:59" ? " " + time : ""}`};
+}
+
+// férový kurz modelu pri zápise: edge = pravdepodobnosť × kurz − 1
+const modelOdds = t => t.edge === "" || !(Number(t.bm_odds) > 0) ? "—" : (Number(t.bm_odds) / (1 + Number(t.edge))).toFixed(2);
+const typeKey = t => t.recommendation === "watch" ? "watch" : "recommend";
+const view = {type: "recommend", state: "pending", league: ""};
+
+const inView = (t, key, value) => {
+  const v = {...view, [key]: value};
+  return typeKey(t) === v.type && (t.status === "pending") === (v.state === "pending") && (!v.league || t.league === v.league);
+};
+
+function tipRow(t, done) {
+  const line = t.bet_type === "1x2" ? t.direction : `${t.direction}${Number(t.line).toFixed(1)}`;
+  const time = /\d{4} (\d\d:\d\d)$/.exec(tipDate(t.match_date || t.recorded_at).full);
+  const result = done ? `<td class="st-${esc(t.status)}">${STATUS_LABEL[t.status] || esc(t.status)}</td><td class="num">${esc(t.actual_value)}</td>
+    <td class="num">${t.profit !== "" ? money(t.profit) : ""}</td>` : "";
+  return `<tr><td class="muted">${time ? time[1] : "—"}</td>
+    <td>${esc(t.home_team)} — ${esc(t.away_team)}</td>
+    <td>${esc(D.marketLabels[t.market] || t.market)} · ${BET_LABEL[t.bet_type] || esc(t.bet_type)} <b>${esc(line)}</b>${t.flag ? ` <span class="muted">(${esc(t.flag)})</span>` : ""}${newTag(t.recorded_at === D.tips.newest)}${noRefTag(t.status === "pending" && REF_MARKETS.has(t.market) && NOREF_MATCHES.has(`${t.leagueKey}|${t.home_team}|${t.away_team}`))}</td>
+    <td class="num"><b>${Number(t.bm_odds).toFixed(2)}</b></td><td class="num">${modelOdds(t)}</td><td class="num">${(Number(t.edge) * 100).toFixed(1)} %</td>
+    <td>${esc(t.book || "—")}</td>${result}<td class="num">${closingCell(t)}</td></tr>`;
+}
+
+function tipList(rows) {
+  const done = view.state === "done";
+  const shown = rows.filter(t => inView(t));
+  if (!shown.length) return `<div class="note">${done ? "Zatiaľ nič vyhodnotené." : "Žiadne čakajúce tipy."}</div>`;
+  const cols = done ? 11 : 8;
+  const dayOf = t => tipDate(t.match_date || t.recorded_at).day;
+  let h = `<div class="scroll"><table class="tiplist"><tr><th>Čas</th><th>Zápas</th><th>Stávka</th><th class="num">SK</th><th class="num">Model</th>
+    <th class="num">Edge</th><th>Kancelária</th>${done ? `<th>Stav</th><th class="num">Skutočnosť</th><th class="num">Zisk</th>` : ""}<th class="num">Záverečný</th></tr>`;
+  let prev = null;
+  for (const t of shown) {
+    const newDay = !prev || dayOf(prev) !== dayOf(t);
+    if (newDay)
+      h += `<tr class="grp-day"><td colspan="${cols}">${tipDate(t.match_date || t.recorded_at).head} <span>${tipCount(shown.filter(r => dayOf(r) === dayOf(t)).length)}</span></td></tr>`;
+    if (newDay || prev.league !== t.league)
+      h += `<tr class="grp-league"><td colspan="${cols}">${esc(t.league)}</td></tr>`;
+    h += tipRow(t, done);
+    prev = t;
+  }
+  return h + `</table></div>`;
+}
+
+function renderTips() {
+  const T = D.tips;
+  const button = (key, value, label) =>
+    `<button type="button" data-key="${key}" data-value="${value}" aria-pressed="${view[key] === value}">${label} (${T.rows.filter(t => inView(t, key, value)).length})</button>`;
+  const leagues = [...new Set(T.rows.map(t => t.league))];
+  const box = document.getElementById("tips-box");
+  const added = T.rows.filter(t => t.recorded_at === T.newest);
+  const best = added.filter(t => typeKey(t) === "recommend").length;
+  const info = added.length ? `<div class="muted" style="font-size:12px;margin-bottom:6px">Naposledy pridané ${tipDate(T.newest).full}: ${tipCount(added.length)} (Najlepšie ${best}, Value ${added.length - best}).</div>` : "";
+  box.innerHTML = `${info}<div class="filters">
+    <span class="seg">${button("type", "recommend", "✅ Najlepšie")}${button("type", "watch", "👁 Value")}</span>
+    <span class="seg">${button("state", "pending", "Čakajúce")}${button("state", "done", "Vyhodnotené")}</span>
+    <select aria-label="Liga"><option value="">Všetky ligy</option>${leagues.map(l => `<option${l === view.league ? " selected" : ""}>${esc(l)}</option>`).join("")}</select>
+  </div>${tipList(T.rows)}`;
+  for (const b of box.querySelectorAll("button[data-key]"))
+    b.addEventListener("click", () => { view[b.dataset.key] = b.dataset.value; renderTips(); });
+  box.querySelector("select").addEventListener("change", e => { view.league = e.target.value; renderTips(); });
+}
+
+function leagueTable(leagues) {
+  let h = `<h3>Po ligách</h3><div class="scroll"><table><tr><th>Liga</th><th class="num">Najlepšie: zisk</th><th class="num">ROI</th><th class="num">Value: zisk</th><th class="num">ROI</th><th class="num">Čaká</th></tr>`;
+  for (const l of leagues) {
+    const r = l.recommend, w = l.watch;
+    h += `<tr><td>${esc(l.label)}</td><td class="num">${r.won + r.lost ? money(r.profit) : "—"}</td><td class="num">${roi(r.roi)}</td>
+      <td class="num">${w.won + w.lost ? money(w.profit) : "—"}</td><td class="num">${roi(w.roi)}</td><td class="num">${r.pending + w.pending}</td></tr>`;
+  }
+  return h + `</table></div>`;
+}
+
+const fold = (title, body) => `<details class="fold"><summary>${title}</summary>${body}</details>`;
+
+function renderHistory() {
+  const T = D.tips, el = document.getElementById("history-body");
+  if (!T.rows.length) {
+    el.innerHTML = `<div class="note">Zatiaľ žiadne uložené tipy. Zadaj kurzy, vyber value stávky a klikni „💾 Uložiť vybrané tipy“.</div>`;
+    return;
+  }
+  const total = T.total.recommend.pending + T.total.watch.pending + ["recommend", "watch"].reduce((n, k) => n + T.total[k].won + T.total[k].lost + T.total[k].void, 0);
+  el.innerHTML = `${freezeNote(T.rules)}<div class="sumgrid">${sumBox("✅ Najlepšie tipy", T.total.recommend)}${sumBox("👁 Value tipy", T.total.watch)}</div>
+    <h3>Tipy</h3><div id="tips-box"></div>
+    <div class="muted" style="font-size:12px;margin-top:6px">SK je kurz stávkovej kancelárie, Model je férový kurz bez marže pri zápise tipu. Záverečný kurz sa dopĺňa sám
+    z posledného odpísania kurzov pred výkopom (tá istá kancelária a línia, najviac ${P.closingMaxHours} h pred zápasom).${total > T.rows.length ? ` Zoznam ukazuje ${T.rows.length} z ${total} tipov.` : ""}</div>
+    <h3>Štatistiky</h3>
+    ${fold("Po dňoch", dayTable(T.days))}
+    ${fold("Po ligách", leagueTable(T.leagues))}
+    ${fold("Po trhoch", splitTable("Po trhoch", "Trh a stávka", T.markets, marketRow))}
+    ${fold("Po kancelárii a verzii modelu", splitTable("Po kancelárii a verzii modelu", "Kancelária · model", T.versions, versionRow))}
+    ${fold("Kontrola pravdepodobností a edge", calTable(T.total) + bandTable(T.total))}`;
+  renderTips();
+}
+
+document.getElementById("btn-clear").addEventListener("click", () => {
+  if (!confirm("Vymazať ručne zadané kurzy? Predvyplnené kurzy sa obnovia.")) return;
+  for (const k of Object.keys(odds)) delete odds[k];
+  localStorage.removeItem(STORE);
+  for (const it of inputs) { it.el.value = BOOK[it.bet.key] ?? ""; showEdge(it); }
+  refreshValue();
+});
+
+document.getElementById("btn-save").addEventListener("click", saveTips);
+document.getElementById("stake").value = localStorage.getItem(STAKE_STORE) || "";
+
+render();
+</script>
+</body>
+</html>

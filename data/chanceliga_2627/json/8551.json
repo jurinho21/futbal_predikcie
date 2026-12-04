@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8551-plz-boh",
+  "meta": {
+    "home_team": "FC Viktoria Plzeň",
+    "away_team": "Bohemians Praha 1905",
+    "round": "29. kolo, Základní část | sobota 17/04/2027 | Doosan Aréna",
+    "stadium": "Doosan Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 31,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 23,
+        "away": 18
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 259,
+        "away": 219
+      },
+      "úspěšnost_přihrávek": {
+        "home": 83,
+        "away": 78.6
+      },
+      "possession": {
+        "home": 51.1,
+        "away": 48.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8551
+}

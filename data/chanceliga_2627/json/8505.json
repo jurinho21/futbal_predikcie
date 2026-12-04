@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8505-acs-sig",
+  "meta": {
+    "home_team": "AC Sparta Praha",
+    "away_team": "SK Sigma Olomouc",
+    "round": "23. kolo, Základní část | sobota 27/02/2027 | epet ARENA",
+    "stadium": "epet ARENA"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 30,
+        "away": 24
+      },
+      "góly_proti": {
+        "home": 17,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 262,
+        "away": 196
+      },
+      "úspěšnost_přihrávek": {
+        "home": 86.8,
+        "away": 84.4
+      },
+      "possession": {
+        "home": 61.9,
+        "away": 53.6
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8505
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8556-fcz-mbl",
+  "meta": {
+    "home_team": "FC Zlín",
+    "away_team": "FK Mladá Boleslav",
+    "round": "29. kolo, Základní část | sobota 17/04/2027 | Letná",
+    "stadium": "Letná"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 11,
+        "away": 26
+      },
+      "góly_proti": {
+        "home": 31,
+        "away": 17
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 173,
+        "away": 197
+      },
+      "úspěšnost_přihrávek": {
+        "home": 71.6,
+        "away": 84.7
+      },
+      "possession": {
+        "home": 39.2,
+        "away": 55.1
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8556
+}

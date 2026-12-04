@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8518-sks-fcz",
+  "meta": {
+    "home_team": "SK Slavia Praha",
+    "away_team": "FC Zlín",
+    "round": "24. kolo, Základní část | sobota 06/03/2027 | Fortuna Arena",
+    "stadium": "Fortuna Arena"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 41,
+        "away": 11
+      },
+      "góly_proti": {
+        "home": 10,
+        "away": 31
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 310,
+        "away": 173
+      },
+      "úspěšnost_přihrávek": {
+        "home": 81.3,
+        "away": 71.6
+      },
+      "possession": {
+        "home": 57.3,
+        "away": 39.2
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8518
+}

@@ -1,0 +1,277 @@
+{
+  "oid": "ao2639lrxty8gwwf5b6rhvtw4",
+  "slug": "https://eredivisie.com/competition/match/twente-utrecht/",
+  "date": "2026-10-18",
+  "status": "full_time",
+  "attendance": 28500,
+  "referee": "Allard Lindhout",
+  "home_team": "FC Twente",
+  "away_team": "FC Utrecht",
+  "home_score": 1,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 547,
+      "first_half": 254,
+      "second_half": 293
+    },
+    "shots_blocked": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "corners_taken": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 7,
+      "second_half": 4
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 4,
+      "second_half": 7
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 63,
+      "first_half": 57,
+      "second_half": 69
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 17,
+      "first_half": 11,
+      "second_half": 6
+    },
+    "passes": {
+      "total": 624,
+      "first_half": 292,
+      "second_half": 332
+    },
+    "shots": {
+      "total": 24,
+      "first_half": 8,
+      "second_half": 16
+    },
+    "tackles": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "totalThrows": {
+      "total": 16,
+      "first_half": 7,
+      "second_half": 9
+    },
+    "corners": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 287,
+      "first_half": 176,
+      "second_half": 111
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 4,
+      "second_half": 7
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 7,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 17,
+      "first_half": 5,
+      "second_half": 12
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 36,
+      "first_half": 42,
+      "second_half": 30
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "shots_off_target": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 32,
+      "first_half": 7,
+      "second_half": 25
+    },
+    "passes": {
+      "total": 367,
+      "first_half": 215,
+      "second_half": 152
+    },
+    "shots": {
+      "total": 16,
+      "first_half": 9,
+      "second_half": 7
+    },
+    "tackles": {
+      "total": 17,
+      "first_half": 4,
+      "second_half": 13
+    },
+    "totalThrows": {
+      "total": 13,
+      "first_half": 7,
+      "second_half": 6
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 13,
+      "first_half": 3,
+      "second_half": 10
+    },
+    "formation": {
+      "total": 343,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 28,
+      "team": "home",
+      "player": "D. Weidmann",
+      "assist": "A. Adelgaard",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 47,
+      "team": "away",
+      "player": "Ángel Alarcón",
+      "assist": "A. Zagré",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 63,
+      "team": "away",
+      "player": "Ángel Alarcón",
+      "assist": "A. Zagré",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

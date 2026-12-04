@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8539-zbr-sig",
+  "meta": {
+    "home_team": "FC Zbrojovka Brno",
+    "away_team": "SK Sigma Olomouc",
+    "round": "27. kolo, Základní část | sobota 03/04/2027 | Doosan Aréna",
+    "stadium": "Doosan Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 24
+      },
+      "góly_proti": {
+        "home": 23,
+        "away": 25
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 168,
+        "away": 196
+      },
+      "úspěšnost_přihrávek": {
+        "home": 74.9,
+        "away": 84.4
+      },
+      "possession": {
+        "home": 43.8,
+        "away": 53.6
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8539
+}

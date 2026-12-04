@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8548-sig-hkr",
+  "meta": {
+    "home_team": "SK Sigma Olomouc",
+    "away_team": "FC Hradec Králové",
+    "round": "28. kolo, Základní část | sobota 10/04/2027 | Andrův stadión",
+    "stadium": "Andrův stadión"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 20
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 24
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 196,
+        "away": 211
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.4,
+        "away": 82.7
+      },
+      "possession": {
+        "home": 53.6,
+        "away": 51
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8548
+}

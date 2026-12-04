@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8469-sig-fcs",
+  "meta": {
+    "home_team": "SK Sigma Olomouc",
+    "away_team": "1.FC Slovácko",
+    "round": "18. kolo, Základní část | neděle 13/12/2026, 13:00 | Andrův stadión |",
+    "date": "13/12/2026 13:00",
+    "stadium": "Andrův stadión"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 32
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 196,
+        "away": 220
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.4,
+        "away": 84.1
+      },
+      "possession": {
+        "home": 53.6,
+        "away": 53.4
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8469
+}

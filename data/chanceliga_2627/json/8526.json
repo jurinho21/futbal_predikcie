@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8526-acs-fcb",
+  "meta": {
+    "home_team": "AC Sparta Praha",
+    "away_team": "FC Baník Ostrava",
+    "round": "25. kolo, Základní část | sobota 13/03/2027 | epet ARENA",
+    "stadium": "epet ARENA"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 30,
+        "away": 14
+      },
+      "góly_proti": {
+        "home": 17,
+        "away": 31
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 262,
+        "away": 212
+      },
+      "úspěšnost_přihrávek": {
+        "home": 86.8,
+        "away": 79.3
+      },
+      "possession": {
+        "home": 61.9,
+        "away": 49.6
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8526
+}

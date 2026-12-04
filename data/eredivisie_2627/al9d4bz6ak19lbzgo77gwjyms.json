@@ -1,0 +1,280 @@
+{
+  "oid": "al9d4bz6ak19lbzgo77gwjyms",
+  "slug": "https://eredivisie.com/competition/match/telstar-ado-den-haag/",
+  "date": "2026-10-11",
+  "status": "full_time",
+  "attendance": 4850,
+  "referee": "Erwin Blank",
+  "home_team": "Telstar",
+  "away_team": "ADO Den Haag",
+  "home_score": 2,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 553,
+      "first_half": 243,
+      "second_half": 310
+    },
+    "shots_blocked": {
+      "total": 9,
+      "first_half": 3,
+      "second_half": 6
+    },
+    "corners_taken": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "fouls": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "fouls_won": {
+      "total": 10,
+      "first_half": 7,
+      "second_half": 3
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 68,
+      "first_half": 63,
+      "second_half": 73
+    },
+    "shots_off_target": {
+      "total": 17,
+      "first_half": 4,
+      "second_half": 13
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 640,
+      "first_half": 286,
+      "second_half": 354
+    },
+    "shots": {
+      "total": 30,
+      "first_half": 9,
+      "second_half": 21
+    },
+    "tackles": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 8,
+      "second_half": 10
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "tackles_won": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 215,
+      "first_half": 130,
+      "second_half": 85
+    },
+    "fouls": {
+      "total": 10,
+      "first_half": 7,
+      "second_half": 3
+    },
+    "fouls_won": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 21,
+      "first_half": 7,
+      "second_half": 14
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 31,
+      "first_half": 36,
+      "second_half": 26
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 46,
+      "first_half": 13,
+      "second_half": 33
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 299,
+      "first_half": 168,
+      "second_half": 131
+    },
+    "totalRedCard": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "tackles": {
+      "total": 15,
+      "first_half": 8,
+      "second_half": 7
+    },
+    "totalThrows": {
+      "total": 15,
+      "first_half": 11,
+      "second_half": 4
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "tackles_won": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 442,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 14,
+      "team": "home",
+      "player": "T. Owusu",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 16,
+      "team": "away",
+      "player": "Y. Eduardo",
+      "assist": "E. Rottier",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 25,
+      "team": "away",
+      "player": "E. Rottier",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 37,
+      "team": "home",
+      "player": "T. Owusu",
+      "assist": "N. Shenkman",
+      "type": "goal",
+      "period": 1
+    }
+  ]
+}

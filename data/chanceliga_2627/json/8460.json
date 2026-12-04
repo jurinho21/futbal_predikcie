@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8460-boh-fcz",
+  "meta": {
+    "home_team": "Bohemians Praha 1905",
+    "away_team": "FC Zlín",
+    "round": "17. kolo, Základní část | neděle 06/12/2026, 13:00 | Ďolíček |",
+    "date": "06/12/2026 13:00",
+    "stadium": "Ďolíček"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 11
+      },
+      "góly_proti": {
+        "home": 18,
+        "away": 31
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 219,
+        "away": 173
+      },
+      "úspěšnost_přihrávek": {
+        "home": 78.6,
+        "away": 71.6
+      },
+      "possession": {
+        "home": 48.8,
+        "away": 39.2
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8460
+}

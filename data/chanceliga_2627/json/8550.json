@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8550-art-sks",
+  "meta": {
+    "home_team": "SK Artis Brno",
+    "away_team": "SK Slavia Praha",
+    "round": "28. kolo, Základní část | sobota 10/04/2027 | ShipEx Aréna",
+    "stadium": "ShipEx Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 22,
+        "away": 41
+      },
+      "góly_proti": {
+        "home": 30,
+        "away": 10
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 181,
+        "away": 310
+      },
+      "úspěšnost_přihrávek": {
+        "home": 77.5,
+        "away": 81.3
+      },
+      "possession": {
+        "home": 44.8,
+        "away": 57.3
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8550
+}

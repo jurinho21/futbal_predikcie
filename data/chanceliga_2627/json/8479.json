@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8479-fcs-plz",
+  "meta": {
+    "home_team": "1.FC Slovácko",
+    "away_team": "FC Viktoria Plzeň",
+    "round": "20. kolo, Základní část | sobota 06/02/2027 | Městský fotbalový stadion Miroslava Valenty",
+    "stadium": "Městský fotbalový stadion Miroslava Valenty"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 18,
+        "away": 31
+      },
+      "góly_proti": {
+        "home": 32,
+        "away": 23
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 220,
+        "away": 259
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.1,
+        "away": 83
+      },
+      "possession": {
+        "home": 53.4,
+        "away": 51.1
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8479
+}

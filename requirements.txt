@@ -1,8 +1,9 @@
-streamlit
-requests
-beautifulsoup4
-pandas
-numpy
-scipy
-pdfplumber
-python-dateutil
+# Overené na Python 3.11 (december 2026). Pri aktualizácii zmeň verziu a spusti: python -m pytest
+streamlit==1.57.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.17.1
+pdfplumber==0.11.9
+python-dateutil==2.8.2

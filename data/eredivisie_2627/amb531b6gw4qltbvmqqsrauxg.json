@@ -1,0 +1,302 @@
+{
+  "oid": "amb531b6gw4qltbvmqqsrauxg",
+  "slug": "https://eredivisie.com/competition/match/ado-den-haag-psv/",
+  "date": "2026-10-17",
+  "status": "full_time",
+  "attendance": 14216,
+  "referee": "Martin van den Kerkhof",
+  "home_team": "ADO Den Haag",
+  "away_team": "PSV",
+  "home_score": 2,
+  "away_score": 1,
+  "home": {
+    "passes_accurate": {
+      "total": 401,
+      "first_half": 150,
+      "second_half": 251
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 20,
+      "first_half": 7,
+      "second_half": 13
+    },
+    "fouls_won": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 53,
+      "first_half": 36,
+      "second_half": 73
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 18,
+      "first_half": 9,
+      "second_half": 9
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 477,
+      "first_half": 186,
+      "second_half": 291
+    },
+    "shots": {
+      "total": 14,
+      "first_half": 3,
+      "second_half": 11
+    },
+    "tackles": {
+      "total": 15,
+      "first_half": 6,
+      "second_half": 9
+    },
+    "totalThrows": {
+      "total": 20,
+      "first_half": 8,
+      "second_half": 12
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 532,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 358,
+      "first_half": 289,
+      "second_half": 69
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "fouls_won": {
+      "total": 20,
+      "first_half": 7,
+      "second_half": 13
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 17,
+      "first_half": 4,
+      "second_half": 13
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "ownGoals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 46,
+      "first_half": 63,
+      "second_half": 26
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "secondYellow": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "clearances": {
+      "total": 27,
+      "first_half": 7,
+      "second_half": 20
+    },
+    "offsides": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "passes": {
+      "total": 424,
+      "first_half": 320,
+      "second_half": 104
+    },
+    "totalRedCard": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots": {
+      "total": 15,
+      "first_half": 5,
+      "second_half": 10
+    },
+    "tackles": {
+      "total": 16,
+      "first_half": 12,
+      "second_half": 4
+    },
+    "totalThrows": {
+      "total": 14,
+      "first_half": 8,
+      "second_half": 6
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 21,
+      "team": "away",
+      "player": "S. Mijnans",
+      "assist": "G. Til",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 55,
+      "team": "home",
+      "player": "J. Kilo",
+      "assist": "Y. Eduardo",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 93,
+      "team": "away",
+      "player": "M. Kovář",
+      "assist": "",
+      "type": "own_goal",
+      "period": 2
+    }
+  ]
+}

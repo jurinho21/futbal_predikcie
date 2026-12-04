@@ -1,0 +1,259 @@
+{
+  "oid": "b2j1edcwbch25rhc5eu65oges",
+  "slug": "https://eredivisie.com/competition/match/groningen-willem-ii/",
+  "date": "2026-11-27",
+  "status": "full_time",
+  "attendance": 21507,
+  "referee": "Richard Wilhelmus Martens",
+  "home_team": "FC Groningen",
+  "away_team": "Willem II",
+  "home_score": 1,
+  "away_score": 1,
+  "home": {
+    "passes_accurate": {
+      "total": 426,
+      "first_half": 210,
+      "second_half": 216
+    },
+    "shots_blocked": {
+      "total": 10,
+      "first_half": 2,
+      "second_half": 8
+    },
+    "corners_taken": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 15,
+      "first_half": 7,
+      "second_half": 8
+    },
+    "goalKicks": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_on_target": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 63,
+      "first_half": 60,
+      "second_half": 67
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "substitutions": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "clearances": {
+      "total": 13,
+      "first_half": 7,
+      "second_half": 6
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 552,
+      "first_half": 273,
+      "second_half": 279
+    },
+    "shots": {
+      "total": 31,
+      "first_half": 13,
+      "second_half": 18
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 32,
+      "first_half": 12,
+      "second_half": 20
+    },
+    "corners": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 223,
+      "first_half": 141,
+      "second_half": 82
+    },
+    "corners_taken": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "fouls": {
+      "total": 15,
+      "first_half": 7,
+      "second_half": 8
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "goalKicks": {
+      "total": 15,
+      "first_half": 4,
+      "second_half": 11
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 36,
+      "first_half": 39,
+      "second_half": 32
+    },
+    "saves": {
+      "total": 8,
+      "first_half": 6,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "clearances": {
+      "total": 71,
+      "first_half": 35,
+      "second_half": 36
+    },
+    "passes": {
+      "total": 320,
+      "first_half": 185,
+      "second_half": 135
+    },
+    "shots": {
+      "total": 8,
+      "first_half": 6,
+      "second_half": 2
+    },
+    "tackles": {
+      "total": 10,
+      "first_half": 2,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 17,
+      "first_half": 7,
+      "second_half": 10
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "tackles_won": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "formation": {
+      "total": 541,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 38,
+      "team": "away",
+      "player": "C. Twigt",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 93,
+      "team": "home",
+      "player": "T. van Bergen",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "oid": "9z3cx235wz6vmurwubp3lsk5w",
+  "slug": "https://eredivisie.com/competition/match/pec-zwolle-ajax/",
+  "date": "2026-08-09",
+  "status": "full_time",
+  "attendance": 14000,
+  "referee": "Jannick van der Laan",
+  "home_team": "PEC Zwolle",
+  "away_team": "Ajax",
+  "home_score": 0,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 174,
+      "first_half": 115,
+      "second_half": 59
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 12,
+      "first_half": 6,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "goalKicks": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 30,
+      "first_half": 33,
+      "second_half": 27
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 32,
+      "first_half": 11,
+      "second_half": 21
+    },
+    "passes": {
+      "total": 236,
+      "first_half": 143,
+      "second_half": 93
+    },
+    "totalRedCard": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "shots": {
+      "total": 7,
+      "first_half": 5,
+      "second_half": 2
+    },
+    "tackles": {
+      "total": 22,
+      "first_half": 14,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 22,
+      "first_half": 11,
+      "second_half": 11
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 442,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 481,
+      "first_half": 268,
+      "second_half": 213
+    },
+    "shots_blocked": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "corners_taken": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "fouls": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "fouls_won": {
+      "total": 12,
+      "first_half": 6,
+      "second_half": 6
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 3,
+      "first_half": 3,
+      "second_half": 0
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 69,
+      "first_half": 67,
+      "second_half": 72
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 17,
+      "first_half": 8,
+      "second_half": 9
+    },
+    "passes": {
+      "total": 547,
+      "first_half": 302,
+      "second_half": 245
+    },
+    "shots": {
+      "total": 26,
+      "first_half": 10,
+      "second_half": 16
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 11,
+      "second_half": 2
+    },
+    "totalThrows": {
+      "total": 28,
+      "first_half": 10,
+      "second_half": 18
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 7,
+      "second_half": 2
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 76,
+      "team": "away",
+      "player": "J. Mokio",
+      "assist": "T. Arokodare",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 95,
+      "team": "away",
+      "player": "J. Brandt",
+      "assist": "M. Godts",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

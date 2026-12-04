@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8468-mbl-fkp",
+  "meta": {
+    "home_team": "FK Mladá Boleslav",
+    "away_team": "FK Pardubice",
+    "round": "18. kolo, Základní část | sobota 12/12/2026, 15:00 | Městský stadion |",
+    "date": "12/12/2026 15:00",
+    "stadium": "Městský stadion"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 26,
+        "away": 20
+      },
+      "góly_proti": {
+        "home": 17,
+        "away": 22
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 197,
+        "away": 224
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.7,
+        "away": 79.3
+      },
+      "possession": {
+        "home": 55.1,
+        "away": 46.7
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8468
+}

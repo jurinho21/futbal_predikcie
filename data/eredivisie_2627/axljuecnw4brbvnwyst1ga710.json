@@ -1,0 +1,315 @@
+{
+  "oid": "axljuecnw4brbvnwyst1ga710",
+  "slug": "https://eredivisie.com/competition/match/twente-ajax/",
+  "date": "2026-11-08",
+  "status": "full_time",
+  "attendance": 30000,
+  "referee": "Joey Kooij",
+  "home_team": "FC Twente",
+  "away_team": "Ajax",
+  "home_score": 2,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 438,
+      "first_half": 249,
+      "second_half": 189
+    },
+    "shots_blocked": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "fouls": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "goalKicks": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 56,
+      "first_half": 55,
+      "second_half": 57
+    },
+    "shots_off_target": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "substitutions": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "clearances": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "offsides": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 517,
+      "first_half": 286,
+      "second_half": 231
+    },
+    "shots": {
+      "total": 22,
+      "first_half": 11,
+      "second_half": 11
+    },
+    "tackles": {
+      "total": 22,
+      "first_half": 4,
+      "second_half": 18
+    },
+    "totalThrows": {
+      "total": 16,
+      "first_half": 13,
+      "second_half": 3
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "tackles_won": {
+      "total": 13,
+      "first_half": 2,
+      "second_half": 11
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 358,
+      "first_half": 209,
+      "second_half": 149
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 4,
+      "second_half": 7
+    },
+    "fouls_won": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 14,
+      "first_half": 7,
+      "second_half": 7
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 9,
+      "first_half": 2,
+      "second_half": 7
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "ownGoals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 44,
+      "first_half": 44,
+      "second_half": 43
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 41,
+      "first_half": 20,
+      "second_half": 21
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 420,
+      "first_half": 241,
+      "second_half": 179
+    },
+    "shots": {
+      "total": 6,
+      "first_half": 4,
+      "second_half": 2
+    },
+    "tackles": {
+      "total": 14,
+      "first_half": 4,
+      "second_half": 10
+    },
+    "totalThrows": {
+      "total": 17,
+      "first_half": 7,
+      "second_half": 10
+    },
+    "yellow_cards": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 3,
+      "team": "away",
+      "player": "T. Arokodare",
+      "assist": "O. Gloukh",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 66,
+      "team": "away",
+      "player": "R. Bounida",
+      "assist": "O. Gloukh",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 68,
+      "team": "away",
+      "player": "D. Janse",
+      "assist": "",
+      "type": "own_goal",
+      "period": 2
+    },
+    {
+      "minute": 95,
+      "team": "home",
+      "player": "W. Weghorst",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 2
+    }
+  ]
+}

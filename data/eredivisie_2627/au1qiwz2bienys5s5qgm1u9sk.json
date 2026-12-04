@@ -1,0 +1,266 @@
+{
+  "oid": "au1qiwz2bienys5s5qgm1u9sk",
+  "slug": "https://eredivisie.com/competition/match/pec-zwolle-ado-den-haag/",
+  "date": "2026-11-01",
+  "status": "full_time",
+  "attendance": 13738,
+  "referee": "Jeroen Manschot",
+  "home_team": "PEC Zwolle",
+  "away_team": "ADO Den Haag",
+  "home_score": 1,
+  "away_score": 0,
+  "home": {
+    "passes_accurate": {
+      "total": 176,
+      "first_half": 105,
+      "second_half": 71
+    },
+    "shots_blocked": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "corners_taken": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 15,
+      "first_half": 5,
+      "second_half": 10
+    },
+    "fouls_won": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 14,
+      "first_half": 3,
+      "second_half": 11
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 34,
+      "first_half": 37,
+      "second_half": 30
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 11,
+      "first_half": 9,
+      "second_half": 2
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 26,
+      "first_half": 13,
+      "second_half": 13
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 267,
+      "first_half": 141,
+      "second_half": 126
+    },
+    "shots": {
+      "total": 24,
+      "first_half": 17,
+      "second_half": 7
+    },
+    "tackles": {
+      "total": 17,
+      "first_half": 7,
+      "second_half": 10
+    },
+    "totalThrows": {
+      "total": 16,
+      "first_half": 8,
+      "second_half": 8
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 11,
+      "first_half": 4,
+      "second_half": 7
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 439,
+      "first_half": 209,
+      "second_half": 230
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "fouls": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "fouls_won": {
+      "total": 15,
+      "first_half": 5,
+      "second_half": 10
+    },
+    "goalKicks": {
+      "total": 10,
+      "first_half": 8,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 8,
+      "first_half": 5,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 65,
+      "first_half": 62,
+      "second_half": 69
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 32,
+      "first_half": 14,
+      "second_half": 18
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 527,
+      "first_half": 250,
+      "second_half": 277
+    },
+    "shots": {
+      "total": 12,
+      "first_half": 4,
+      "second_half": 8
+    },
+    "tackles": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "totalThrows": {
+      "total": 27,
+      "first_half": 13,
+      "second_half": 14
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "tackles_won": {
+      "total": 6,
+      "first_half": 1,
+      "second_half": 5
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 45,
+      "team": "home",
+      "player": "D. Mbayo",
+      "assist": "Y. Namli",
+      "type": "goal",
+      "period": 1
+    }
+  ]
+}

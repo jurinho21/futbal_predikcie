@@ -1,0 +1,279 @@
+{
+  "oid": "apgq07zawkem1ydiia2mq9ez8",
+  "slug": "https://eredivisie.com/competition/match/utrecht-pec-zwolle/",
+  "date": "2026-10-24",
+  "status": "full_time",
+  "attendance": 22444,
+  "referee": "Martijn Vos",
+  "home_team": "FC Utrecht",
+  "away_team": "PEC Zwolle",
+  "home_score": 1,
+  "away_score": 1,
+  "home": {
+    "passes_accurate": {
+      "total": 405,
+      "first_half": 219,
+      "second_half": 186
+    },
+    "shots_blocked": {
+      "total": 10,
+      "first_half": 2,
+      "second_half": 8
+    },
+    "corners_taken": {
+      "total": 7,
+      "first_half": 5,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 7,
+      "first_half": 2,
+      "second_half": 5
+    },
+    "goalKicks": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "possession": {
+      "total": 59,
+      "first_half": 61,
+      "second_half": 57
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 16,
+      "first_half": 11,
+      "second_half": 5
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "passes": {
+      "total": 511,
+      "first_half": 266,
+      "second_half": 245
+    },
+    "shots": {
+      "total": 23,
+      "first_half": 5,
+      "second_half": 18
+    },
+    "tackles": {
+      "total": 17,
+      "first_half": 3,
+      "second_half": 14
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 10,
+      "second_half": 8
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 7,
+      "first_half": 5,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 3,
+      "second_half": 7
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 253,
+      "first_half": 125,
+      "second_half": 128
+    },
+    "shots_blocked": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "fouls": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 6,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 7,
+      "first_half": 5,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "possession": {
+      "total": 40,
+      "first_half": 38,
+      "second_half": 42
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "shots_off_target": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "substitutions": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "clearances": {
+      "total": 41,
+      "first_half": 21,
+      "second_half": 20
+    },
+    "offsides": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 353,
+      "first_half": 167,
+      "second_half": 186
+    },
+    "shots": {
+      "total": 9,
+      "first_half": 5,
+      "second_half": 4
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 8,
+      "second_half": 5
+    },
+    "totalThrows": {
+      "total": 19,
+      "first_half": 9,
+      "second_half": 10
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "tackles_won": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 72,
+      "team": "away",
+      "player": "E. Sørensen",
+      "assist": "T. Oosting",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 91,
+      "team": "home",
+      "player": "S. van Duijn",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

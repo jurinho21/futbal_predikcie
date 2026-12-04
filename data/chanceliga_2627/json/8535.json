@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8535-acs-boh",
+  "meta": {
+    "home_team": "AC Sparta Praha",
+    "away_team": "Bohemians Praha 1905",
+    "round": "27. kolo, Základní část | sobota 03/04/2027 | epet ARENA",
+    "stadium": "epet ARENA"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 30,
+        "away": 18
+      },
+      "góly_proti": {
+        "home": 17,
+        "away": 18
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 262,
+        "away": 219
+      },
+      "úspěšnost_přihrávek": {
+        "home": 86.8,
+        "away": 78.6
+      },
+      "possession": {
+        "home": 61.9,
+        "away": 48.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8535
+}

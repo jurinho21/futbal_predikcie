@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8510-plz-sks",
+  "meta": {
+    "home_team": "FC Viktoria Plzeň",
+    "away_team": "SK Slavia Praha",
+    "round": "23. kolo, Základní část | sobota 27/02/2027 | Doosan Aréna",
+    "stadium": "Doosan Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 31,
+        "away": 41
+      },
+      "góly_proti": {
+        "home": 23,
+        "away": 10
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 259,
+        "away": 310
+      },
+      "úspěšnost_přihrávek": {
+        "home": 83,
+        "away": 81.3
+      },
+      "possession": {
+        "home": 51.1,
+        "away": 57.3
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8510
+}

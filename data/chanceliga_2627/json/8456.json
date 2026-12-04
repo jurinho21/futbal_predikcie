@@ -1,0 +1,44 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8456-sig-art",
+  "meta": {
+    "home_team": "SK Sigma Olomouc",
+    "away_team": "SK Artis Brno",
+    "round": "17. kolo, Základní část | sobota 05/12/2026, 15:00 | Andrův stadión |",
+    "date": "05/12/2026 15:00",
+    "stadium": "Andrův stadión"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 24,
+        "away": 22
+      },
+      "góly_proti": {
+        "home": 25,
+        "away": 30
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 196,
+        "away": 181
+      },
+      "úspěšnost_přihrávek": {
+        "home": 84.4,
+        "away": 77.5
+      },
+      "possession": {
+        "home": 53.6,
+        "away": 44.8
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8456
+}

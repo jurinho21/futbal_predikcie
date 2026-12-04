@@ -1,0 +1,359 @@
+{
+  "oid": "aorh94jslo03tazj83mbegkk4",
+  "slug": "https://eredivisie.com/competition/match/groningen-ajax/",
+  "date": "2026-10-18",
+  "status": "full_time",
+  "attendance": 22525,
+  "referee": "Dennis Johan Higler",
+  "home_team": "FC Groningen",
+  "away_team": "Ajax",
+  "home_score": 2,
+  "away_score": 5,
+  "home": {
+    "passes_accurate": {
+      "total": 377,
+      "first_half": 168,
+      "second_half": 209
+    },
+    "shots_blocked": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "corners_taken": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 17,
+      "first_half": 11,
+      "second_half": 6
+    },
+    "goalKicks": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltySave": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 49,
+      "first_half": 48,
+      "second_half": 51
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 12,
+      "first_half": 5,
+      "second_half": 7
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 437,
+      "first_half": 200,
+      "second_half": 237
+    },
+    "shots": {
+      "total": 16,
+      "first_half": 6,
+      "second_half": 10
+    },
+    "tackles": {
+      "total": 18,
+      "first_half": 7,
+      "second_half": 11
+    },
+    "totalThrows": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 11,
+      "first_half": 4,
+      "second_half": 7
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 389,
+      "first_half": 192,
+      "second_half": 197
+    },
+    "shots_blocked": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "fouls": {
+      "total": 17,
+      "first_half": 11,
+      "second_half": 6
+    },
+    "fouls_won": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goalKicks": {
+      "total": 9,
+      "first_half": 6,
+      "second_half": 3
+    },
+    "goals": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 11,
+      "first_half": 5,
+      "second_half": 6
+    },
+    "penaltyConceded": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyFaced": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltySave": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "penaltyWon": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 50,
+      "first_half": 51,
+      "second_half": 48
+    },
+    "saves": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "shots_off_target": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 31,
+      "first_half": 18,
+      "second_half": 13
+    },
+    "offsides": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "passes": {
+      "total": 445,
+      "first_half": 218,
+      "second_half": 227
+    },
+    "shots": {
+      "total": 15,
+      "first_half": 6,
+      "second_half": 9
+    },
+    "tackles": {
+      "total": 14,
+      "first_half": 4,
+      "second_half": 10
+    },
+    "totalThrows": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 3,
+      "second_half": 7
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 27,
+      "team": "away",
+      "player": "J. Brandt",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 37,
+      "team": "away",
+      "player": "A. Bouwman",
+      "assist": "",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 49,
+      "team": "home",
+      "player": "B. Willumsson",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 60,
+      "team": "away",
+      "player": "J. Brandt",
+      "assist": "O. Wijndal",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 69,
+      "team": "away",
+      "player": "J. Mokio",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 75,
+      "team": "away",
+      "player": "J. Mokio",
+      "assist": "D. Klaassen",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 83,
+      "team": "home",
+      "player": "T. van Bergen",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

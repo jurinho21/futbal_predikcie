@@ -1,0 +1,43 @@
+{
+  "url": "https://www.chanceliga.cz/zapas/8517-art-hkr",
+  "meta": {
+    "home_team": "SK Artis Brno",
+    "away_team": "FC Hradec Králové",
+    "round": "24. kolo, Základní část | sobota 06/03/2027 | ShipEx Aréna",
+    "stadium": "ShipEx Aréna"
+  },
+  "events": [],
+  "stats": {
+    "total": {
+      "góly": {
+        "home": 22,
+        "away": 20
+      },
+      "góly_proti": {
+        "home": 30,
+        "away": 24
+      },
+      "vytvořené_šance": {
+        "home": 0,
+        "away": 0
+      },
+      "střely": {
+        "home": 181,
+        "away": 211
+      },
+      "úspěšnost_přihrávek": {
+        "home": 77.5,
+        "away": 82.7
+      },
+      "possession": {
+        "home": 44.8,
+        "away": 51
+      }
+    }
+  },
+  "lineups": {
+    "home": [],
+    "away": []
+  },
+  "match_id": 8517
+}

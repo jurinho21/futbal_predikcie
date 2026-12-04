@@ -1,0 +1,330 @@
+{
+  "oid": "a799cnzzklwqlqwkx5ak9afis",
+  "slug": "https://eredivisie.com/competition/match/pec-zwolle-nec/",
+  "date": "2026-08-29",
+  "status": "full_time",
+  "attendance": 13805,
+  "referee": "Joey Kooij",
+  "home_team": "PEC Zwolle",
+  "away_team": "N.E.C. Nijmegen",
+  "home_score": 1,
+  "away_score": 3,
+  "home": {
+    "passes_accurate": {
+      "total": 259,
+      "first_half": 163,
+      "second_half": 96
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "corners_taken": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "fouls": {
+      "total": 17,
+      "first_half": 6,
+      "second_half": 11
+    },
+    "fouls_won": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "goalKicks": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "corners_conceded": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "shots_on_target": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "penGoalsConceded": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "penaltyConceded": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "penaltyFaced": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "penaltyWon": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "possession": {
+      "total": 52,
+      "first_half": 58,
+      "second_half": 45
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "substitutions": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "clearances": {
+      "total": 16,
+      "first_half": 7,
+      "second_half": 9
+    },
+    "offsides": {
+      "total": 4,
+      "first_half": 2,
+      "second_half": 2
+    },
+    "passes": {
+      "total": 375,
+      "first_half": 228,
+      "second_half": 147
+    },
+    "shots": {
+      "total": 9,
+      "first_half": 7,
+      "second_half": 2
+    },
+    "tackles": {
+      "total": 17,
+      "first_half": 7,
+      "second_half": 10
+    },
+    "totalThrows": {
+      "total": 32,
+      "first_half": 15,
+      "second_half": 17
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 4,
+      "second_half": 6
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 225,
+      "first_half": 100,
+      "second_half": 125
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_taken": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "fouls": {
+      "total": 12,
+      "first_half": 7,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 16,
+      "first_half": 5,
+      "second_half": 11
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 5,
+      "first_half": 3,
+      "second_half": 2
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 2,
+      "second_half": 1
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "shots_on_target": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "penGoalsConceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "penaltyConceded": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "penaltyFaced": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "penaltyWon": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "possession": {
+      "total": 47,
+      "first_half": 41,
+      "second_half": 54
+    },
+    "saves": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "shots_off_target": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 30,
+      "first_half": 11,
+      "second_half": 19
+    },
+    "passes": {
+      "total": 338,
+      "first_half": 159,
+      "second_half": 179
+    },
+    "shots": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "tackles": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "totalThrows": {
+      "total": 18,
+      "first_half": 6,
+      "second_half": 12
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners": {
+      "total": 7,
+      "first_half": 1,
+      "second_half": 6
+    },
+    "tackles_won": {
+      "total": 10,
+      "first_half": 3,
+      "second_half": 7
+    },
+    "formation": {
+      "total": 3412,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 5,
+      "team": "away",
+      "player": "T. Chery",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 1
+    },
+    {
+      "minute": 23,
+      "team": "away",
+      "player": "T. Chery",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 1
+    },
+    {
+      "minute": 46,
+      "team": "home",
+      "player": "K. Kostons",
+      "assist": "",
+      "type": "penalty_goal",
+      "period": 1
+    },
+    {
+      "minute": 83,
+      "team": "away",
+      "player": "P. Schuurs",
+      "assist": "E. Mor",
+      "type": "goal",
+      "period": 2
+    }
+  ]
+}

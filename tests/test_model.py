@@ -5,10 +5,9 @@ import pytest
 import pandas as pd
 import numpy as np
 
-from nikeliga_model import (
+from model.core import (
     predict_match, fair_odds, winner_probs,
     _wmean, _hit_rate, _credibility_blend, _ou_probabilities,
-    _compute_market_lambdas, _apply_referee, _compute_nb_params,
 )
 from config import MARKETS
 
@@ -181,46 +180,145 @@ class TestPredictMatch:
 # Pomocné výpočtové funkcie
 # ---------------------------------------------------------------------------
 
-class TestComputeMarketLambdas:
-    def test_returns_positive_lambdas(self, sample_df):
-        lh, la, *_ = _compute_market_lambdas(
-            sample_df, "Slovan", "DAC",
-            "home_fouls", "away_fouls", "fouls", 1.0, 1.0
-        )
-        assert lh > 0
-        assert la > 0
+class TestRefereeInfo:
+    def test_no_referee_returns_neutral_info(self, sample_df):
+        info = predict_match(sample_df, "Slovan", "DAC", None)["fouls"]["ref_info"]
+        assert info["n"] == 0 and info["multiplier"] == 1.0
 
-    def test_motivation_scales_lambda(self, sample_df):
-        lh_base, *_ = _compute_market_lambdas(
-            sample_df, "Slovan", "DAC",
-            "home_fouls", "away_fouls", "fouls", 1.0, 1.0
-        )
-        lh_high, *_ = _compute_market_lambdas(
-            sample_df, "Slovan", "DAC",
-            "home_fouls", "away_fouls", "fouls", 1.5, 1.0
-        )
-        assert lh_high == pytest.approx(lh_base * 1.5, rel=0.01)
+    def test_referee_info_has_keys_used_by_ui(self, sample_df):
+        info = predict_match(sample_df, "Slovan", "DAC", "Dzivjak")["fouls"]["ref_info"]
+        for k in ("n", "multiplier", "multiplier_home", "multiplier_away", "hit_rates_total"):
+            assert k in info
+        assert info["n"] > 0 and info["multiplier"] > 0
 
 
-class TestApplyReferee:
-    def test_no_referee_returns_neutral_multipliers(self, sample_df):
-        _, _, ref_info = _apply_referee(
-            sample_df, None, "fouls",
-            "total_fouls", "home_fouls", "away_fouls",
-            10.0, 8.0,
-        )
-        assert ref_info["n"] == 0
+# ---------------------------------------------------------------------------
+# 1X2 špeciály z lambd EB modelu
+# ---------------------------------------------------------------------------
 
-    def test_ref_adjust_changes_lambda(self, sample_df):
-        lh0, la0, _ = _apply_referee(
-            sample_df, None, "fouls",
-            "total_fouls", "home_fouls", "away_fouls",
-            10.0, 8.0,
-        )
-        lh1, la1, _ = _apply_referee(
-            sample_df, "Dzivjak", "fouls",
-            "total_fouls", "home_fouls", "away_fouls",
-            10.0, 8.0,
-        )
-        # Ak je dostatok dát, multiplier sa môže líšiť; overíme len že lambdy sú kladné
-        assert lh1 > 0 and la1 > 0
+def test_lambda_probs_sum_to_one_and_ordering():
+    import model.core as nm
+    p = nm._lambda_probs(14.0, 10.0, 30.0, 30.0)
+    assert abs(p["1"] + p["X"] + p["2"] - 1) < 1e-3
+    assert p["1"] > p["2"]            # väčšia lambda domácich => P(1) > P(2)
+    sym = nm._lambda_probs(12.0, 12.0, 30.0, 30.0)
+    assert abs(sym["1"] - sym["2"]) < 1e-3
+
+
+def test_lambda_probs_draw_scale_raises_draw():
+    import model.core as nm
+    a = nm._lambda_probs(2.0, 2.0, 20.0, 20.0, 1.0)
+    b = nm._lambda_probs(2.0, 2.0, 20.0, 20.0, 1.4)
+    assert b["X"] > a["X"]
+    assert abs(b["1"] + b["X"] + b["2"] - 1) < 1e-3
+
+
+def test_1x2_entries_use_nb_method(sample_df):
+    result = predict_match(sample_df, "Slovan", "DAC")
+    for market, key in (("fouls", "foul_1x2"), ("yellow_cards", "yellow_1x2")):
+        e = result[market][key]
+        assert e["method"] == "nb"
+        assert abs(e["1"] + e["X"] + e["2"] - 1) < 1e-3
+
+
+# ---------------------------------------------------------------------------
+# load_data: prázdne štatistiky v odohraných zápasoch = 0
+# ---------------------------------------------------------------------------
+
+def _write_csv(tmp_path, rows, drop_status=False):
+    import pandas as pd
+    df = pd.DataFrame(rows)
+    if drop_status:
+        df = df.drop(columns=["status"])
+    df.to_csv(tmp_path / "matches.csv", index=False)
+    return tmp_path
+
+
+def _rows():
+    base = dict(match_id="x", date="2026-01-01", season=2026, referee="A",
+                home_team="H", away_team="A", home_score=1, away_score=0,
+                home_fouls=10, away_fouls=11, home_shots_on_target=3, away_shots_on_target=2,
+                home_corners=5, away_corners=4, status="full_time")
+    return [
+        {**base, "match_id": "1", "home_yellow": 2.0, "away_yellow": float("nan")},
+        {**base, "match_id": "2", "date": "2026-01-08", "home_yellow": float("nan"), "away_yellow": 1.0},
+        {**base, "match_id": "3", "date": "2026-01-15", "home_yellow": 3.0, "away_yellow": 2.0},
+        {**base, "match_id": "4", "date": "2026-02-01", "home_score": float("nan"), "away_score": float("nan"),
+         "home_yellow": float("nan"), "away_yellow": float("nan"), "status": "pre_match"},
+    ]
+
+
+def test_load_data_fills_missing_stats_with_zero_for_played(tmp_path):
+    from model.core import load_data
+    df = load_data(_write_csv(tmp_path, _rows()))
+    played = df[df["status"] == "full_time"]
+    assert played["home_yellow"].isna().sum() == 0 and played["away_yellow"].isna().sum() == 0
+    assert df.loc[df["match_id"].astype(str) == "1", "away_yellow"].iloc[0] == 0
+    pre = df[df["status"] == "pre_match"]
+    assert pre["home_yellow"].isna().all()          # neodohraný zápas zostáva prázdny
+
+
+def test_load_data_without_status_column_uses_score(tmp_path):
+    from model.core import load_data
+    df = load_data(_write_csv(tmp_path, _rows(), drop_status=True))
+    scored = df[df["home_score"].notna()]
+    assert scored["home_yellow"].isna().sum() == 0 and scored["away_yellow"].isna().sum() == 0
+    assert df[df["home_score"].isna()]["home_yellow"].isna().all()
+
+
+def _rows_blank_status():
+    """Zápasy 1–3 majú prázdny status; zápas 4 je pre_match."""
+    rows = _rows()
+    for r in rows[:3]:
+        r["status"] = ""
+    return rows
+
+
+def test_load_data_blank_status_column_without_zero_fills(tmp_path):
+    from model.core import load_data
+    df = load_data(_write_csv(tmp_path, _rows_blank_status()))
+    ids = df["match_id"].astype(str)
+    assert df.loc[ids == "1", "away_yellow"].iloc[0] == 0
+    assert df.loc[ids == "2", "home_yellow"].iloc[0] == 0
+    assert df.loc[ids == "4", "home_yellow"].isna().all()   # pre_match ostáva prázdny
+
+
+def _rows_unknown_status():
+    """Zápasy 1–3 majú neznámy status 'walkover' (so skóre); zápas 4 je pre_match.
+    ('finished', 'FT', 'played' už common.schema rozpozná ako full_time.)"""
+    rows = _rows()
+    for r in rows[:3]:
+        r["status"] = "walkover"
+    return rows
+
+
+def test_load_data_unknown_status_column_without_zero_fills(tmp_path):
+    """Stĺpec bez nuly: prázdne = 0 aj pri neznámom statuse; pre_match ostáva prázdny."""
+    from model.core import load_data
+    df = load_data(_write_csv(tmp_path, _rows_unknown_status()))
+    ids = df["match_id"].astype(str)
+    assert df.loc[ids == "1", "away_yellow"].iloc[0] == 0
+    assert df.loc[ids == "2", "home_yellow"].iloc[0] == 0
+    assert df.loc[ids == "4", "home_yellow"].isna().all()
+
+
+def test_load_data_unknown_status_column_with_zero_keeps_blank(tmp_path):
+    """Stĺpec už nuly obsahuje → prázdna hodnota nie je isto nula; pri neznámom
+    statuse sa nedopĺňa."""
+    from model.core import load_data
+    rows = _rows_unknown_status()
+    rows[2]["home_yellow"] = 0.0
+    df = load_data(_write_csv(tmp_path, rows))
+    ids = df["match_id"].astype(str)
+    assert df.loc[ids == "2", "home_yellow"].isna().all()
+    assert df.loc[ids == "1", "away_yellow"].iloc[0] == 0   # away_yellow nulu nemá → doplnené
+
+
+def test_load_data_no_status_no_score_fills_all(tmp_path):
+    """Bez statusu aj skóre sa odohratie nedá určiť: prázdne hodnoty sú nuly."""
+    from model.core import load_data
+    import pandas as pd
+    df = pd.DataFrame(_rows()[:3]).drop(columns=["status", "home_score", "away_score"])
+    df.to_csv(tmp_path / "matches.csv", index=False)
+    out = load_data(tmp_path)
+    assert out["home_yellow"].isna().sum() == 0 and out["away_yellow"].isna().sum() == 0
