@@ -10,7 +10,7 @@ from tools.health import check_frame, report
 NOW = datetime(2026, 12, 3)
 
 
-def _season(teams=("A", "B", "C", "D"), start="2026-08-08", drop=0, yellow=None, referee="R"):
+def _season(teams=("A", "B", "C", "D"), start="2025-08-08", drop=0, yellow=None, referee="R"):
     """Každý s každým doma aj vonku, jeden zápas týždenne."""
     rows = []
     for i, (h, a) in enumerate(permutations(teams, 2)):
@@ -37,6 +37,15 @@ def test_current_season_late_start_and_stale():
     h = check_frame(_season(start="2026-09-18").head(6), CURRENT_SEASON, CURRENT_SEASON, NOW)
     assert any("prvé kolá" in w for w in h.warnings)
     assert any("aktualizovať" in w for w in h.warnings)        # posledný zápas 24.10.
+
+
+def test_match_from_other_season_reported():
+    df = _season()
+    df.loc[len(df)] = {"date": "2023-10-21", "home_team": "A", "away_team": "B", "status": "full_time",
+                       "home_score": "5", "away_score": "9", "referee": "R"}
+    h = check_frame(df, "Liga", "2526", NOW)
+    assert any("1 odohraných zápasov mimo sezóny" in w for w in h.warnings)
+    assert not any("prvé kolá" in w for w in h.warnings)
 
 
 def test_missing_referees_reported():

@@ -324,3 +324,19 @@ def test_short_referee_name():
     from scrapers.chanceliga.batch import _short_referee_name
     assert _short_referee_name("Dominik Starý") == "D. Starý"
     assert _short_referee_name("Volek") == "Volek"
+
+
+def test_export_csv_skips_matches_from_other_season(tmp_path):
+    import csv, json
+    from scrapers.chanceliga.batch import export_csv
+    d = tmp_path / "chanceliga_2627"
+    (d / "json").mkdir(parents=True)
+    for mid, date in ((8327, "25/07/2026 17:00"), (7566, "21/10/2023 15:00")):
+        (d / "json" / f"{mid}.json").write_text(json.dumps({
+            "match_id": mid,
+            "meta": {"date": date, "home_team": "A", "away_team": "B", "home_score": 1, "away_score": 0},
+            "stats": {"total": {"fouls": {"home": 12, "away": 10}}},
+        }), encoding="utf-8")
+    assert export_csv(d) == 1
+    rows = list(csv.DictReader(open(d / "matches.csv", encoding="utf-8")))
+    assert [r["match_id"] for r in rows] == ["8327"] and rows[0]["season"] == "2026"

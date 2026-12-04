@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 import pandas as pd
 
 from common.schema import FULL_TIME, PRE_MATCH, normalize_status, parse_match_date
-from common.seasons import CURRENT_SEASON
+from common.seasons import CURRENT_SEASON, start_year
 from leagues import League, available
 from ui.upcoming import load_upcoming
 
@@ -104,6 +104,14 @@ def check_frame(df: pd.DataFrame, league: str, season: str, now: datetime | None
     current = season == CURRENT_SEASON
     dates = [parse_match_date(str(d)) for d in played.get("date", [])]
     dates = [d for d in dates if d]
+    # Sezóna trvá od 1. júla roku začiatku do 30. júna nasledujúceho roka
+    season_from = datetime(start_year(season), 7, 1)
+    season_to = datetime(start_year(season) + 1, 7, 1)
+    foreign = [d for d in dates if not season_from <= d < season_to]
+    if foreign:
+        h.warnings.append(f"{len(foreign)} odohraných zápasov mimo sezóny "
+                          f"(napr. {min(foreign):%d.%m.%Y}) — patria do iného priečinka?")
+        dates = [d for d in dates if season_from <= d < season_to]
     if dates:
         first, last = min(dates), max(dates)
         h.last_played = f"{last:%Y-%m-%d}"

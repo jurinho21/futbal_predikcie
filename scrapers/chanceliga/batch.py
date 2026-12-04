@@ -450,6 +450,10 @@ def export_csv(data_dir: Path) -> int:
     fields = with_status_column(fields)
     rows: list[dict] = []
     blacklist = _load_blacklist(data_dir)
+    # Do CSV idú len zápasy sezóny priečinka (data/chanceliga_2627 → 2026),
+    # aby sa sem nedostali staré zápasy zo zabudnutých JSON-ov.
+    code = code_from_dir(data_dir)
+    expected_season = start_year(code) if code else None
     for json_path in sorted(json_dir.glob("*.json")):
         if json_path.stem in blacklist:
             continue
@@ -469,10 +473,16 @@ def export_csv(data_dir: Path) -> int:
         if not any(total.get(k) for k in ("fouls", "corners", "shots_on_target")):
             continue
 
+        match_season = _season_from_date(meta.get("date", ""))
+        if expected_season is not None and match_season != expected_season:
+            logger.warning("Preskočený %s: zápas zo sezóny %s, nie %s",
+                           json_path.name, match_season, expected_season)
+            continue
+
         rows.append({
             "match_id":           d.get("match_id"),
             "date":               meta.get("date", ""),
-            "season":             _season_from_date(meta.get("date", "")),
+            "season":             match_season,
             "round":              meta.get("round", ""),
             "referee":            meta.get("referee", ""),
             "home_team":          meta.get("home_team", ""),
