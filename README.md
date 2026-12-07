@@ -20,8 +20,9 @@ Príkazy sa spúšťajú v koreni projektu.
 Pozor: `python -m web.build` zapisuje do `tips.csv` (vyhodnotenie, nové tipy, záverečné kurzy).
 Upozornenie o nenájdenom rozhodcovi pri zostavení oprav skôr, než sa spoľahneš na tipy na fauly a karty.
 
-Mobilná stránka: `public/index.html` sa pred publikovaním upraví skriptom `mobil/priprav_mobil.py`
-(je v súboroch projektu na claude.ai, nie v tomto repozitári).
+Mobilná stránka (https://claude.ai/artifact/RDaZRnozTud2raY9xZEy7P): naplánovaná úloha v aplikácii Claude
+(8:47, 12:47, 16:47, 20:47) spustí `python -m tools.mobil` a ak sa stránka zmenila, nahrá ju.
+Úpravy pre mobil sú v `mobil/priprav_mobil.py`.
 
 ## Prehľad spätného testu
 
