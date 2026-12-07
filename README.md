@@ -23,6 +23,12 @@ Upozornenie o nenájdenom rozhodcovi pri zostavení oprav skôr, než sa spoľah
 Mobilná stránka: `public/index.html` sa pred publikovaním upraví skriptom `mobil/priprav_mobil.py`
 (je v súboroch projektu na claude.ai, nie v tomto repozitári).
 
+## Prehľad spätného testu
+
+`python -m tools.prehlad_testu` (asi 16 minút) pripraví podklady do `_build/prehlad_testu/`.
+Naplánovaná úloha v aplikácii Claude (streda 9:00) ich nahrá do prehľadu „Spätný test líg“
+(https://claude.ai/artifact/KvSKqSWepAJVf8weB9m8qM). Tipy v ňom sú len tie, ktoré sú už vyhodnotené.
+
 ## Doplnkové trhy
 
 Strely spolu a ofsajdy (`model/extra.py`, od 7. 12. 2026): tipy idú vždy len medzi sledované, v Streamlit appke nie sú.
