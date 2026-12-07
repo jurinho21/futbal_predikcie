@@ -32,6 +32,7 @@ LEAGUES = {
     "SP1": {"name": "La Liga",         "dir": "la_liga"},
     "I1":  {"name": "Serie A",         "dir": "serie_a"},
     "P1":  {"name": "Primeira Liga",   "dir": "primeira_liga"},
+    "T1":  {"name": "Süper Lig",       "dir": "super_lig"},
 }
 
 # Mapovanie stĺpcov football-data.co.uk → náš formát

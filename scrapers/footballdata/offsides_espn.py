@@ -24,7 +24,7 @@ from scrapers.footballdata.scraper import LEAGUES, OUT_COLUMNS, OFFSIDE_COLUMNS
 
 logger = logging.getLogger(__name__)
 
-ESPN_CODES = {"E0": "eng.1", "D1": "ger.1", "SP1": "esp.1", "I1": "ita.1", "P1": "por.1"}
+ESPN_CODES = {"E0": "eng.1", "D1": "ger.1", "SP1": "esp.1", "I1": "ita.1", "P1": "por.1", "T1": "tur.1"}
 
 # ESPN názvy tímov, ktoré sa nedajú spárovať podľa časti mena
 TEAM_ALIASES = {
@@ -71,6 +71,25 @@ def offsides_from_summary(summary: dict, sides: dict, row: dict) -> tuple[str, s
     return str(values["home"]), str(values["away"])
 
 
+def blank_missing_offsides(rows: list[dict], share: float = 0.3) -> int:
+    """ESPN píše 0:0 aj tam, kde ofsajdy nemá (Nórsko a Turecko 2025). Ak v mesiaci s aspoň 8
+    zápasmi tvoria nuly a prázdne hodnoty viac než `share`, nulové dvojice vyprázdni."""
+    months: dict[str, list[dict]] = {}
+    for r in rows:
+        if r.get("status", "full_time") == "full_time":
+            months.setdefault(r["date"][:7], []).append(r)
+    blanked = 0
+    for group in months.values():
+        pairs = [(str(r.get("home_offsides") or ""), str(r.get("away_offsides") or "")) for r in group]
+        if len(group) < 8 or sum(p in (("0", "0"), ("", "")) for p in pairs) <= share * len(group):
+            continue
+        for r, pair in zip(group, pairs):
+            if pair == ("0", "0"):
+                r["home_offsides"] = r["away_offsides"] = ""
+                blanked += 1
+    return blanked
+
+
 def patch_offsides(code: str, season: str = CURRENT_SEASON, dry_run: bool = False) -> dict:
     """Doplní odohrané zápasy bez ofsajdov. Vracia {"filled", "missing", "unknown_teams"}."""
     espn = ESPN_CODES[code]
@@ -102,14 +121,15 @@ def patch_offsides(code: str, season: str = CURRENT_SEASON, dry_run: bool = Fals
                 filled += 1
         time.sleep(0.4)
 
-    if filled and not dry_run:
+    blanked = blank_missing_offsides(rows)
+    if (filled or blanked) and not dry_run:
         fields = list(OUT_COLUMNS) + [c for c in rows[0] if c not in OUT_COLUMNS]
         with open(path, "w", encoding="utf-8", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=fields, restval="")
             writer.writeheader()
             writer.writerows(rows)
     missing = sum(1 for r in todo.values() if not (r.get(OFFSIDE_COLUMNS[0]) or "").strip())
-    return {"filled": filled, "missing": missing, "unknown_teams": sorted(unknown)}
+    return {"filled": filled, "blanked": blanked, "missing": missing, "unknown_teams": sorted(unknown)}
 
 
 def main():

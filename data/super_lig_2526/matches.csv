@@ -1,0 +1,307 @@
+match_id,season,date,round,referee,home_team,away_team,home_score,away_score,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_corners,away_corners,home_fouls,away_fouls,home_yellow,away_yellow,home_red,away_red,home_offsides,away_offsides,status
+T1_20250808_GAZIANTE_GALATASA,2025,2025-08-08,,Ali Sansalan,Gaziantep,Galatasaray,0,3,5,15,2,5,1,4,14,15,2,4,1,0,,,full_time
+T1_20250809_SAMSUNSP_GENCLERB,2025,2025-08-09,,Ali Yilmaz,Samsunspor,Genclerbirligi,2,1,9,8,3,1,2,3,12,12,1,0,0,0,,,full_time
+T1_20250809_ANTALYAS_KASIMPAS,2025,2025-08-09,,Alper Akarsu,Antalyaspor,Kasimpasa,2,1,16,10,6,2,3,3,12,21,3,4,0,0,,,full_time
+T1_20250810_RIZESPOR_GOZTEP,2025,2025-08-10,,Mehmet Türkmen,Rizespor,Goztep,0,3,13,17,1,4,3,5,9,14,2,1,0,0,,,full_time
+T1_20250810_EYUPSPOR_KONYASPO,2025,2025-08-10,,Batuhan Kolak,Eyupspor,Konyaspor,1,4,16,16,3,5,8,7,9,12,2,1,0,0,,,full_time
+T1_20250811_TRABZONS_KOCAELIS,2025,2025-08-11,,Cagdas Altay,Trabzonspor,Kocaelispor,1,0,11,12,1,2,3,5,9,16,2,0,0,0,,,full_time
+T1_20250815_GALATASA_KARAGUMR,2025,2025-08-15,,Ozan Ergun,Galatasaray,Karagumruk,3,0,28,6,8,2,10,3,11,12,0,1,0,1,,,full_time
+T1_20250816_KOCAELIS_SAMSUNSP,2025,2025-08-16,,Zorbay Kucuk,Kocaelispor,Samsunspor,0,1,13,13,5,5,4,7,10,16,2,2,1,0,,,full_time
+T1_20250816_ALANYASP_RIZESPOR,2025,2025-08-16,,Atilla Karaoglan,Alanyaspor,Rizespor,0,0,9,7,1,3,3,1,22,14,1,2,0,0,,,full_time
+T1_20250816_GOZTEP_FENERBAH,2025,2025-08-16,,Yasin Kol,Goztep,Fenerbahce,0,0,12,12,2,1,3,6,24,13,6,4,1,1,,,full_time
+T1_20250817_GENCLERB_ANTALYAS,2025,2025-08-17,,Oguzhan Aksu,Genclerbirligi,Antalyaspor,0,1,14,8,2,4,8,3,3,9,0,2,0,0,,,full_time
+T1_20250817_KONYASPO_GAZIANTE,2025,2025-08-17,,Adnan Deniz Kayatepe,Konyaspor,Gaziantep,3,0,15,17,7,1,2,6,17,11,3,3,0,0,,,full_time
+T1_20250817_BESIKTAS_EYUPSPOR,2025,2025-08-17,,Halil Meler,Besiktas,Eyupspor,2,1,18,11,9,4,10,3,14,10,2,2,0,0,,,full_time
+T1_20250817_BUYUKSEH_KAYSERIS,2025,2025-08-17,,Kadir Saglam,Buyuksehyr,Kayserispor,1,1,13,9,4,3,5,7,12,13,1,1,0,0,,,full_time
+T1_20250818_KASIMPAS_TRABZONS,2025,2025-08-18,,Cihan Aydin,Kasimpasa,Trabzonspor,0,1,8,11,0,1,6,4,24,13,2,2,0,0,,,full_time
+T1_20250822_KARAGUMR_GOZTEP,2025,2025-08-22,,Batuhan Kolak,Karagumruk,Goztep,0,2,11,16,2,7,4,6,13,19,2,2,0,0,,,full_time
+T1_20250823_FENERBAH_KOCAELIS,2025,2025-08-23,,Mehmet Türkmen,Fenerbahce,Kocaelispor,3,1,21,7,7,1,6,0,12,15,1,3,0,0,,,full_time
+T1_20250823_GAZIANTE_GENCLERB,2025,2025-08-23,,Atilla Karaoglan,Gaziantep,Genclerbirligi,2,1,25,7,4,3,10,4,12,18,3,6,0,1,,,full_time
+T1_20250824_TRABZONS_ANTALYAS,2025,2025-08-24,,Ali Yilmaz,Trabzonspor,Antalyaspor,1,0,17,7,6,4,5,5,12,13,1,2,0,0,,,full_time
+T1_20250824_KAYSERIS_GALATASA,2025,2025-08-24,,Alper Akarsu,Kayserispor,Galatasaray,0,4,8,20,2,9,6,3,5,8,2,2,0,0,,,full_time
+T1_20250825_EYUPSPOR_ALANYASP,2025,2025-08-25,,Arda Kardesler,Eyupspor,Alanyaspor,2,1,5,12,3,2,0,5,19,18,3,3,0,0,,,full_time
+T1_20250829_GOZTEP_KONYASPO,2025,2025-08-29,,Ali Sansalan,Goztep,Konyaspor,1,1,18,10,8,2,5,6,17,4,2,2,0,0,,,full_time
+T1_20250830_KASIMPAS_GAZIANTE,2025,2025-08-30,,Ozan Ergun,Kasimpasa,Gaziantep,2,3,20,9,6,7,3,4,15,18,4,4,0,0,,,full_time
+T1_20250830_KOCAELIS_KAYSERIS,2025,2025-08-30,,Yasin Kol,Kocaelispor,Kayserispor,1,1,10,12,4,2,4,7,12,13,3,2,0,0,,,full_time
+T1_20250830_ANTALYAS_KARAGUMR,2025,2025-08-30,,Cihan Aydin,Antalyaspor,Karagumruk,1,2,9,17,6,6,7,4,15,14,0,2,0,0,,,full_time
+T1_20250830_GALATASA_RIZESPOR,2025,2025-08-30,,Ali Yilmaz,Galatasaray,Rizespor,3,1,16,9,7,4,5,2,11,9,1,4,0,0,,,full_time
+T1_20250831_BUYUKSEH_EYUPSPOR,2025,2025-08-31,,Zorbay Kucuk,Buyuksehyr,Eyupspor,0,0,10,12,4,1,5,4,21,11,4,5,0,0,,,full_time
+T1_20250831_GENCLERB_FENERBAH,2025,2025-08-31,,Cagdas Altay,Genclerbirligi,Fenerbahce,1,3,9,13,3,3,3,3,9,15,1,0,0,0,,,full_time
+T1_20250831_ALANYASP_BESIKTAS,2025,2025-08-31,,Kadir Saglam,Alanyaspor,Besiktas,2,0,9,15,3,4,2,6,7,18,1,3,0,0,,,full_time
+T1_20250831_TRABZONS_SAMSUNSP,2025,2025-08-31,,Adnan Deniz Kayatepe,Trabzonspor,Samsunspor,1,1,9,13,3,4,2,10,7,13,1,4,0,0,,,full_time
+T1_20250913_EYUPSPOR_GALATASA,2025,2025-09-13,,Batuhan Kolak,Eyupspor,Galatasaray,0,2,9,21,2,9,6,6,9,12,2,1,0,0,,,full_time
+T1_20250913_KARAGUMR_KASIMPAS,2025,2025-09-13,,Oguzhan Aksu,Karagumruk,Kasimpasa,0,1,14,8,3,1,6,4,8,17,0,4,0,1,,,full_time
+T1_20250913_SAMSUNSP_ANTALYAS,2025,2025-09-13,,Arda Kardesler,Samsunspor,Antalyaspor,1,2,16,6,3,4,6,2,13,10,4,2,0,0,,,full_time
+T1_20250913_BESIKTAS_BUYUKSEH,2025,2025-09-13,,Alper Akarsu,Besiktas,Buyuksehyr,2,1,21,11,6,4,10,5,12,7,3,4,1,1,,,full_time
+T1_20250913_KONYASPO_ALANYASP,2025,2025-09-13,,Halil Meler,Konyaspor,Alanyaspor,1,2,13,7,5,4,6,1,17,11,5,3,0,0,,,full_time
+T1_20250914_KAYSERIS_GOZTEP,2025,2025-09-14,,Atilla Karaoglan,Kayserispor,Goztep,1,1,8,13,6,7,3,7,12,17,4,1,0,0,,,full_time
+T1_20250914_FENERBAH_TRABZONS,2025,2025-09-14,,Ozan Ergun,Fenerbahce,Trabzonspor,1,0,29,1,9,1,9,0,12,18,4,3,0,1,,,full_time
+T1_20250914_GAZIANTE_KOCAELIS,2025,2025-09-14,,Yigit Arslan,Gaziantep,Kocaelispor,2,0,14,3,5,2,3,6,20,20,5,3,0,1,,,full_time
+T1_20250915_RIZESPOR_GENCLERB,2025,2025-09-15,,Zorbay Kucuk,Rizespor,Genclerbirligi,1,0,15,15,5,4,4,7,22,14,4,2,0,0,,,full_time
+T1_20250917_FENERBAH_ALANYASP,2025,2025-09-17,,Cihan Aydin,Fenerbahce,Alanyaspor,2,2,19,5,7,2,8,0,10,11,1,2,0,0,,,full_time
+T1_20250917_KARAGUMR_BUYUKSEH,2025,2025-09-17,,Ali Yilmaz,Karagumruk,Buyuksehyr,0,2,6,4,2,1,3,4,14,16,2,2,0,0,,,full_time
+T1_20250917_SAMSUNSP_KASIMPAS,2025,2025-09-17,,Ali Sansalan,Samsunspor,Kasimpasa,0,0,10,17,3,4,5,4,15,15,4,3,0,0,,,full_time
+T1_20250919_GOZTEP_BESIKTAS,2025,2025-09-19,,Mehmet Türkmen,Goztep,Besiktas,3,0,13,13,5,2,6,5,16,12,2,1,0,0,,,full_time
+T1_20250920_GENCLERB_EYUPSPOR,2025,2025-09-20,,Omer Tolga Guldibi,Genclerbirligi,Eyupspor,1,0,11,20,4,2,2,4,18,14,3,2,0,0,,,full_time
+T1_20250920_ANTALYAS_KAYSERIS,2025,2025-09-20,,Kadir Saglam,Antalyaspor,Kayserispor,1,1,13,14,6,4,10,4,12,18,3,3,0,0,,,full_time
+T1_20250920_TRABZONS_GAZIANTE,2025,2025-09-20,,Arda Kardesler,Trabzonspor,Gaziantep,1,1,27,4,6,1,4,5,12,17,2,4,0,0,,,full_time
+T1_20250921_BUYUKSEH_ALANYASP,2025,2025-09-21,,Adnan Deniz Kayatepe,Buyuksehyr,Alanyaspor,1,1,13,13,5,6,7,4,21,14,3,3,0,0,,,full_time
+T1_20250921_KOCAELIS_RIZESPOR,2025,2025-09-21,,Umit Ozturk,Kocaelispor,Rizespor,1,1,16,8,6,1,8,3,11,19,4,4,0,0,,,full_time
+T1_20250921_KASIMPAS_FENERBAH,2025,2025-09-21,,Oguzhan Çakir,Kasimpasa,Fenerbahce,1,1,17,9,2,2,5,8,11,15,3,1,1,0,,,full_time
+T1_20250921_SAMSUNSP_KARAGUMR,2025,2025-09-21,,Cagdas Altay,Samsunspor,Karagumruk,3,2,14,11,5,3,6,5,16,9,2,2,0,0,,,full_time
+T1_20250922_GALATASA_KONYASPO,2025,2025-09-22,,Yasin Kol,Galatasaray,Konyaspor,3,1,13,14,7,5,4,6,19,7,1,0,0,0,,,full_time
+T1_20250924_KAYSERIS_BESIKTAS,2025,2025-09-24,,Adnan Deniz Kayatepe,Kayserispor,Besiktas,0,4,6,13,2,9,4,5,17,14,4,2,0,0,,,full_time
+T1_20250926_ALANYASP_GALATASA,2025,2025-09-26,,Zorbay Kucuk,Alanyaspor,Galatasaray,0,1,22,7,8,2,6,0,14,16,2,1,0,0,,,full_time
+T1_20250927_EYUPSPOR_GOZTEP,2025,2025-09-27,,Kadir Saglam,Eyupspor,Goztep,0,0,6,17,2,2,6,3,6,18,2,1,0,0,,,full_time
+T1_20250927_GAZIANTE_SAMSUNSP,2025,2025-09-27,,Batuhan Kolak,Gaziantep,Samsunspor,2,2,30,9,7,3,13,7,4,22,3,6,0,1,,,full_time
+T1_20250927_KARAGUMR_TRABZONS,2025,2025-09-27,,Mehmet Türkmen,Karagumruk,Trabzonspor,3,4,13,22,3,11,1,7,18,13,4,1,0,0,,,full_time
+T1_20250928_KONYASPO_BUYUKSEH,2025,2025-09-28,,Oguzhan Çakir,Konyaspor,Buyuksehyr,2,1,13,17,5,4,2,11,15,7,4,0,1,0,,,full_time
+T1_20250928_RIZESPOR_KASIMPAS,2025,2025-09-28,,Cagdas Altay,Rizespor,Kasimpasa,1,2,13,8,2,2,1,4,8,17,1,2,0,0,,,full_time
+T1_20250928_FENERBAH_ANTALYAS,2025,2025-09-28,,Ali Yilmaz,Fenerbahce,Antalyaspor,2,0,19,4,11,2,5,3,19,14,4,6,0,0,,,full_time
+T1_20250928_KAYSERIS_GENCLERB,2025,2025-09-28,,Yigit Arslan,Kayserispor,Genclerbirligi,1,1,23,2,6,1,10,0,16,16,4,3,0,2,,,full_time
+T1_20250929_BESIKTAS_KOCAELIS,2025,2025-09-29,,Ali Sansalan,Besiktas,Kocaelispor,3,1,13,6,6,1,3,6,18,14,1,4,0,0,,,full_time
+T1_20251003_ANTALYAS_RIZESPOR,2025,2025-10-03,,Ozan Ergun,Antalyaspor,Rizespor,2,5,15,14,7,7,6,2,10,16,3,4,1,0,,,full_time
+T1_20251003_TRABZONS_KAYSERIS,2025,2025-10-03,,Ali Sansalan,Trabzonspor,Kayserispor,4,0,25,17,12,7,6,2,15,14,0,2,0,0,,,full_time
+T1_20251004_GENCLERB_ALANYASP,2025,2025-10-04,,Atilla Karaoglan,Genclerbirligi,Alanyaspor,2,2,12,12,7,6,7,5,15,17,2,3,0,0,,,full_time
+T1_20251004_KOCAELIS_EYUPSPOR,2025,2025-10-04,,Adnan Deniz Kayatepe,Kocaelispor,Eyupspor,1,0,9,13,4,7,3,3,18,17,3,3,0,0,,,full_time
+T1_20251004_GALATASA_BESIKTAS,2025,2025-10-04,,Yasin Kol,Galatasaray,Besiktas,1,1,14,11,2,5,4,8,7,16,1,6,1,0,,,full_time
+T1_20251005_KASIMPAS_KONYASPO,2025,2025-10-05,,Alper Akarsu,Kasimpasa,Konyaspor,1,1,10,7,2,6,5,3,14,11,2,3,0,0,,,full_time
+T1_20251005_KARAGUMR_GAZIANTE,2025,2025-10-05,,Oguzhan Çakir,Karagumruk,Gaziantep,0,2,13,17,4,8,5,2,22,15,1,4,0,0,,,full_time
+T1_20251005_GOZTEP_BUYUKSEH,2025,2025-10-05,,Cihan Aydin,Goztep,Buyuksehyr,1,0,9,11,2,3,6,5,22,11,2,3,0,0,,,full_time
+T1_20251005_SAMSUNSP_FENERBAH,2025,2025-10-05,,Halil Meler,Samsunspor,Fenerbahce,0,0,12,6,4,1,6,5,13,15,0,3,0,0,,,full_time
+T1_20251018_KONYASPO_KOCAELIS,2025,2025-10-18,,Kadir Saglam,Konyaspor,Kocaelispor,2,3,12,7,3,3,3,4,15,20,4,5,0,0,,,full_time
+T1_20251018_BESIKTAS_GENCLERB,2025,2025-10-18,,Oguzhan Çakir,Besiktas,Genclerbirligi,1,2,11,6,4,2,5,4,21,14,2,4,0,0,,,full_time
+T1_20251018_RIZESPOR_TRABZONS,2025,2025-10-18,,Halil Meler,Rizespor,Trabzonspor,1,2,22,8,3,5,7,0,18,8,3,0,0,0,,,full_time
+T1_20251018_BUYUKSEH_GALATASA,2025,2025-10-18,,Atilla Karaoglan,Buyuksehyr,Galatasaray,1,2,5,16,2,5,2,4,16,10,2,5,0,0,,,full_time
+T1_20251019_KAYSERIS_SAMSUNSP,2025,2025-10-19,,Umit Ozturk,Kayserispor,Samsunspor,1,3,14,13,3,5,7,5,13,11,2,3,0,0,,,full_time
+T1_20251019_ALANYASP_GOZTEP,2025,2025-10-19,,Ali Yilmaz,Alanyaspor,Goztep,1,0,15,11,5,6,8,4,5,13,3,5,0,0,,,full_time
+T1_20251019_GAZIANTE_ANTALYAS,2025,2025-10-19,,Erdem Mertoglu,Gaziantep,Antalyaspor,3,2,22,7,8,4,6,5,11,15,5,6,0,0,,,full_time
+T1_20251019_FENERBAH_KARAGUMR,2025,2025-10-19,,Ali Sansalan,Fenerbahce,Karagumruk,2,1,21,16,8,6,6,6,10,19,2,5,0,1,,,full_time
+T1_20251020_EYUPSPOR_KASIMPAS,2025,2025-10-20,,Cihan Aydin,Eyupspor,Kasimpasa,2,0,17,9,10,3,8,10,6,9,1,1,0,0,,,full_time
+T1_20251022_KONYASPO_BESIKTAS,2025,2025-10-22,,Ozan Ergun,Konyaspor,Besiktas,0,2,22,9,3,4,17,3,7,16,1,3,0,0,,,full_time
+T1_20251022_RIZESPOR_BUYUKSEH,2025,2025-10-22,,Ali Yilmaz,Rizespor,Buyuksehyr,0,0,14,15,4,4,5,5,16,11,3,2,0,0,,,full_time
+T1_20251024_KARAGUMR_KAYSERIS,2025,2025-10-24,,Yasin Kol,Karagumruk,Kayserispor,2,2,10,14,3,10,1,7,16,21,2,4,0,1,,,full_time
+T1_20251025_KOCAELIS_ALANYASP,2025,2025-10-25,,Mehmet Türkmen,Kocaelispor,Alanyaspor,2,0,14,9,5,1,4,2,16,8,0,0,0,0,,,full_time
+T1_20251025_TRABZONS_EYUPSPOR,2025,2025-10-25,,Zorbay Kucuk,Trabzonspor,Eyupspor,2,0,13,10,6,4,8,3,18,12,4,1,0,0,,,full_time
+T1_20251026_ANTALYAS_BUYUKSEH,2025,2025-10-26,,Umit Ozturk,Antalyaspor,Buyuksehyr,0,4,10,19,4,9,3,8,10,15,3,2,1,0,,,full_time
+T1_20251026_GALATASA_GOZTEP,2025,2025-10-26,,Oguzhan Çakir,Galatasaray,Goztep,3,1,27,5,13,3,8,2,8,12,1,2,0,1,,,full_time
+T1_20251026_GENCLERB_KONYASPO,2025,2025-10-26,,Halil Meler,Genclerbirligi,Konyaspor,1,2,15,16,2,6,6,5,11,17,4,3,1,0,,,full_time
+T1_20251026_KASIMPAS_BESIKTAS,2025,2025-10-26,,Adnan Deniz Kayatepe,Kasimpasa,Besiktas,1,1,12,20,4,6,8,0,14,10,1,2,0,0,,,full_time
+T1_20251027_GAZIANTE_FENERBAH,2025,2025-10-27,,Atilla Karaoglan,Gaziantep,Fenerbahce,0,4,8,20,5,13,6,4,12,15,2,5,1,0,,,full_time
+T1_20251027_SAMSUNSP_RIZESPOR,2025,2025-10-27,,Cihan Aydin,Samsunspor,Rizespor,1,1,26,8,7,1,7,4,9,14,0,2,0,0,,,full_time
+T1_20251031_BUYUKSEH_KOCAELIS,2025,2025-10-31,,Batuhan Kolak,Buyuksehyr,Kocaelispor,1,0,16,11,4,6,6,5,12,18,2,2,0,0,,,full_time
+T1_20251101_GOZTEP_GENCLERB,2025,2025-11-01,,Yasin Kol,Goztep,Genclerbirligi,1,0,15,13,3,3,6,3,14,10,0,1,0,0,,,full_time
+T1_20251101_GALATASA_TRABZONS,2025,2025-11-01,,Cihan Aydin,Galatasaray,Trabzonspor,0,0,23,9,5,2,8,4,12,9,0,1,0,1,,,full_time
+T1_20251102_KONYASPO_SAMSUNSP,2025,2025-11-02,,Ali Sansalan,Konyaspor,Samsunspor,1,3,23,12,7,3,9,5,10,12,1,2,0,0,,,full_time
+T1_20251102_KAYSERIS_KASIMPAS,2025,2025-11-02,,Kadir Saglam,Kayserispor,Kasimpasa,3,2,11,11,3,4,4,6,12,15,3,1,0,0,,,full_time
+T1_20251102_BESIKTAS_FENERBAH,2025,2025-11-02,,Ali Yilmaz,Besiktas,Fenerbahce,2,3,9,23,3,11,1,6,8,17,1,5,1,0,,,full_time
+T1_20251103_ALANYASP_GAZIANTE,2025,2025-11-03,,Oguzhan Aksu,Alanyaspor,Gaziantep,0,0,8,13,3,3,4,4,10,13,3,0,0,0,,,full_time
+T1_20251103_EYUPSPOR_ANTALYAS,2025,2025-11-03,,Alper Akarsu,Eyupspor,Antalyaspor,0,1,15,7,5,1,5,2,8,9,2,2,0,0,,,full_time
+T1_20251103_RIZESPOR_KARAGUMR,2025,2025-11-03,,Omer Tolga Guldibi,Rizespor,Karagumruk,1,0,13,14,4,0,4,4,14,13,3,3,0,0,,,full_time
+T1_20251107_GENCLERB_BUYUKSEH,2025,2025-11-07,,Direnç Tonusluoglu,Genclerbirligi,Buyuksehyr,2,1,15,19,7,3,4,9,20,8,2,3,0,0,,,full_time
+T1_20251108_GAZIANTE_RIZESPOR,2025,2025-11-08,,Oguzhan Çakir,Gaziantep,Rizespor,2,2,15,11,9,3,3,2,14,15,2,2,0,0,,,full_time
+T1_20251108_TRABZONS_ALANYASP,2025,2025-11-08,,Ali Sansalan,Trabzonspor,Alanyaspor,1,1,16,24,3,3,1,7,13,10,1,3,0,0,,,full_time
+T1_20251108_ANTALYAS_BESIKTAS,2025,2025-11-08,,Cihan Aydin,Antalyaspor,Besiktas,1,3,5,13,1,5,3,3,13,18,3,1,0,0,,,full_time
+T1_20251108_KASIMPAS_GOZTEP,2025,2025-11-08,,Omer Tolga Guldibi,Kasimpasa,Goztep,0,2,12,15,3,3,5,2,7,24,1,3,0,0,,,full_time
+T1_20251109_KARAGUMR_KONYASPO,2025,2025-11-09,,Adnan Deniz Kayatepe,Karagumruk,Konyaspor,2,0,10,12,4,3,4,7,17,11,2,2,0,0,,,full_time
+T1_20251109_KOCAELIS_GALATASA,2025,2025-11-09,,Cagdas Altay,Kocaelispor,Galatasaray,1,0,9,12,3,3,1,7,13,9,2,1,0,0,,,full_time
+T1_20251109_FENERBAH_KAYSERIS,2025,2025-11-09,,Ozan Ergun,Fenerbahce,Kayserispor,4,2,28,5,9,3,8,2,13,7,1,3,0,0,,,full_time
+T1_20251109_SAMSUNSP_EYUPSPOR,2025,2025-11-09,,Yasin Kol,Samsunspor,Eyupspor,1,0,17,2,7,1,14,0,19,13,2,3,0,0,,,full_time
+T1_20251122_KAYSERIS_GAZIANTE,2025,2025-11-22,,Mehmet Türkmen,Kayserispor,Gaziantep,0,3,15,6,1,3,3,0,14,11,1,1,0,0,,,full_time
+T1_20251122_EYUPSPOR_KARAGUMR,2025,2025-11-22,,Cihan Aydin,Eyupspor,Karagumruk,1,1,12,9,4,2,5,6,16,18,1,2,0,0,,,full_time
+T1_20251122_GALATASA_GENCLERB,2025,2025-11-22,,Ozan Ergun,Galatasaray,Genclerbirligi,3,2,28,11,9,5,4,2,11,6,3,3,1,1,,,full_time
+T1_20251123_GOZTEP_KOCAELIS,2025,2025-11-23,,Ali Yilmaz,Goztep,Kocaelispor,0,0,8,10,0,3,4,6,16,7,2,4,0,0,,,full_time
+T1_20251123_ALANYASP_KASIMPAS,2025,2025-11-23,,Yigit Arslan,Alanyaspor,Kasimpasa,1,2,17,9,6,4,13,1,9,16,1,2,0,0,,,full_time
+T1_20251123_BESIKTAS_SAMSUNSP,2025,2025-11-23,,Atilla Karaoglan,Besiktas,Samsunspor,1,1,14,14,2,6,4,3,10,17,2,2,0,0,,,full_time
+T1_20251123_RIZESPOR_FENERBAH,2025,2025-11-23,,Cagdas Altay,Rizespor,Fenerbahce,2,5,6,28,2,14,5,9,16,6,3,1,1,0,,,full_time
+T1_20251124_BUYUKSEH_TRABZONS,2025,2025-11-24,,Halil Meler,Buyuksehyr,Trabzonspor,3,4,9,22,3,12,1,10,15,11,2,2,1,0,,,full_time
+T1_20251124_KONYASPO_ANTALYAS,2025,2025-11-24,,Oguzhan Aksu,Konyaspor,Antalyaspor,0,0,12,4,1,0,10,2,15,8,1,2,0,0,,,full_time
+T1_20251128_KOCAELIS_GENCLERB,2025,2025-11-28,,Oguzhan Çakir,Kocaelispor,Genclerbirligi,1,0,15,5,4,0,6,1,16,15,0,0,0,0,,,full_time
+T1_20251129_RIZESPOR_KAYSERIS,2025,2025-11-29,,Cihan Aydin,Rizespor,Kayserispor,0,1,16,10,3,5,5,5,16,15,2,3,0,0,,,full_time
+T1_20251129_GAZIANTE_EYUPSPOR,2025,2025-11-29,,Omer Tolga Guldibi,Gaziantep,Eyupspor,1,2,13,17,5,7,13,6,13,18,1,4,0,0,,,full_time
+T1_20251129_KASIMPAS_BUYUKSEH,2025,2025-11-29,,Atilla Karaoglan,Kasimpasa,Buyuksehyr,1,3,16,11,5,6,12,3,13,17,4,5,0,1,,,full_time
+T1_20251129_TRABZONS_KONYASPO,2025,2025-11-29,,Alper Akarsu,Trabzonspor,Konyaspor,3,1,19,16,8,4,3,3,15,13,1,2,0,0,,,full_time
+T1_20251130_ANTALYAS_GOZTEP,2025,2025-11-30,,Adnan Deniz Kayatepe,Antalyaspor,Goztep,1,2,8,16,3,8,1,4,11,20,0,2,0,0,,,full_time
+T1_20251130_KARAGUMR_BESIKTAS,2025,2025-11-30,,Halil Meler,Karagumruk,Besiktas,0,2,7,27,0,12,2,9,11,11,3,0,0,0,,,full_time
+T1_20251201_FENERBAH_GALATASA,2025,2025-12-01,,Yasin Kol,Fenerbahce,Galatasaray,1,1,17,6,2,2,7,3,12,22,3,4,0,0,,,full_time
+T1_20251201_SAMSUNSP_ALANYASP,2025,2025-12-01,,Kadir Saglam,Samsunspor,Alanyaspor,1,1,7,10,1,4,3,1,28,12,3,2,1,0,,,full_time
+T1_20251205_GALATASA_SAMSUNSP,2025,2025-12-05,,Mehmet Türkmen,Galatasaray,Samsunspor,3,2,13,13,6,4,1,3,7,10,1,2,0,0,,,full_time
+T1_20251206_EYUPSPOR_KAYSERIS,2025,2025-12-06,,Yasin Kol,Eyupspor,Kayserispor,1,1,16,8,7,3,3,1,11,15,3,5,0,1,,,full_time
+T1_20251206_KONYASPO_RIZESPOR,2025,2025-12-06,,Umit Ozturk,Konyaspor,Rizespor,1,1,11,11,3,3,4,2,7,12,1,3,0,0,,,full_time
+T1_20251206_BUYUKSEH_FENERBAH,2025,2025-12-06,,Adnan Deniz Kayatepe,Buyuksehyr,Fenerbahce,1,1,18,10,4,2,10,8,8,13,2,3,0,0,,,full_time
+T1_20251207_GENCLERB_KARAGUMR,2025,2025-12-07,,Ali Yilmaz,Genclerbirligi,Karagumruk,3,0,19,8,7,2,7,4,14,11,1,2,0,0,,,full_time
+T1_20251207_KOCAELIS_KASIMPAS,2025,2025-12-07,,Ali Sansalan,Kocaelispor,Kasimpasa,0,0,9,4,3,0,5,3,10,19,1,2,0,0,,,full_time
+T1_20251207_GOZTEP_TRABZONS,2025,2025-12-07,,Atilla Karaoglan,Goztep,Trabzonspor,1,2,21,18,8,6,7,4,19,7,5,3,1,1,,,full_time
+T1_20251208_ALANYASP_ANTALYAS,2025,2025-12-08,,Oguzhan Çakir,Alanyaspor,Antalyaspor,0,0,9,6,2,3,9,4,18,19,1,1,0,0,,,full_time
+T1_20251208_BESIKTAS_GAZIANTE,2025,2025-12-08,,Kadir Saglam,Besiktas,Gaziantep,2,2,29,9,13,4,10,1,21,13,4,5,0,0,,,full_time
+T1_20251212_KASIMPAS_GENCLERB,2025,2025-12-12,,Oguzhan Çakir,Kasimpasa,Genclerbirligi,0,0,10,6,3,1,3,2,12,16,2,3,0,0,,,full_time
+T1_20251213_RIZESPOR_EYUPSPOR,2025,2025-12-13,,Yigit Arslan,Rizespor,Eyupspor,3,0,14,7,6,0,3,3,20,16,3,2,0,0,,,full_time
+T1_20251213_KAYSERIS_ALANYASP,2025,2025-12-13,,Erdem Mertoglu,Kayserispor,Alanyaspor,0,0,10,15,4,5,3,8,9,12,0,2,0,0,,,full_time
+T1_20251213_ANTALYAS_GALATASA,2025,2025-12-13,,Ali Yilmaz,Antalyaspor,Galatasaray,1,4,11,13,3,6,5,3,8,14,1,2,0,0,,,full_time
+T1_20251214_GAZIANTE_GOZTEP,2025,2025-12-14,,Cihan Aydin,Gaziantep,Goztep,0,1,19,15,3,5,8,6,12,14,3,2,0,0,,,full_time
+T1_20251214_KARAGUMR_KOCAELIS,2025,2025-12-14,,Cagdas Altay,Karagumruk,Kocaelispor,1,1,8,16,2,5,2,6,15,12,2,2,0,0,,,full_time
+T1_20251214_SAMSUNSP_BUYUKSEH,2025,2025-12-14,,Oguzhan Aksu,Samsunspor,Buyuksehyr,0,2,14,12,4,6,7,2,17,9,0,0,0,0,,,full_time
+T1_20251214_TRABZONS_BESIKTAS,2025,2025-12-14,,Ali Sansalan,Trabzonspor,Besiktas,3,3,34,9,13,5,7,1,7,8,2,5,0,1,,,full_time
+T1_20251215_FENERBAH_KONYASPO,2025,2025-12-15,,Ozan Ergun,Fenerbahce,Konyaspor,4,0,17,17,9,5,4,4,15,9,2,2,0,0,,,full_time
+T1_20251219_KOCAELIS_ANTALYAS,2025,2025-12-19,,Gurcan Hasova,Kocaelispor,Antalyaspor,2,1,7,6,3,1,4,2,22,19,4,3,0,0,,,full_time
+T1_20251220_KONYASPO_KAYSERIS,2025,2025-12-20,,Omer Tolga Guldibi,Konyaspor,Kayserispor,1,1,16,13,3,4,3,2,13,11,3,1,0,0,,,full_time
+T1_20251220_EYUPSPOR_FENERBAH,2025,2025-12-20,,Ali Yilmaz,Eyupspor,Fenerbahce,0,3,8,23,3,7,4,5,12,13,2,1,0,0,,,full_time
+T1_20251220_BESIKTAS_RIZESPOR,2025,2025-12-20,,Cihan Aydin,Besiktas,Rizespor,1,0,16,17,5,1,4,6,13,14,3,3,0,0,,,full_time
+T1_20251221_ALANYASP_KARAGUMR,2025,2025-12-21,,Adnan Deniz Kayatepe,Alanyaspor,Karagumruk,2,0,11,9,6,3,2,3,19,16,3,1,0,0,,,full_time
+T1_20251221_GALATASA_KASIMPAS,2025,2025-12-21,,Alper Akarsu,Galatasaray,Kasimpasa,3,0,27,1,7,0,10,1,11,13,2,1,0,0,,,full_time
+T1_20251221_GOZTEP_SAMSUNSP,2025,2025-12-21,,Yasin Kol,Goztep,Samsunspor,2,0,10,5,2,0,4,3,18,7,1,2,0,0,,,full_time
+T1_20251222_BUYUKSEH_GAZIANTE,2025,2025-12-22,,Ali Sansalan,Buyuksehyr,Gaziantep,5,1,17,14,7,3,2,3,19,14,3,4,0,1,,,full_time
+T1_20251222_GENCLERB_TRABZONS,2025,2025-12-22,,Halil Meler,Genclerbirligi,Trabzonspor,4,3,18,14,9,7,6,6,6,15,1,2,0,0,,,full_time
+T1_20260117_BUYUKSEH_KARAGUMR,2025,2026-01-17,,Yasin Kol,Buyuksehyr,Karagumruk,2,1,12,11,6,5,5,1,17,8,2,2,0,0,,,full_time
+T1_20260117_GALATASA_GAZIANTE,2025,2026-01-17,,Oguzhan Çakir,Galatasaray,Gaziantep,1,1,17,10,3,4,10,2,17,12,3,2,0,0,,,full_time
+T1_20260118_KASIMPAS_ANTALYAS,2025,2026-01-18,,Halil Meler,Kasimpasa,Antalyaspor,0,0,11,7,4,2,10,4,18,11,3,1,0,0,,,full_time
+T1_20260118_GENCLERB_SAMSUNSP,2025,2026-01-18,,Kadir Saglam,Genclerbirligi,Samsunspor,1,1,8,18,3,4,4,6,9,14,0,2,0,0,,,full_time
+T1_20260118_KOCAELIS_TRABZONS,2025,2026-01-18,,Adnan Deniz Kayatepe,Kocaelispor,Trabzonspor,1,2,15,10,5,3,4,3,16,14,1,2,0,0,,,full_time
+T1_20260118_ALANYASP_FENERBAH,2025,2026-01-18,,Mehmet Türkmen,Alanyaspor,Fenerbahce,2,3,9,12,3,4,6,6,10,10,2,0,0,0,,,full_time
+T1_20260119_KONYASPO_EYUPSPOR,2025,2026-01-19,,Ömer Faruk Turtay,Konyaspor,Eyupspor,1,1,18,10,4,2,5,2,7,14,0,2,0,0,,,full_time
+T1_20260119_BESIKTAS_KAYSERIS,2025,2026-01-19,,Ozan Ergun,Besiktas,Kayserispor,1,0,31,9,9,3,9,2,12,15,2,4,0,0,,,full_time
+T1_20260119_GOZTEP_RIZESPOR,2025,2026-01-19,,Ali Sansalan,Goztep,Rizespor,3,1,13,16,7,5,3,9,15,8,3,1,0,0,,,full_time
+T1_20260123_TRABZONS_KASIMPAS,2025,2026-01-23,,Ali Yilmaz,Trabzonspor,Kasimpasa,2,1,14,6,3,2,3,3,18,13,2,2,0,1,,,full_time
+T1_20260124_KAYSERIS_BUYUKSEH,2025,2026-01-24,,Batuhan Kolak,Kayserispor,Buyuksehyr,0,3,7,13,2,7,10,4,8,18,1,0,0,0,,,full_time
+T1_20260124_SAMSUNSP_KOCAELIS,2025,2026-01-24,,Yigit Arslan,Samsunspor,Kocaelispor,0,0,16,7,1,1,9,1,13,14,1,2,0,0,,,full_time
+T1_20260124_KARAGUMR_GALATASA,2025,2026-01-24,,Atilla Karaoglan,Karagumruk,Galatasaray,1,3,10,11,3,4,2,6,8,13,0,2,0,0,,,full_time
+T1_20260125_GAZIANTE_KONYASPO,2025,2026-01-25,,Kadir Saglam,Gaziantep,Konyaspor,1,1,15,11,2,6,10,4,16,15,6,3,0,0,,,full_time
+T1_20260125_ANTALYAS_GENCLERB,2025,2026-01-25,,Resat Onur Coskunses,Antalyaspor,Genclerbirligi,2,1,11,12,3,2,8,2,16,20,2,3,0,0,,,full_time
+T1_20260125_RIZESPOR_ALANYASP,2025,2026-01-25,,Halil Meler,Rizespor,Alanyaspor,1,1,6,23,3,3,4,8,14,8,2,5,1,1,,,full_time
+T1_20260125_FENERBAH_GOZTEP,2025,2026-01-25,,Cihan Aydin,Fenerbahce,Goztep,1,1,21,14,5,4,8,4,8,22,3,4,0,0,,,full_time
+T1_20260126_EYUPSPOR_BESIKTAS,2025,2026-01-26,,Yasin Kol,Eyupspor,Besiktas,2,2,15,17,4,9,3,5,10,14,3,1,0,0,,,full_time
+T1_20260130_ANTALYAS_TRABZONS,2025,2026-01-30,,Oguzhan Çakir,Antalyaspor,Trabzonspor,1,1,4,14,2,4,3,9,19,12,1,2,0,0,,,full_time
+T1_20260130_KASIMPAS_SAMSUNSP,2025,2026-01-30,,Cagdas Altay,Kasimpasa,Samsunspor,0,1,11,8,1,3,4,1,21,22,2,1,0,0,,,full_time
+T1_20260131_ALANYASP_EYUPSPOR,2025,2026-01-31,,Oguzhan Aksu,Alanyaspor,Eyupspor,1,3,17,13,6,6,2,3,10,6,2,1,0,0,,,full_time
+T1_20260131_BUYUKSEH_RIZESPOR,2025,2026-01-31,,Yigit Arslan,Buyuksehyr,Rizespor,2,2,10,13,4,6,4,4,15,10,1,0,0,0,,,full_time
+T1_20260131_BESIKTAS_KONYASPO,2025,2026-01-31,,Batuhan Kolak,Besiktas,Konyaspor,2,1,22,9,10,2,8,2,16,22,2,6,1,0,,,full_time
+T1_20260131_GOZTEP_KARAGUMR,2025,2026-01-31,,Omer Tolga Guldibi,Goztep,Karagumruk,2,1,19,8,7,3,6,3,20,14,3,5,0,0,,,full_time
+T1_20260201_GENCLERB_GAZIANTE,2025,2026-02-01,,Erdem Mertoglu,Genclerbirligi,Gaziantep,2,1,13,14,6,5,3,2,18,13,6,1,0,0,,,full_time
+T1_20260201_GALATASA_KAYSERIS,2025,2026-02-01,,Adnan Deniz Kayatepe,Galatasaray,Kayserispor,4,0,23,9,9,3,6,4,13,11,2,5,0,0,,,full_time
+T1_20260202_KOCAELIS_FENERBAH,2025,2026-02-02,,Alper Akarsu,Kocaelispor,Fenerbahce,0,2,12,9,1,5,8,3,17,14,2,3,0,0,,,full_time
+T1_20260207_KARAGUMR_ANTALYAS,2025,2026-02-07,,Cihan Aydin,Karagumruk,Antalyaspor,1,0,16,9,5,2,9,4,22,13,2,5,0,0,,,full_time
+T1_20260207_SAMSUNSP_TRABZONS,2025,2026-02-07,,Alper Akarsu,Samsunspor,Trabzonspor,0,3,11,17,0,9,8,1,14,12,2,1,0,0,,,full_time
+T1_20260208_EYUPSPOR_BUYUKSEH,2025,2026-02-08,,Halil Meler,Eyupspor,Buyuksehyr,1,2,6,26,2,11,0,7,9,15,1,1,0,0,,,full_time
+T1_20260208_KONYASPO_GOZTEP,2025,2026-02-08,,Yasin Kol,Konyaspor,Goztep,0,0,11,7,4,1,4,3,9,15,2,4,0,0,,,full_time
+T1_20260208_RIZESPOR_GALATASA,2025,2026-02-08,,Ozan Ergun,Rizespor,Galatasaray,0,3,15,19,4,5,3,3,11,13,1,1,0,0,,,full_time
+T1_20260208_BESIKTAS_ALANYASP,2025,2026-02-08,,Oguzhan Çakir,Besiktas,Alanyaspor,2,2,20,7,8,3,3,3,13,15,2,4,0,0,,,full_time
+T1_20260209_KAYSERIS_KOCAELIS,2025,2026-02-09,,Kadir Saglam,Kayserispor,Kocaelispor,1,2,20,10,3,4,8,2,17,14,4,1,0,0,,,full_time
+T1_20260209_FENERBAH_GENCLERB,2025,2026-02-09,,Ali Sansalan,Fenerbahce,Genclerbirligi,3,1,19,13,7,3,7,9,9,12,2,2,0,0,,,full_time
+T1_20260209_GAZIANTE_KASIMPAS,2025,2026-02-09,,Mehmet Türkmen,Gaziantep,Kasimpasa,2,1,4,9,2,1,1,7,15,21,3,2,1,0,,,full_time
+T1_20260213_ANTALYAS_SAMSUNSP,2025,2026-02-13,,Adnan Deniz Kayatepe,Antalyaspor,Samsunspor,3,1,13,13,5,3,4,10,17,10,5,1,0,0,,,full_time
+T1_20260213_GALATASA_EYUPSPOR,2025,2026-02-13,,Cagdas Altay,Galatasaray,Eyupspor,5,1,21,6,9,3,12,4,13,13,0,2,0,1,,,full_time
+T1_20260214_GENCLERB_RIZESPOR,2025,2026-02-14,,Omer Tolga Guldibi,Genclerbirligi,Rizespor,2,2,12,15,4,6,4,11,17,14,3,4,0,0,,,full_time
+T1_20260214_ALANYASP_KONYASPO,2025,2026-02-14,,Ali Yilmaz,Alanyaspor,Konyaspor,2,1,19,9,6,2,4,3,10,17,2,4,0,0,,,full_time
+T1_20260214_TRABZONS_FENERBAH,2025,2026-02-14,,Halil Meler,Trabzonspor,Fenerbahce,2,3,17,9,8,3,7,7,16,14,4,5,0,0,,,full_time
+T1_20260215_KOCAELIS_GAZIANTE,2025,2026-02-15,,Fatih Tokail,Kocaelispor,Gaziantep,3,0,14,7,7,3,4,2,25,17,3,5,0,1,,,full_time
+T1_20260215_GOZTEP_KAYSERIS,2025,2026-02-15,,Alper Akarsu,Goztep,Kayserispor,0,0,17,10,4,3,6,3,14,9,2,1,0,0,,,full_time
+T1_20260215_BUYUKSEH_BESIKTAS,2025,2026-02-15,,Mehmet Türkmen,Buyuksehyr,Besiktas,2,3,14,13,6,4,6,3,12,13,2,2,0,0,,,full_time
+T1_20260216_KASIMPAS_KARAGUMR,2025,2026-02-16,,Batuhan Kolak,Kasimpasa,Karagumruk,3,2,12,11,6,4,2,3,20,8,5,2,0,0,,,full_time
+T1_20260220_RIZESPOR_KOCAELIS,2025,2026-02-20,,Mehmet Türkmen,Rizespor,Kocaelispor,2,0,11,13,5,1,2,6,14,19,1,3,0,0,,,full_time
+T1_20260221_EYUPSPOR_GENCLERB,2025,2026-02-21,,Ömer Faruk Turtay,Eyupspor,Genclerbirligi,1,0,10,13,7,4,3,4,13,18,1,2,0,0,,,full_time
+T1_20260221_ALANYASP_BUYUKSEH,2025,2026-02-21,,Kadir Saglam,Alanyaspor,Buyuksehyr,1,2,13,13,2,3,6,2,14,18,5,5,0,0,,,full_time
+T1_20260221_KONYASPO_GALATASA,2025,2026-02-21,,Atilla Karaoglan,Konyaspor,Galatasaray,2,0,9,6,2,2,3,4,13,8,4,2,0,0,,,full_time
+T1_20260222_KAYSERIS_ANTALYAS,2025,2026-02-22,,Halil Meler,Kayserispor,Antalyaspor,1,0,15,11,5,3,5,5,12,10,3,1,0,0,,,full_time
+T1_20260222_GAZIANTE_TRABZONS,2025,2026-02-22,,Cagdas Altay,Gaziantep,Trabzonspor,1,2,15,13,7,4,11,4,11,16,1,1,0,0,,,full_time
+T1_20260222_BESIKTAS_GOZTEP,2025,2026-02-22,,Ozan Ergun,Besiktas,Goztep,4,0,12,8,7,1,9,4,14,18,2,1,0,0,,,full_time
+T1_20260222_KARAGUMR_SAMSUNSP,2025,2026-02-22,,Oguzhan Çakir,Karagumruk,Samsunspor,0,0,12,7,5,0,5,1,14,15,1,1,0,0,,,full_time
+T1_20260223_FENERBAH_KASIMPAS,2025,2026-02-23,,Yasin Kol,Fenerbahce,Kasimpasa,1,1,21,5,5,3,8,1,9,16,3,7,0,1,,,full_time
+T1_20260227_BUYUKSEH_KONYASPO,2025,2026-02-27,,Oguzhan Aksu,Buyuksehyr,Konyaspor,2,0,12,11,4,2,5,7,14,16,3,1,0,0,,,full_time
+T1_20260227_TRABZONS_KARAGUMR,2025,2026-02-27,,Ali Yilmaz,Trabzonspor,Karagumruk,3,1,13,11,6,4,5,4,8,12,1,1,0,0,,,full_time
+T1_20260228_KASIMPAS_RIZESPOR,2025,2026-02-28,,Adnan Deniz Kayatepe,Kasimpasa,Rizespor,0,3,13,14,4,6,2,5,18,16,0,2,0,0,,,full_time
+T1_20260228_KOCAELIS_BESIKTAS,2025,2026-02-28,,Cihan Aydin,Kocaelispor,Besiktas,0,1,10,11,0,2,1,4,15,13,1,2,0,0,,,full_time
+T1_20260228_GALATASA_ALANYASP,2025,2026-02-28,,Ali Sansalan,Galatasaray,Alanyaspor,3,1,14,10,6,5,4,0,18,4,2,3,0,0,,,full_time
+T1_20260228_GOZTEP_EYUPSPOR,2025,2026-02-28,,Batuhan Kolak,Goztep,Eyupspor,0,0,12,6,3,1,5,2,16,10,3,1,0,0,,,full_time
+T1_20260301_GENCLERB_KAYSERIS,2025,2026-03-01,,Umit Ozturk,Genclerbirligi,Kayserispor,0,0,10,10,3,2,3,6,14,15,1,1,0,0,,,full_time
+T1_20260301_ANTALYAS_FENERBAH,2025,2026-03-01,,Alper Akarsu,Antalyaspor,Fenerbahce,2,2,10,14,4,5,3,14,11,10,0,0,0,0,,,full_time
+T1_20260301_SAMSUNSP_GAZIANTE,2025,2026-03-01,,Mehmet Türkmen,Samsunspor,Gaziantep,0,0,12,6,3,0,6,2,16,13,1,3,0,0,,,full_time
+T1_20260307_BUYUKSEH_GOZTEP,2025,2026-03-07,,Yasin Kol,Buyuksehyr,Goztep,2,1,7,23,4,9,3,5,8,14,1,2,0,0,,,full_time
+T1_20260307_BESIKTAS_GALATASA,2025,2026-03-07,,Ozan Ergun,Besiktas,Galatasaray,0,1,24,12,7,4,8,4,10,15,3,7,0,1,,,full_time
+T1_20260308_GAZIANTE_KARAGUMR,2025,2026-03-08,,Omer Tolga Guldibi,Gaziantep,Karagumruk,1,1,14,14,7,7,6,12,14,15,3,1,0,0,,,full_time
+T1_20260308_RIZESPOR_ANTALYAS,2025,2026-03-08,,Oguzhan Aksu,Rizespor,Antalyaspor,1,0,13,10,7,4,2,1,12,17,3,1,0,0,,,full_time
+T1_20260308_KONYASPO_KASIMPAS,2025,2026-03-08,,Umit Ozturk,Konyaspor,Kasimpasa,1,1,11,6,4,2,4,3,13,19,5,3,0,0,,,full_time
+T1_20260308_FENERBAH_SAMSUNSP,2025,2026-03-08,,Oguzhan Çakir,Fenerbahce,Samsunspor,3,2,14,12,5,5,7,6,11,25,2,6,0,0,,,full_time
+T1_20260309_EYUPSPOR_KOCAELIS,2025,2026-03-09,,Gurcan Hasova,Eyupspor,Kocaelispor,0,1,11,5,3,3,3,3,13,21,4,2,0,0,,,full_time
+T1_20260309_ALANYASP_GENCLERB,2025,2026-03-09,,Resat Onur Coskunses,Alanyaspor,Genclerbirligi,0,0,18,3,7,0,9,2,11,5,1,2,0,0,,,full_time
+T1_20260309_KAYSERIS_TRABZONS,2025,2026-03-09,,Cihan Aydin,Kayserispor,Trabzonspor,1,3,14,18,6,5,6,8,8,9,4,0,1,0,,,full_time
+T1_20260313_ANTALYAS_GAZIANTE,2025,2026-03-13,,Gurcan Hasova,Antalyaspor,Gaziantep,1,4,12,12,4,8,5,6,15,18,4,4,0,0,,,full_time
+T1_20260313_KARAGUMR_FENERBAH,2025,2026-03-13,,Mehmet Türkmen,Karagumruk,Fenerbahce,2,0,9,16,5,3,2,14,16,7,1,3,0,0,,,full_time
+T1_20260314_KOCAELIS_KONYASPO,2025,2026-03-14,,Cihan Aydin,Kocaelispor,Konyaspor,1,2,10,19,3,7,8,7,21,4,3,1,0,0,,,full_time
+T1_20260314_GALATASA_BUYUKSEH,2025,2026-03-14,,Batuhan Kolak,Galatasaray,Buyuksehyr,3,0,19,7,6,3,9,3,13,12,0,2,0,1,,,full_time
+T1_20260314_GOZTEP_ALANYASP,2025,2026-03-14,,Asen Albayrak,Goztep,Alanyaspor,2,2,13,17,5,3,5,8,19,7,3,3,0,0,,,full_time
+T1_20260314_TRABZONS_RIZESPOR,2025,2026-03-14,,Cagdas Altay,Trabzonspor,Rizespor,1,0,10,11,3,3,8,4,11,14,0,2,0,0,,,full_time
+T1_20260315_KASIMPAS_EYUPSPOR,2025,2026-03-15,,Ali Yilmaz,Kasimpasa,Eyupspor,1,0,9,8,2,1,2,2,19,13,3,2,0,0,,,full_time
+T1_20260315_GENCLERB_BESIKTAS,2025,2026-03-15,,Yasin Kol,Genclerbirligi,Besiktas,0,2,11,24,4,7,6,10,6,10,2,1,1,0,,,full_time
+T1_20260315_SAMSUNSP_KAYSERIS,2025,2026-03-15,,Adnan Deniz Kayatepe,Samsunspor,Kayserispor,2,1,18,11,8,2,7,8,13,14,1,0,0,0,,,full_time
+T1_20260317_FENERBAH_GAZIANTE,2025,2026-03-17,,Kadir Saglam,Fenerbahce,Gaziantep,4,1,18,11,8,4,11,7,10,14,1,0,0,0,,,full_time
+T1_20260318_ALANYASP_KOCAELIS,2025,2026-03-18,,Yigit Arslan,Alanyaspor,Kocaelispor,5,0,10,6,6,1,3,3,14,14,0,3,0,0,,,full_time
+T1_20260318_BUYUKSEH_ANTALYAS,2025,2026-03-18,,Resat Onur Coskunses,Buyuksehyr,Antalyaspor,0,0,17,7,6,4,2,3,12,18,3,4,0,0,,,full_time
+T1_20260318_EYUPSPOR_TRABZONS,2025,2026-03-18,,Oguzhan Çakir,Eyupspor,Trabzonspor,0,1,7,10,1,3,1,5,17,15,3,1,0,0,,,full_time
+T1_20260319_KAYSERIS_KARAGUMR,2025,2026-03-19,,Halil Meler,Kayserispor,Karagumruk,1,0,16,6,5,1,3,1,21,8,2,1,0,1,,,full_time
+T1_20260319_BESIKTAS_KASIMPAS,2025,2026-03-19,,Batuhan Kolak,Besiktas,Kasimpasa,2,1,14,6,6,1,2,3,20,14,3,5,0,0,,,full_time
+T1_20260319_KONYASPO_GENCLERB,2025,2026-03-19,,Ali Yilmaz,Konyaspor,Genclerbirligi,1,0,14,3,6,1,7,3,11,13,2,1,0,0,,,full_time
+T1_20260404_GENCLERB_GOZTEP,2025,2026-04-04,,Batuhan Kolak,Genclerbirligi,Goztep,0,2,11,9,0,3,6,5,14,17,3,4,0,0,,,full_time
+T1_20260404_KASIMPAS_KAYSERIS,2025,2026-04-04,,Mehmet Türkmen,Kasimpasa,Kayserispor,2,0,8,5,3,1,1,10,18,14,1,2,1,0,,,full_time
+T1_20260404_GAZIANTE_ALANYASP,2025,2026-04-04,,Atilla Karaoglan,Gaziantep,Alanyaspor,1,1,15,8,5,3,2,2,16,20,2,3,0,0,,,full_time
+T1_20260404_TRABZONS_GALATASA,2025,2026-04-04,,Cihan Aydin,Trabzonspor,Galatasaray,2,1,13,19,4,3,3,10,12,15,4,4,0,1,,,full_time
+T1_20260405_KARAGUMR_RIZESPOR,2025,2026-04-05,,Yigit Arslan,Karagumruk,Rizespor,2,1,10,11,5,2,0,3,15,21,1,2,0,0,,,full_time
+T1_20260405_SAMSUNSP_KONYASPO,2025,2026-04-05,,Halil Meler,Samsunspor,Konyaspor,2,2,18,9,7,2,8,2,12,14,1,4,0,1,,,full_time
+T1_20260405_ANTALYAS_EYUPSPOR,2025,2026-04-05,,Kadir Saglam,Antalyaspor,Eyupspor,3,0,20,8,6,0,8,4,24,13,5,7,0,1,,,full_time
+T1_20260405_FENERBAH_BESIKTAS,2025,2026-04-05,,Yasin Kol,Fenerbahce,Besiktas,1,0,13,14,6,2,10,5,13,19,3,5,0,0,,,full_time
+T1_20260406_KOCAELIS_BUYUKSEH,2025,2026-04-06,,Ali Yilmaz,Kocaelispor,Buyuksehyr,0,0,11,13,1,2,1,8,10,7,0,1,0,0,,,full_time
+T1_20260408_GOZTEP_GALATASA,2025,2026-04-08,,Alper Akarsu,Goztep,Galatasaray,1,3,17,7,6,4,4,2,13,9,0,1,0,0,,,full_time
+T1_20260409_RIZESPOR_SAMSUNSP,2025,2026-04-09,,Atilla Karaoglan,Rizespor,Samsunspor,4,1,13,15,6,4,5,11,16,16,2,1,0,0,,,full_time
+T1_20260410_BESIKTAS_ANTALYAS,2025,2026-04-10,,Adnan Deniz Kayatepe,Besiktas,Antalyaspor,4,2,21,11,12,4,10,6,13,11,1,2,0,0,,,full_time
+T1_20260411_BUYUKSEH_GENCLERB,2025,2026-04-11,,Ali Sansalan,Buyuksehyr,Genclerbirligi,3,0,21,12,10,3,4,2,19,14,2,1,0,0,,,full_time
+T1_20260411_ALANYASP_TRABZONS,2025,2026-04-11,,Mehmet Türkmen,Alanyaspor,Trabzonspor,1,1,8,17,2,3,2,5,8,13,3,1,0,0,,,full_time
+T1_20260411_KAYSERIS_FENERBAH,2025,2026-04-11,,Ali Yilmaz,Kayserispor,Fenerbahce,0,4,11,18,3,7,4,5,19,11,3,3,0,0,,,full_time
+T1_20260412_KONYASPO_KARAGUMR,2025,2026-04-12,,Oguzhan Aksu,Konyaspor,Karagumruk,3,0,10,11,7,3,3,4,16,8,1,1,0,0,,,full_time
+T1_20260412_GOZTEP_KASIMPAS,2025,2026-04-12,,Cagdas Altay,Goztep,Kasimpasa,3,3,18,8,6,4,4,2,15,12,3,5,0,1,,,full_time
+T1_20260412_GALATASA_KOCAELIS,2025,2026-04-12,,Oguzhan Çakir,Galatasaray,Kocaelispor,1,1,13,8,6,3,4,1,15,13,0,1,0,0,,,full_time
+T1_20260413_EYUPSPOR_SAMSUNSP,2025,2026-04-13,,Yasin Kol,Eyupspor,Samsunspor,1,2,9,13,2,4,2,7,11,14,4,3,1,0,,,full_time
+T1_20260413_RIZESPOR_GAZIANTE,2025,2026-04-13,,Ozan Ergun,Rizespor,Gaziantep,2,1,24,10,7,6,9,1,13,17,2,4,0,0,,,full_time
+T1_20260417_ANTALYAS_KONYASPO,2025,2026-04-17,,Abdullah Taskinsoy,Antalyaspor,Konyaspor,0,2,13,9,5,4,10,1,8,21,3,5,0,0,,,full_time
+T1_20260417_FENERBAH_RIZESPOR,2025,2026-04-17,,Adnan Deniz Kayatepe,Fenerbahce,Rizespor,2,2,15,6,5,3,7,3,14,16,1,7,0,1,,,full_time
+T1_20260418_KARAGUMR_EYUPSPOR,2025,2026-04-18,,Cihan Aydin,Karagumruk,Eyupspor,1,2,12,6,3,4,6,5,14,12,0,3,0,1,,,full_time
+T1_20260418_KOCAELIS_GOZTEP,2025,2026-04-18,,Ali Yilmaz,Kocaelispor,Goztep,1,1,21,7,4,3,9,0,11,23,5,7,1,0,,,full_time
+T1_20260418_GENCLERB_GALATASA,2025,2026-04-18,,Batuhan Kolak,Genclerbirligi,Galatasaray,1,2,11,9,3,2,2,4,11,14,2,2,0,0,,,full_time
+T1_20260419_KASIMPAS_ALANYASP,2025,2026-04-19,,Oguzhan Aksu,Kasimpasa,Alanyaspor,1,0,7,8,2,4,6,1,11,15,2,4,0,0,,,full_time
+T1_20260419_SAMSUNSP_BESIKTAS,2025,2026-04-19,,Gurcan Hasova,Samsunspor,Besiktas,2,1,14,14,5,3,1,7,17,4,5,2,0,0,,,full_time
+T1_20260419_TRABZONS_BUYUKSEH,2025,2026-04-19,,Alper Akarsu,Trabzonspor,Buyuksehyr,1,1,11,17,2,2,5,8,10,13,0,2,0,0,,,full_time
+T1_20260420_GAZIANTE_KAYSERIS,2025,2026-04-20,,Atilla Karaoglan,Gaziantep,Kayserispor,3,0,20,17,6,7,5,3,10,11,2,3,0,0,,,full_time
+T1_20260424_BUYUKSEH_KASIMPAS,2025,2026-04-24,,Yigit Arslan,Buyuksehyr,Kasimpasa,4,0,14,5,8,2,6,2,13,8,3,1,0,1,,,full_time
+T1_20260425_EYUPSPOR_GAZIANTE,2025,2026-04-25,,Resat Onur Coskunses,Eyupspor,Gaziantep,3,0,14,11,5,3,6,5,12,12,2,2,0,0,,,full_time
+T1_20260425_KAYSERIS_RIZESPOR,2025,2026-04-25,,Gurcan Hasova,Kayserispor,Rizespor,2,0,17,12,4,1,8,6,15,16,3,2,0,0,,,full_time
+T1_20260425_GOZTEP_ANTALYAS,2025,2026-04-25,,Oguzhan Çakir,Goztep,Antalyaspor,2,0,16,19,8,4,4,3,24,6,2,0,0,0,,,full_time
+T1_20260426_GENCLERB_KOCAELIS,2025,2026-04-26,,Mehmet Türkmen,Genclerbirligi,Kocaelispor,1,0,8,7,2,0,1,2,14,12,1,1,0,0,,,full_time
+T1_20260426_GALATASA_FENERBAH,2025,2026-04-26,,Yasin Kol,Galatasaray,Fenerbahce,3,0,21,5,8,1,6,4,16,13,5,6,0,1,,,full_time
+T1_20260427_ALANYASP_SAMSUNSP,2025,2026-04-27,,Ozan Ergun,Alanyaspor,Samsunspor,2,3,17,12,5,7,12,5,11,18,2,3,0,0,,,full_time
+T1_20260427_BESIKTAS_KARAGUMR,2025,2026-04-27,,Batuhan Kolak,Besiktas,Karagumruk,0,0,20,12,7,3,5,2,12,15,2,3,0,0,,,full_time
+T1_20260427_KONYASPO_TRABZONS,2025,2026-04-27,,Halil Meler,Konyaspor,Trabzonspor,2,1,12,23,6,3,7,5,12,4,4,0,0,0,,,full_time
+T1_20260501_RIZESPOR_KONYASPO,2025,2026-05-01,,Ömer Faruk Turtay,Rizespor,Konyaspor,3,2,15,11,7,5,1,2,12,17,1,2,0,0,,,full_time
+T1_20260501_GAZIANTE_BESIKTAS,2025,2026-05-01,,Abdullah Taskinsoy,Gaziantep,Besiktas,0,2,17,12,4,5,8,2,5,15,1,0,0,0,,,full_time
+T1_20260502_FENERBAH_BUYUKSEH,2025,2026-05-02,,Oguzhan Aksu,Fenerbahce,Buyuksehyr,3,1,22,15,9,4,10,2,13,3,2,2,0,0,,,full_time
+T1_20260502_SAMSUNSP_GALATASA,2025,2026-05-02,,Resat Onur Coskunses,Samsunspor,Galatasaray,4,1,13,13,8,3,3,6,15,14,3,0,0,1,,,full_time
+T1_20260502_TRABZONS_GOZTEP,2025,2026-05-02,,Ozan Ergun,Trabzonspor,Goztep,1,1,10,18,4,2,4,3,14,22,6,4,1,0,,,full_time
+T1_20260503_ANTALYAS_ALANYASP,2025,2026-05-03,,Atilla Karaoglan,Antalyaspor,Alanyaspor,0,0,7,8,1,2,3,8,10,15,4,5,0,0,,,full_time
+T1_20260503_KARAGUMR_GENCLERB,2025,2026-05-03,,Oguzhan Çakir,Karagumruk,Genclerbirligi,1,0,6,13,2,4,1,6,13,9,2,2,0,0,,,full_time
+T1_20260503_KASIMPAS_KOCAELIS,2025,2026-05-03,,Yasin Kol,Kasimpasa,Kocaelispor,1,1,13,5,4,1,6,5,14,17,0,1,0,0,,,full_time
+T1_20260503_KAYSERIS_EYUPSPOR,2025,2026-05-03,,Mehmet Türkmen,Kayserispor,Eyupspor,1,1,21,11,5,4,9,3,12,16,0,0,0,0,,,full_time
+T1_20260509_ALANYASP_KAYSERIS,2025,2026-05-09,,Yasin Kol,Alanyaspor,Kayserispor,3,1,13,19,8,9,1,7,13,15,2,2,0,0,,,full_time
+T1_20260509_BESIKTAS_TRABZONS,2025,2026-05-09,,Oguzhan Çakir,Besiktas,Trabzonspor,1,2,21,10,5,6,6,3,12,13,1,2,0,0,,,full_time
+T1_20260509_BUYUKSEH_SAMSUNSP,2025,2026-05-09,,Gurcan Hasova,Buyuksehyr,Samsunspor,3,0,19,9,6,1,2,5,13,13,2,2,0,0,,,full_time
+T1_20260509_EYUPSPOR_RIZESPOR,2025,2026-05-09,,Halil Meler,Eyupspor,Rizespor,4,0,11,14,6,4,3,6,8,10,0,0,0,0,,,full_time
+T1_20260509_GALATASA_ANTALYAS,2025,2026-05-09,,Cagdas Altay,Galatasaray,Antalyaspor,4,2,23,8,9,2,6,1,10,15,4,3,0,0,,,full_time
+T1_20260509_GENCLERB_KASIMPAS,2025,2026-05-09,,Cihan Aydin,Genclerbirligi,Kasimpasa,3,2,14,10,8,4,5,4,11,24,4,10,0,1,,,full_time
+T1_20260509_GOZTEP_GAZIANTE,2025,2026-05-09,,Batuhan Kolak,Goztep,Gaziantep,2,1,19,14,6,2,8,7,21,10,2,2,0,0,,,full_time
+T1_20260509_KOCAELIS_KARAGUMR,2025,2026-05-09,,Adnan Deniz Kayatepe,Kocaelispor,Karagumruk,0,1,8,6,0,1,3,3,13,13,2,0,0,0,,,full_time
+T1_20260509_KONYASPO_FENERBAH,2025,2026-05-09,,Atilla Karaoglan,Konyaspor,Fenerbahce,0,3,10,23,2,11,6,2,16,7,4,2,0,0,,,full_time
+T1_20260515_RIZESPOR_BESIKTAS,2025,2026-05-15,,Asen Albayrak,Rizespor,Besiktas,2,2,22,23,5,9,8,3,7,11,2,3,0,0,,,full_time
+T1_20260516_KARAGUMR_ALANYASP,2025,2026-05-16,,Oguzhan Aksu,Karagumruk,Alanyaspor,2,1,8,11,4,4,0,4,12,13,1,0,0,0,,,full_time
+T1_20260516_GAZIANTE_BUYUKSEH,2025,2026-05-16,,Ömer Faruk Turtay,Gaziantep,Buyuksehyr,1,2,11,9,5,4,6,3,12,19,3,2,0,0,,,full_time
+T1_20260516_SAMSUNSP_GOZTEP,2025,2026-05-16,,Umit Ozturk,Samsunspor,Goztep,3,0,14,22,9,5,0,4,10,18,3,3,0,1,,,full_time
+T1_20260517_KAYSERIS_KONYASPO,2025,2026-05-17,,Melek Dakan,Kayserispor,Konyaspor,2,1,15,16,10,3,4,3,10,12,0,2,0,1,,,full_time
+T1_20260517_ANTALYAS_KOCAELIS,2025,2026-05-17,,Halil Meler,Antalyaspor,Kocaelispor,1,0,16,7,5,1,2,4,21,21,6,6,0,0,,,full_time
+T1_20260517_FENERBAH_EYUPSPOR,2025,2026-05-17,,Mehmet Türkmen,Fenerbahce,Eyupspor,3,3,19,6,7,3,6,0,9,14,5,3,0,0,,,full_time
+T1_20260517_KASIMPAS_GALATASA,2025,2026-05-17,,Adnan Deniz Kayatepe,Kasimpasa,Galatasaray,1,0,5,12,3,5,2,7,9,6,0,1,0,0,,,full_time
+T1_20260517_TRABZONS_GENCLERB,2025,2026-05-17,,Atilla Karaoglan,Trabzonspor,Genclerbirligi,0,3,11,13,4,6,5,3,13,14,1,1,0,0,,,full_time

@@ -98,7 +98,8 @@ FORTUNA_LEAGUES = {"anglicko/1-anglicko-1": "premier_league", "germany-1/1-nemec
                    "spanielsko-6/1-spanielsko-2": "la_liga", "taliansko-5/1-taliansko-2": "serie_a",
                    "francuzsko-6/1-francuzsko-1": "ligue1", "holandsko/1-holandsko": "eredivisie",
                    "portugal/1-portugalsko-1": "primeira_liga", "cesko-3/1-cesko-1": "chanceliga",
-                   "slovensko-6/1-slovensko-2": "nikeliga"}
+                   "slovensko-6/1-slovensko-2": "nikeliga",
+                   "turecko-3/1-turecko-1": "super_lig", "norsko-5/1-norsko-1": "eliteserien"}
 
 
 def _name_tokens(name: str, aliases: dict) -> set:

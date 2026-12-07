@@ -1,6 +1,5 @@
 match_id,date,round,home_team,away_team,referee,status
-I1_20261207_VENEZIA_SASSUOLO,2026-12-07 18:30,14,Venezia,Sassuolo,,pre_match
-I1_20261207_FIORENTI_CAGLIARI,2026-12-07 20:45,14,Fiorentina,Cagliari,,pre_match
+I1_20261207_FIORENTI_CAGLIARI,2026-12-07 20:45,14,Fiorentina,Cagliari,Kevin Bonacina,pre_match
 I1_20261211_UDINESE_FROSINON,2026-12-11 20:45,15,Udinese,Frosinone,,pre_match
 I1_20261212_CAGLIARI_VENEZIA,2026-12-12 15:00,15,Cagliari,Venezia,,pre_match
 I1_20261212_LECCE_SASSUOLO,2026-12-12 18:00,15,Lecce,Sassuolo,,pre_match

@@ -1,6 +1,6 @@
 # Tipovací model: štatistické trhy
 
-Fauly, strely na bránu, rohy a žlté karty v 10 ligách. Kurzy Tipsport a Fortuna (Niké len ručne).
+Fauly, strely na bránu, rohy a žlté karty v 12 ligách. Kurzy Tipsport a Fortuna (Niké len ručne).
 Príkazy sa spúšťajú v koreni projektu.
 
 ## Týždenný postup
@@ -26,10 +26,20 @@ Mobilná stránka: `public/index.html` sa pred publikovaním upraví skriptom `m
 ## Doplnkové trhy
 
 Strely spolu a ofsajdy (`model/extra.py`, od 7. 12. 2026): tipy idú vždy len medzi sledované, v Streamlit appke nie sú.
-Ofsajdy má všetkých 10 líg: v piatich ligách z football-data.co.uk ich dopĺňa ESPN
+Ofsajdy: v ligách z football-data.co.uk ich dopĺňa ESPN
 (`scrapers/footballdata/offsides_espn.py`).
 V `kurzy_import.py` majú bloky kód `r` (strely) a `o` (ofsajdy). Kurzy na ne čítajú `tools/fortuna_api.js`
 a `tools/tipsport_zapasy.js` (pri Tipsporte spustiť túto kópiu, nie tú zo skillu).
+
+## Nórsko a Turecko (od 7. 12. 2026)
+
+- **Eliteserien** je celá z ESPN: `python -m scrapers.espn.season`. Hrá na kalendárny rok, priečinok
+  `eliteserien_2627` je sezóna 2026. Sezónu 2027 bude treba doriešiť pred jej začiatkom (marec 2027).
+- **Süper Lig**: štatistiky z football-data.co.uk (T1), ofsajdy, rozhodcovia a rozpis z ESPN.
+- ESPN pri novších zápasoch rozhodcov často neuvádza, dopĺňajú sa z flashscore.com.
+- ESPN za rok 2025 (a Nórsko do mája 2026) ofsajdy nemá a píše nuly; tie sa nechávajú prázdne.
+- Tipsport: čísla súťaží Nórsko 131, Turecko 142 (nie sú v zozname skillu).
+  Fortuna: `.../futbal/norsko-5` a `.../futbal/turecko-3`.
 
 ## Pravidlá počas zmrazenia
 

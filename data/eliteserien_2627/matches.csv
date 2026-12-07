@@ -1,0 +1,233 @@
+match_id,season,date,round,referee,home_team,away_team,home_score,away_score,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_corners,away_corners,home_fouls,away_fouls,home_yellow,away_yellow,home_red,away_red,home_offsides,away_offsides,status
+NOR_401843275,2026,2026-03-14,,Marius Hansen Grotta,Hamarkameratene,Viking FK,2,1,11,18,4,4,6,12,14,14,3,2,0,0,,,full_time
+NOR_401843276,2026,2026-03-14,,Tore Hansen,Molde,Rosenborg,2,0,13,9,4,2,5,4,14,13,1,4,0,0,,,full_time
+NOR_401843277,2026,2026-03-15,,Usman Aslam,Kristiansund BK,SK Brann,3,2,18,15,4,6,6,11,12,13,4,2,0,0,,,full_time
+NOR_401843279,2026,2026-03-15,,Christian Moen,KFUM Oslo,IK Start,2,0,16,5,6,2,4,2,13,13,1,2,0,0,,,full_time
+NOR_401843280,2026,2026-03-15,,Espen Eskas,Aalesund,Lillestrom,1,3,14,18,7,7,3,7,12,9,1,1,0,0,,,full_time
+NOR_401843281,2026,2026-03-15,,Rohit Saggi,Vålerenga,Sandefjord,1,0,12,17,5,5,7,7,11,7,0,1,0,0,,,full_time
+NOR_401843282,2026,2026-03-15,,Daniel Higraff,Tromso,Fredrikstad,4,0,16,6,9,1,6,2,12,4,0,1,0,0,,,full_time
+NOR_401843283,2026,2026-03-21,,Stian Røvig Sletner,IK Start,Aalesund,1,1,16,10,4,3,11,2,14,13,1,2,0,0,,,full_time
+NOR_401843284,2026,2026-03-21,,Sivert Amland,Viking FK,Molde,4,1,12,12,6,5,3,9,20,15,3,0,0,1,,,full_time
+NOR_401843285,2026,2026-03-22,,Sigurd Smehus Kringstad,Rosenborg,Vålerenga,0,2,12,10,0,6,16,6,9,19,1,2,0,0,,,full_time
+NOR_401843287,2026,2026-03-22,,Svein Tore Sinnes,Fredrikstad,KFUM Oslo,3,1,15,13,8,8,5,5,7,11,0,2,0,0,,,full_time
+NOR_401843288,2026,2026-03-22,,Marius Lien,Sandefjord,Sarpsborg FK,0,2,16,8,6,6,10,6,18,7,2,1,0,0,,,full_time
+NOR_401843289,2026,2026-03-22,,Rohit Saggi,SK Brann,Tromso,1,2,10,13,3,6,6,9,12,12,1,3,0,0,,,full_time
+NOR_401843291,2026,2026-04-06,,Tore Hansen,Vålerenga,Viking FK,0,1,16,18,2,6,10,6,7,14,2,4,1,0,,,full_time
+NOR_401843292,2026,2026-04-06,,Stian Røvig Sletner,Hamarkameratene,SK Brann,1,5,15,20,5,9,7,6,11,10,1,0,0,0,,,full_time
+NOR_401843293,2026,2026-04-06,,Marius Lien,Kristiansund BK,Bodo/Glimt,0,3,6,15,3,9,0,6,9,6,2,1,0,0,,,full_time
+NOR_401843294,2026,2026-04-06,,Svein Tore Sinnes,Molde,Lillestrom,0,1,12,16,3,4,6,4,22,14,1,2,0,0,,,full_time
+NOR_401843295,2026,2026-04-06,,Usman Aslam,Sarpsborg FK,IK Start,1,1,17,6,5,1,7,2,8,15,0,3,0,0,,,full_time
+NOR_401843296,2026,2026-04-06,,Ola Hobber Nilsen,Tromso,Rosenborg,2,0,19,2,6,0,7,0,8,8,0,3,0,0,,,full_time
+NOR_401843297,2026,2026-04-07,,Kristoffer Hagenes,Aalesund,Fredrikstad,2,3,15,9,6,5,3,5,18,14,4,2,0,0,,,full_time
+NOR_401843298,2026,2026-04-07,,Marius Hansen Grotta,KFUM Oslo,Sandefjord,1,2,8,14,1,6,9,5,7,14,1,3,0,0,,,full_time
+NOR_401843299,2026,2026-04-11,,Rohit Saggi,Lillestrom,IK Start,3,1,12,11,5,5,3,5,8,17,2,4,0,0,,,full_time
+NOR_401843300,2026,2026-04-11,,Stian Røvig Sletner,Tromso,Kristiansund BK,2,0,16,7,5,2,9,0,9,12,0,2,0,0,,,full_time
+NOR_401843301,2026,2026-04-11,,Espen Eskas,Viking FK,Bodo/Glimt,5,0,17,6,10,1,3,7,10,9,2,1,0,0,,,full_time
+NOR_401843302,2026,2026-04-12,,Christian Moen,Rosenborg,Sarpsborg FK,2,1,16,13,6,4,7,4,10,8,3,1,0,0,,,full_time
+NOR_401843303,2026,2026-04-12,,Mischa Huru,Aalesund,KFUM Oslo,2,2,14,17,4,7,8,3,13,10,2,2,0,0,,,full_time
+NOR_401843304,2026,2026-04-12,,Sivert Amland,Fredrikstad,Vålerenga,1,1,18,18,3,5,7,2,13,11,2,3,0,0,,,full_time
+NOR_401843305,2026,2026-04-12,,Marius Lien,Molde,Hamarkameratene,4,1,14,8,6,3,2,6,11,15,3,2,1,0,,,full_time
+NOR_401843306,2026,2026-04-12,,Tore Hansen,SK Brann,Sandefjord,0,1,22,14,4,3,11,2,6,14,1,2,0,0,,,full_time
+NOR_401843278,2026,2026-04-15,,Ola Hobber Nilsen,Sarpsborg FK,Bodo/Glimt,1,1,15,16,8,4,4,7,7,7,1,2,0,0,,,full_time
+NOR_401843307,2026,2026-04-15,,Kristoffer Hagenes,Tromso,Lillestrom,0,0,12,10,6,6,6,5,19,8,1,2,0,0,,,full_time
+NOR_401843308,2026,2026-04-18,,Usman Aslam,Bodo/Glimt,Aalesund,3,0,22,10,9,4,11,1,9,6,0,1,0,0,,,full_time
+NOR_401843309,2026,2026-04-18,,Marius Hansen Grotta,Sandefjord,Rosenborg,0,0,18,16,7,7,7,11,17,12,3,1,0,0,,,full_time
+NOR_401843310,2026,2026-04-18,,Ola Hobber Nilsen,Viking FK,SK Brann,3,2,18,8,6,4,6,7,12,16,1,4,0,0,,,full_time
+NOR_401843311,2026,2026-04-19,,Sigurd Smehus Kringstad,Vålerenga,Lillestrom,0,2,18,15,3,6,13,6,10,7,3,5,0,0,,,full_time
+NOR_401843312,2026,2026-04-19,,Jørgen Haugen,Hamarkameratene,KFUM Oslo,4,0,13,12,6,2,0,3,15,12,1,0,0,1,,,full_time
+NOR_401843313,2026,2026-04-19,,Mischa Huru,Kristiansund BK,Fredrikstad,2,0,17,17,7,5,4,8,11,13,2,1,0,0,,,full_time
+NOR_401843314,2026,2026-04-19,,Svein Tore Sinnes,Sarpsborg FK,Tromso,0,1,11,12,3,6,10,3,14,9,0,1,0,0,,,full_time
+NOR_401843315,2026,2026-04-19,,Sivert Amland,IK Start,Molde,1,1,12,11,6,4,2,6,18,15,1,2,0,0,,,full_time
+NOR_401843316,2026,2026-04-25,,Sigurd Smehus Kringstad,Fredrikstad,Viking FK,1,2,12,15,3,5,3,6,10,11,0,2,0,0,,,full_time
+NOR_401843317,2026,2026-04-25,,Rohit Saggi,Rosenborg,SK Brann,1,1,9,12,2,5,7,11,11,17,1,3,0,0,,,full_time
+NOR_401843318,2026,2026-04-26,,Christian Moen,Molde,Vålerenga,5,1,18,10,7,7,2,5,6,7,1,1,0,0,,,full_time
+NOR_401843319,2026,2026-04-26,,Ola Hobber Nilsen,Aalesund,Kristiansund BK,1,1,20,11,7,6,10,8,14,10,2,3,0,0,,,full_time
+NOR_401843320,2026,2026-04-26,,Stian Røvig Sletner,Hamarkameratene,IK Start,2,1,12,12,4,2,5,1,11,14,1,1,0,0,,,full_time
+NOR_401843321,2026,2026-04-26,,Kristoffer Hagenes,KFUM Oslo,Sarpsborg FK,1,0,10,7,4,2,1,2,19,9,2,2,0,1,,,full_time
+NOR_401843322,2026,2026-04-26,,Marius Lien,Tromso,Sandefjord,3,1,13,12,5,3,10,6,9,13,0,0,0,0,,,full_time
+NOR_401843323,2026,2026-04-26,,Tore Hansen,Lillestrom,Bodo/Glimt,0,2,10,10,2,4,5,4,8,10,0,0,0,0,,,full_time
+NOR_401843324,2026,2026-04-29,,Sigurd Smehus Kringstad,Tromso,SK Brann,0,5,19,13,4,8,6,2,17,12,3,1,0,0,,,full_time
+NOR_401843325,2026,2026-04-30,,Ola Hobber Nilsen,Bodo/Glimt,IK Start,5,0,30,14,12,7,13,4,6,10,1,3,0,0,,,full_time
+NOR_401843326,2026,2026-05-01,,Sivert Amland,Viking FK,Rosenborg,3,0,19,10,6,3,7,3,13,15,2,3,0,0,,,full_time
+NOR_401843327,2026,2026-05-02,,Svein Tore Sinnes,SK Brann,Fredrikstad,3,1,18,8,4,3,3,2,13,11,1,1,0,0,,,full_time
+NOR_401843328,2026,2026-05-03,,Usman Aslam,Lillestrom,Sarpsborg FK,4,0,11,10,4,1,3,3,12,12,1,2,0,0,,,full_time
+NOR_401843329,2026,2026-05-03,,Christian Moen,Kristiansund BK,Hamarkameratene,1,1,10,7,5,1,4,3,6,14,2,2,0,0,,,full_time
+NOR_401843330,2026,2026-05-03,,Stian Røvig Sletner,Sandefjord,Aalesund,1,0,27,14,7,3,8,2,9,15,1,3,0,0,,,full_time
+NOR_401843331,2026,2026-05-03,,Jørgen Haugen,IK Start,Tromso,1,1,14,6,3,2,3,2,13,14,3,2,0,0,,,full_time
+NOR_401843332,2026,2026-05-03,,Espen Eskas,Vålerenga,KFUM Oslo,2,2,17,14,6,6,11,3,11,7,6,1,0,0,,,full_time
+NOR_401843333,2026,2026-05-04,,Rohit Saggi,Bodo/Glimt,Molde,0,1,26,4,8,3,11,1,10,12,0,3,0,0,,,full_time
+NOR_401843334,2026,2026-05-08,,Svein Tore Sinnes,Hamarkameratene,Vålerenga,1,0,6,18,3,3,1,6,10,12,0,4,0,0,,,full_time
+NOR_401843335,2026,2026-05-09,,Sivert Amland,Sarpsborg FK,Fredrikstad,2,1,12,6,3,2,11,3,15,20,4,4,0,0,,,full_time
+NOR_401843336,2026,2026-05-10,,Ola Hobber Nilsen,Rosenborg,Lillestrom,2,0,18,10,4,3,1,4,9,15,2,2,0,0,,,full_time
+NOR_401843337,2026,2026-05-10,,Marius Lien,KFUM Oslo,Viking FK,0,2,1,12,0,4,4,6,13,2,1,0,1,0,,,full_time
+NOR_401843338,2026,2026-05-10,,Mischa Huru,Sandefjord,Kristiansund BK,2,0,6,11,5,1,6,4,17,10,1,2,0,0,,,full_time
+NOR_401843340,2026,2026-05-10,,Kristoffer Hagenes,Tromso,Molde,2,0,18,13,6,3,5,4,11,8,2,2,0,0,,,full_time
+NOR_401843342,2026,2026-05-16,,Svein Tore Sinnes,SK Brann,KFUM Oslo,2,1,13,6,8,3,6,0,5,15,1,3,0,1,,,full_time
+NOR_401843343,2026,2026-05-16,,Espen Eskas,Lillestrom,Sandefjord,3,1,14,13,6,6,6,3,13,12,2,1,0,1,,,full_time
+NOR_401843344,2026,2026-05-16,,Kristoffer Hagenes,Viking FK,IK Start,6,3,16,9,8,5,12,2,12,13,2,3,0,0,,,full_time
+NOR_401843345,2026,2026-05-16,,Stian Røvig Sletner,Rosenborg,Aalesund,2,3,13,9,4,4,11,0,7,15,2,6,0,0,,,full_time
+NOR_401843346,2026,2026-05-16,,Sigurd Smehus Kringstad,Molde,Kristiansund BK,1,0,10,11,4,2,3,6,6,14,1,2,0,0,,,full_time
+NOR_401843347,2026,2026-05-16,,Rohit Saggi,Fredrikstad,Hamarkameratene,2,1,10,17,4,7,5,7,14,10,3,0,0,0,,,full_time
+NOR_401843348,2026,2026-05-16,,Tore Hansen,Bodo/Glimt,Tromso,5,0,20,2,10,2,4,1,12,10,0,1,0,1,,,full_time
+NOR_401843349,2026,2026-05-16,,Marius Lien,Vålerenga,Sarpsborg FK,3,2,14,18,7,9,7,0,13,11,1,0,0,0,,,full_time
+NOR_401843286,2026,2026-05-20,,Sivert Amland,Lillestrom,Kristiansund BK,1,2,15,16,5,6,8,3,9,17,1,5,2,0,,,full_time
+NOR_401843339,2026,2026-05-20,,Marius Lien,IK Start,Bodo/Glimt,1,4,9,21,2,8,1,5,7,9,0,0,1,0,,,full_time
+NOR_401843341,2026,2026-05-20,,Jørgen Haugen,Aalesund,SK Brann,2,1,25,13,5,4,4,7,17,15,1,3,0,0,,,full_time
+NOR_401843351,2026,2026-05-24,,Mathias Støfringshaug,Kristiansund BK,Viking FK,1,2,16,10,1,3,4,4,11,15,3,4,0,0,,,full_time
+NOR_401843355,2026,2026-05-24,,Christian Moen,Bodo/Glimt,SK Brann,3,1,14,4,8,0,6,3,9,8,0,1,0,0,,,full_time
+NOR_401843350,2026,2026-05-25,,Mischa Kellerhals,KFUM Oslo,Rosenborg,2,0,18,13,11,2,9,2,16,4,2,0,0,0,,,full_time
+NOR_401843352,2026,2026-05-25,,Usman Aslam,Sandefjord,Fredrikstad,1,1,9,19,3,7,6,5,12,12,2,3,0,0,,,full_time
+NOR_401843353,2026,2026-05-25,,Ola Hobber Nilsen,Sarpsborg FK,Molde,2,1,6,17,2,6,2,8,13,6,1,1,0,0,,,full_time
+NOR_401843354,2026,2026-05-25,,Marius Hansen Grotta,Hamarkameratene,Lillestrom,2,0,12,18,9,4,4,9,12,9,2,0,0,0,,,full_time
+NOR_401843356,2026,2026-05-25,,Rohit Saggi,IK Start,Vålerenga,2,0,14,15,2,1,5,7,6,12,1,0,0,0,,,full_time
+NOR_401843357,2026,2026-05-25,,Espen Eskas,Tromso,Aalesund,1,1,16,15,6,3,6,9,9,10,1,2,0,0,,,full_time
+NOR_401843358,2026,2026-05-29,,Mathias Støfringshaug,Aalesund,Hamarkameratene,0,0,17,15,7,6,8,4,9,10,2,0,0,0,0,1,full_time
+NOR_401843359,2026,2026-05-29,,Stian Røvig Sletner,SK Brann,Sarpsborg FK,1,2,10,11,4,4,8,5,6,8,2,2,0,0,2,3,full_time
+NOR_401843360,2026,2026-05-29,,Marius Hansen Grotta,Fredrikstad,IK Start,2,1,15,11,5,4,2,1,15,10,1,1,0,1,2,0,full_time
+NOR_401843363,2026,2026-05-29,,Tore Hansen,Vålerenga,Kristiansund BK,0,0,20,11,9,4,5,6,12,7,1,1,0,0,,,full_time
+NOR_401843364,2026,2026-05-29,,Sigurd Smehus Kringstad,KFUM Oslo,Tromso,0,0,5,13,1,3,3,5,15,9,1,1,0,0,,,full_time
+NOR_401843365,2026,2026-05-29,,Sivert Amland,Rosenborg,Bodo/Glimt,2,2,9,14,3,3,0,6,16,13,2,1,0,0,2,1,full_time
+NOR_401843361,2026,2026-05-30,,Jørgen Haugen,Molde,Sandefjord,2,1,14,16,5,4,6,10,13,11,1,3,0,0,1,2,full_time
+NOR_401873906,2026,2026-07-11,,Sigurd Smehus Kringstad,Fredrikstad,Lillestrom,0,2,14,10,1,4,8,3,7,10,3,1,0,0,4,1,full_time
+NOR_401873909,2026,2026-07-11,,Svein Tore Sinnes,Tromso,Vålerenga,4,0,13,17,8,3,4,7,10,10,1,1,0,0,1,2,full_time
+NOR_401873915,2026,2026-07-11,,Tore Hansen,Aalesund,Molde,2,2,9,20,4,8,2,7,18,11,1,3,0,0,4,0,full_time
+NOR_401843374,2026,2026-07-12,,Marius Hansen Grotta,Sarpsborg FK,Viking FK,1,0,18,12,6,3,3,5,6,9,0,2,0,0,1,2,full_time
+NOR_401843375,2026,2026-07-12,,Stian Røvig Sletner,Sandefjord,Hamarkameratene,2,2,13,13,3,3,4,7,16,17,1,2,1,0,0,0,full_time
+NOR_401843376,2026,2026-07-12,,Marius Lien,Rosenborg,Kristiansund BK,3,0,17,13,9,2,8,7,14,22,0,1,0,0,0,4,full_time
+NOR_401843377,2026,2026-07-12,,Rohit Saggi,KFUM Oslo,Bodo/Glimt,0,2,11,14,2,6,6,4,10,9,1,0,0,0,1,2,full_time
+NOR_401843379,2026,2026-07-12,,Mathias Støfringshaug,SK Brann,IK Start,2,1,15,17,4,3,4,3,9,13,1,1,0,0,1,1,full_time
+NOR_401873893,2026,2026-07-16,,Daniel Higraff,Vålerenga,Aalesund,6,1,22,18,10,6,8,7,7,5,0,0,0,0,1,0,full_time
+NOR_401873917,2026,2026-07-17,,Kristoffer Hagenes,Bodo/Glimt,Fredrikstad,1,0,19,2,5,0,12,0,7,14,1,4,0,0,1,0,full_time
+NOR_401843383,2026,2026-07-18,,Mischa Huru,Hamarkameratene,Tromso,1,4,6,23,2,7,1,5,11,13,0,0,0,0,3,2,full_time
+NOR_401843385,2026,2026-07-18,,Ola Hobber Nilsen,Viking FK,Sandefjord,2,1,18,9,6,2,6,5,22,10,3,3,0,0,3,0,full_time
+NOR_401843386,2026,2026-07-18,,Usman Aslam,IK Start,Rosenborg,0,3,14,9,3,6,5,3,15,15,2,2,0,0,1,2,full_time
+NOR_401843387,2026,2026-07-18,,Marius Lien,Molde,SK Brann,1,2,15,9,2,2,6,4,13,15,4,1,0,0,0,3,full_time
+NOR_401843388,2026,2026-07-18,,Svein Tore Sinnes,Lillestrom,KFUM Oslo,2,1,6,8,4,3,5,4,9,13,0,4,0,0,1,1,full_time
+NOR_401843389,2026,2026-07-18,,Jørgen Haugen,Kristiansund BK,Sarpsborg FK,0,0,11,10,2,2,4,8,15,17,2,2,0,0,5,1,full_time
+NOR_401843362,2026,2026-07-22,,Rohit Saggi,Lillestrom,Viking FK,1,2,11,11,1,6,3,9,17,20,2,4,0,0,0,1,full_time
+NOR_401873902,2026,2026-07-22,,Sivert Amland,Bodo/Glimt,Hamarkameratene,3,0,21,1,9,1,10,1,7,12,0,1,0,0,3,0,full_time
+NOR_401873924,2026,2026-07-25,,Rohit Saggi,Kristiansund BK,IK Start,1,2,7,21,2,5,3,6,11,14,3,2,1,0,0,1,full_time
+NOR_401843390,2026,2026-07-26,,Marius Lien,Sandefjord,Bodo/Glimt,0,3,7,15,1,8,2,6,11,12,3,1,0,0,2,2,full_time
+NOR_401843393,2026,2026-07-26,,Sivert Amland,KFUM Oslo,Molde,2,4,8,19,4,9,3,9,8,10,3,3,0,0,2,4,full_time
+NOR_401843394,2026,2026-07-26,,Sigurd Smehus Kringstad,SK Brann,Vålerenga,2,3,16,18,7,12,10,6,10,24,0,4,0,1,3,4,full_time
+NOR_401843395,2026,2026-07-26,,Stian Røvig Sletner,Aalesund,Viking FK,1,1,18,21,7,7,4,10,18,8,3,4,0,0,3,1,full_time
+NOR_401843396,2026,2026-07-26,,Kristoffer Hagenes,Sarpsborg FK,Hamarkameratene,1,0,13,14,4,3,4,3,19,9,3,3,0,0,1,0,full_time
+NOR_401873927,2026,2026-07-27,,Ola Hobber Nilsen,Rosenborg,Fredrikstad,4,0,23,7,10,4,10,3,15,9,1,0,0,0,2,0,full_time
+NOR_401873907,2026,2026-07-31,,Usman Aslam,Bodo/Glimt,Lillestrom,4,0,12,6,7,1,10,2,11,16,0,2,0,0,1,3,full_time
+NOR_401873908,2026,2026-07-31,,Mathias Støfringshaug,Vålerenga,Hamarkameratene,0,3,14,14,5,7,3,3,18,23,3,1,1,0,1,3,full_time
+NOR_401873925,2026,2026-08-01,,Mischa Huru,Fredrikstad,Sandefjord,1,0,15,15,5,2,6,5,13,7,1,0,0,0,2,3,full_time
+NOR_401873931,2026,2026-08-01,,Christian Moen,IK Start,Viking FK,0,3,26,12,5,7,6,5,12,11,2,3,0,0,1,2,full_time
+NOR_401843397,2026,2026-08-02,,Stian Røvig Sletner,Molde,Sarpsborg FK,3,3,19,14,9,4,5,4,14,6,1,1,0,0,2,0,full_time
+NOR_401843398,2026,2026-08-02,,Daniel Higraff,KFUM Oslo,Kristiansund BK,2,1,14,16,6,5,3,3,9,11,0,1,0,0,1,3,full_time
+NOR_401843400,2026,2026-08-02,,Tore Hansen,SK Brann,Rosenborg,3,2,12,14,5,7,5,12,10,9,2,3,0,0,0,0,full_time
+NOR_401843402,2026,2026-08-02,,Marius Hansen Grotta,Aalesund,Tromso,2,6,24,12,3,7,9,4,14,14,0,1,0,0,1,1,full_time
+NOR_401873918,2026,2026-08-07,,Jørgen Haugen,Sandefjord,KFUM Oslo,0,1,19,16,4,7,5,6,11,19,2,3,1,0,1,2,full_time
+NOR_401843406,2026,2026-08-08,,Marius Lien,IK Start,Fredrikstad,0,1,13,14,2,4,6,4,8,5,0,0,0,0,2,1,full_time
+NOR_401873916,2026,2026-08-08,,Sivert Amland,Vålerenga,Bodo/Glimt,1,2,15,14,3,4,8,8,12,9,1,0,0,0,3,0,full_time
+NOR_401873929,2026,2026-08-08,,Tore Hansen,Viking FK,Sarpsborg FK,2,1,17,25,8,3,11,8,9,11,2,3,0,0,2,1,full_time
+NOR_401843409,2026,2026-08-09,,Svein Tore Sinnes,Kristiansund BK,Molde,2,1,10,30,2,10,1,12,11,10,2,3,0,0,2,2,full_time
+NOR_401843410,2026,2026-08-09,,Ola Hobber Nilsen,Hamarkameratene,Aalesund,1,1,13,10,6,2,8,4,10,11,2,1,0,0,1,2,full_time
+NOR_401873928,2026,2026-08-09,,Sigurd Smehus Kringstad,Lillestrom,Rosenborg,0,2,18,16,4,8,8,6,16,26,1,6,0,0,1,1,full_time
+NOR_401873930,2026,2026-08-14,,Rohit Saggi,Rosenborg,Viking FK,2,1,18,6,7,1,9,6,17,10,0,0,0,0,1,2,full_time
+NOR_401873910,2026,2026-08-15,,Marius Hansen Grotta,KFUM Oslo,Lillestrom,1,1,9,15,3,4,3,7,12,13,1,3,0,0,0,3,full_time
+NOR_401843412,2026,2026-08-16,,Christian Moen,Sarpsborg FK,Sandefjord,1,2,20,18,6,9,4,6,12,12,1,4,0,0,3,1,full_time
+NOR_401843414,2026,2026-08-16,,Espen Eskas,Molde,Tromso,3,2,13,7,4,3,3,2,16,12,4,1,0,0,3,1,full_time
+NOR_401843416,2026,2026-08-16,,Mathias Støfringshaug,Fredrikstad,Kristiansund BK,1,0,10,18,4,3,2,10,7,15,1,3,0,0,1,2,full_time
+NOR_401843417,2026,2026-08-16,,Usman Aslam,SK Brann,Hamarkameratene,3,0,31,4,13,0,10,1,10,12,1,1,0,1,2,0,full_time
+NOR_401843418,2026,2026-08-16,,Mischa Huru,Aalesund,Vålerenga,5,5,24,22,8,10,10,5,11,10,0,1,0,0,1,3,full_time
+NOR_401843420,2026,2026-08-30,,Svein Tore Sinnes,Tromso,Sarpsborg FK,0,0,15,5,7,2,5,3,11,6,2,1,0,0,2,0,full_time
+NOR_401843421,2026,2026-08-30,,Sigurd Smehus Kringstad,IK Start,KFUM Oslo,4,1,19,9,7,1,6,7,11,12,4,2,0,1,1,0,full_time
+NOR_401843422,2026,2026-08-30,,Marius Hansen Grotta,Sandefjord,SK Brann,0,0,20,13,5,4,5,3,19,20,2,3,0,0,1,1,full_time
+NOR_401843423,2026,2026-08-30,,Tore Hansen,Lillestrom,Fredrikstad,1,4,18,13,5,9,10,3,10,8,2,1,0,0,5,1,full_time
+NOR_401843424,2026,2026-08-30,,Stian Røvig Sletner,Hamarkameratene,Kristiansund BK,2,2,12,19,5,5,9,4,17,13,2,1,0,0,3,0,full_time
+NOR_401843426,2026,2026-08-30,,Ola Hobber Nilsen,Bodo/Glimt,Rosenborg,4,2,26,11,7,3,12,2,4,13,1,1,0,0,1,1,full_time
+NOR_401873904,2026,2026-08-30,,Christian Moen,Vålerenga,Molde,3,4,21,14,5,9,5,2,10,9,3,2,0,0,1,2,full_time
+NOR_401873919,2026,2026-08-30,,Mathias Støfringshaug,Viking FK,Aalesund,2,1,22,9,6,4,14,3,5,14,1,4,0,0,4,2,full_time
+NOR_401843427,2026,2026-09-04,,Jørgen Haugen,Aalesund,IK Start,2,0,24,24,12,6,7,6,9,9,2,1,0,0,0,3,full_time
+NOR_401873920,2026,2026-09-04,,Sigurd Smehus Kringstad,Sandefjord,Viking FK,1,1,12,18,1,4,7,5,18,17,5,1,0,1,1,2,full_time
+NOR_401873921,2026,2026-09-04,,Stian Røvig Sletner,Fredrikstad,Bodo/Glimt,1,2,9,17,4,3,3,5,8,5,3,1,0,0,2,1,full_time
+NOR_401873914,2026,2026-09-05,,Espen Eskas,SK Brann,Lillestrom,1,2,24,8,3,4,12,0,11,8,1,1,0,0,2,1,full_time
+NOR_401873923,2026,2026-09-05,,Marius Lien,Rosenborg,Hamarkameratene,4,0,16,5,9,2,6,3,10,12,0,2,0,0,4,5,full_time
+NOR_401843430,2026,2026-09-06,,Usman Aslam,Kristiansund BK,Tromso,2,0,9,8,2,3,4,7,13,23,1,3,0,0,0,1,full_time
+NOR_401843431,2026,2026-09-06,,Mathias Støfringshaug,Molde,KFUM Oslo,2,0,24,5,6,1,9,2,7,10,0,0,0,1,3,3,full_time
+NOR_401873911,2026,2026-09-06,,Marius Hansen Grotta,Sarpsborg FK,Vålerenga,2,2,19,12,8,5,7,8,9,14,1,1,0,0,0,2,full_time
+NOR_401873905,2026,2026-09-12,,Rohit Saggi,Lillestrom,Vålerenga,2,0,7,17,2,3,6,6,14,14,2,4,0,0,3,1,full_time
+NOR_401873926,2026,2026-09-12,,Tore Hansen,Rosenborg,Tromso,5,3,20,15,10,9,4,4,19,12,2,3,0,0,0,0,full_time
+NOR_401843436,2026,2026-09-13,,Usman Aslam,Fredrikstad,Sarpsborg FK,1,1,14,6,2,4,6,3,9,15,2,0,0,0,0,1,full_time
+NOR_401843437,2026,2026-09-13,,Espen Eskas,Viking FK,Kristiansund BK,8,1,28,12,13,2,7,5,14,9,0,1,0,0,3,0,full_time
+NOR_401843438,2026,2026-09-13,,Ola Hobber Nilsen,IK Start,SK Brann,2,0,22,14,6,4,9,8,10,15,0,3,0,0,0,3,full_time
+NOR_401843441,2026,2026-09-13,,Christian Moen,KFUM Oslo,Aalesund,2,1,9,19,5,3,6,4,10,15,1,5,0,0,0,0,full_time
+NOR_401843442,2026,2026-09-13,,Mischa Kellerhals,Hamarkameratene,Molde,1,5,15,18,3,7,6,2,10,10,0,1,0,0,4,3,full_time
+NOR_401843435,2026,2026-09-14,,Svein Tore Sinnes,Bodo/Glimt,Sandefjord,3,2,28,10,10,4,10,2,9,12,0,3,0,0,2,0,full_time
+NOR_401873932,2026,2026-09-18,,Jørgen Haugen,Sarpsborg FK,KFUM Oslo,1,3,22,10,8,4,11,1,7,9,1,2,0,0,4,0,full_time
+NOR_401873903,2026,2026-09-19,,Rohit Saggi,Molde,Aalesund,1,2,16,12,8,5,10,6,19,12,2,4,0,0,3,0,full_time
+NOR_401873922,2026,2026-09-19,,Marius Lien,Kristiansund BK,Rosenborg,1,3,15,16,7,8,4,6,13,16,1,0,0,0,3,0,full_time
+NOR_401843443,2026,2026-09-20,,Marius Hansen Grotta,SK Brann,Bodo/Glimt,2,1,6,17,2,8,3,6,13,16,1,1,1,0,3,2,full_time
+NOR_401843444,2026,2026-09-20,,Stian Røvig Sletner,Viking FK,Lillestrom,3,0,23,15,9,5,7,6,13,10,1,1,0,0,1,2,full_time
+NOR_401843445,2026,2026-09-20,,Mathias Støfringshaug,Tromso,Hamarkameratene,3,2,18,5,11,2,7,1,8,9,0,1,0,0,1,3,full_time
+NOR_401843447,2026,2026-09-20,,Espen Eskas,Sandefjord,IK Start,3,0,19,7,6,0,5,4,10,11,2,1,0,1,0,2,full_time
+NOR_401843450,2026,2026-09-20,,Sigurd Smehus Kringstad,Vålerenga,Fredrikstad,1,1,16,9,3,2,9,6,9,12,0,1,0,1,5,0,full_time
+NOR_401843455,2026,2026-10-09,,Tore Hansen,SK Brann,Viking FK,0,2,29,9,6,4,13,4,8,12,2,0,0,1,0,2,full_time
+NOR_401843451,2026,2026-10-10,,Christian Moen,Rosenborg,Sandefjord,1,1,21,8,10,4,7,1,16,14,2,0,1,1,1,5,full_time
+NOR_401843456,2026,2026-10-10,,Sigurd Smehus Kringstad,Bodo/Glimt,Kristiansund BK,3,1,25,4,8,3,5,0,11,10,1,1,0,0,2,1,full_time
+NOR_401843452,2026,2026-10-11,,Espen Eskas,Lillestrom,Molde,2,2,13,27,5,12,7,6,8,10,0,4,0,0,1,0,full_time
+NOR_401843454,2026,2026-10-11,,Ola Hobber Nilsen,Fredrikstad,Tromso,1,1,26,11,5,5,8,2,10,9,2,3,0,1,1,0,full_time
+NOR_401843457,2026,2026-10-11,,Svein Tore Sinnes,Aalesund,Sarpsborg FK,2,4,23,18,7,8,8,6,17,14,1,2,0,0,0,1,full_time
+NOR_401843458,2026,2026-10-11,,Usman Aslam,IK Start,Hamarkameratene,2,4,23,17,5,7,5,4,10,10,0,0,0,0,0,0,full_time
+NOR_401843453,2026,2026-10-12,,Marius Lien,KFUM Oslo,Vålerenga,2,1,13,22,5,5,7,12,6,9,0,2,0,0,4,1,full_time
+NOR_401843459,2026,2026-10-17,,Marius Hansen Grotta,Viking FK,Fredrikstad,3,2,12,8,4,2,6,0,15,11,3,2,0,0,1,2,full_time
+NOR_401843464,2026,2026-10-17,,Mischa Kellerhals,Kristiansund BK,Aalesund,1,4,15,16,3,8,4,8,9,16,2,2,0,0,1,2,full_time
+NOR_401843465,2026,2026-10-17,,Jørgen Haugen,Hamarkameratene,Bodo/Glimt,0,2,11,17,1,3,1,5,8,10,1,1,0,0,2,2,full_time
+NOR_401843460,2026,2026-10-18,,Sigurd Smehus Kringstad,Tromso,KFUM Oslo,1,1,15,7,3,2,1,2,13,12,4,3,0,0,1,2,full_time
+NOR_401843461,2026,2026-10-18,,Espen Eskas,Sarpsborg FK,Rosenborg,0,3,14,20,5,6,7,8,15,17,2,3,0,0,2,2,full_time
+NOR_401843462,2026,2026-10-18,,Tore Hansen,Sandefjord,Lillestrom,0,2,21,10,7,6,4,3,12,11,0,2,0,0,0,4,full_time
+NOR_401843463,2026,2026-10-18,,Stian Røvig Sletner,Molde,IK Start,6,1,21,10,12,3,5,6,6,10,2,2,0,0,0,2,full_time
+NOR_401843466,2026,2026-10-18,,Rohit Saggi,Vålerenga,SK Brann,3,1,22,22,10,7,4,8,9,8,1,1,0,0,3,2,full_time
+NOR_401843371,2026,2026-10-24,,Stian Røvig Sletner,Hamarkameratene,Rosenborg,0,3,12,21,2,7,4,7,19,16,3,2,0,0,0,0,full_time
+NOR_401843372,2026,2026-10-24,,Tore Hansen,Bodo/Glimt,Vålerenga,0,1,26,13,8,6,10,3,5,14,1,4,0,0,0,0,full_time
+NOR_401843366,2026,2026-10-25,,Rohit Saggi,IK Start,Sandefjord,1,0,12,18,2,0,5,5,16,16,1,1,0,0,2,0,full_time
+NOR_401843367,2026,2026-10-25,,Mischa Kellerhals,Sarpsborg FK,Aalesund,2,1,34,7,6,2,20,4,11,8,2,1,0,1,1,3,full_time
+NOR_401843368,2026,2026-10-25,,Ola Hobber Nilsen,Molde,Fredrikstad,5,1,19,14,10,6,5,9,10,10,2,1,0,0,2,1,full_time
+NOR_401843369,2026,2026-10-25,,Usman Aslam,Lillestrom,SK Brann,3,2,16,14,6,4,3,8,12,14,3,1,0,0,2,1,full_time
+NOR_401843370,2026,2026-10-25,,Svein Tore Sinnes,Kristiansund BK,KFUM Oslo,2,2,25,15,9,3,4,3,15,14,2,2,1,0,0,1,full_time
+NOR_401843373,2026,2026-10-25,,Marius Lien,Viking FK,Tromso,3,1,9,19,5,4,4,6,11,11,3,2,0,0,1,1,full_time
+NOR_401843468,2026,2026-10-30,,Espen Eskas,Bodo/Glimt,Viking FK,3,2,12,18,3,5,5,3,12,11,0,5,0,0,2,0,full_time
+NOR_401843467,2026,2026-10-31,,Tore Hansen,Aalesund,Sandefjord,3,4,17,19,5,9,7,7,16,12,4,2,0,1,1,3,full_time
+NOR_401843473,2026,2026-10-31,,Sigurd Smehus Kringstad,Fredrikstad,Rosenborg,0,3,15,18,5,4,4,4,13,10,1,3,0,0,1,0,full_time
+NOR_401843469,2026,2026-11-01,,Marius Hansen Grotta,Vålerenga,Tromso,4,0,18,3,9,0,3,2,12,11,2,0,0,2,2,0,full_time
+NOR_401843470,2026,2026-11-01,,Ola Hobber Nilsen,IK Start,Lillestrom,0,1,12,22,1,4,5,5,11,11,0,1,1,0,1,0,full_time
+NOR_401843471,2026,2026-11-01,,Mathias Støfringshaug,Sarpsborg FK,Kristiansund BK,2,4,23,10,7,6,9,2,13,13,1,2,1,0,1,1,full_time
+NOR_401843472,2026,2026-11-01,,Usman Aslam,KFUM Oslo,Hamarkameratene,2,2,13,13,5,2,3,6,6,12,1,3,0,0,1,3,full_time
+NOR_401843474,2026,2026-11-01,,Mischa Kellerhals,SK Brann,Molde,3,2,13,17,5,4,4,7,15,13,5,2,0,0,3,2,full_time
+NOR_401843478,2026,2026-11-07,,Espen Eskas,Rosenborg,IK Start,4,1,17,9,5,2,6,3,9,13,2,3,0,0,1,2,full_time
+NOR_401843475,2026,2026-11-08,,Jørgen Haugen,Fredrikstad,SK Brann,2,2,20,11,7,7,3,9,10,8,2,4,0,0,2,3,full_time
+NOR_401843476,2026,2026-11-08,,Ola Hobber Nilsen,Tromso,Bodo/Glimt,0,2,13,9,3,2,4,4,13,11,0,1,0,0,1,3,full_time
+NOR_401843477,2026,2026-11-08,,Usman Aslam,Sandefjord,Molde,5,5,22,26,8,9,3,14,13,14,2,2,0,0,2,3,full_time
+NOR_401843479,2026,2026-11-08,,Stian Røvig Sletner,Lillestrom,Aalesund,3,2,17,16,5,5,13,3,10,12,1,1,0,0,0,0,full_time
+NOR_401843481,2026,2026-11-08,,Tore Hansen,Hamarkameratene,Sarpsborg FK,3,0,21,13,6,4,8,5,11,12,1,3,0,1,4,2,full_time
+NOR_401843482,2026,2026-11-08,,Rohit Saggi,Viking FK,KFUM Oslo,5,1,29,12,11,4,8,2,11,8,0,2,0,0,3,1,full_time
+NOR_401843480,2026,2026-11-09,,Marius Lien,Kristiansund BK,Vålerenga,1,0,18,13,6,2,4,3,10,12,4,2,0,0,1,0,full_time
+NOR_401843486,2026,2026-11-20,,Rohit Saggi,Molde,Bodo/Glimt,2,4,15,14,2,5,7,6,14,9,2,0,0,0,2,5,full_time
+NOR_401843483,2026,2026-11-21,,Tore Hansen,Tromso,Viking FK,3,2,13,9,4,4,2,7,21,14,2,2,0,0,3,0,full_time
+NOR_401843485,2026,2026-11-21,,Mathias Støfringshaug,Vålerenga,IK Start,1,2,16,19,2,5,5,8,11,7,3,2,0,0,3,1,full_time
+NOR_401843489,2026,2026-11-21,,Christian Moen,Hamarkameratene,Fredrikstad,0,0,10,15,0,4,3,3,6,7,2,1,0,0,5,1,full_time
+NOR_401843484,2026,2026-11-22,,Ola Hobber Nilsen,Sarpsborg FK,Lillestrom,0,2,31,10,13,5,10,4,3,12,0,2,0,0,1,0,full_time
+NOR_401843487,2026,2026-11-22,,Mischa Kellerhals,Kristiansund BK,Sandefjord,2,2,19,14,8,7,4,8,12,15,2,2,0,0,2,3,full_time
+NOR_401843488,2026,2026-11-22,,Usman Aslam,KFUM Oslo,SK Brann,3,4,15,11,6,6,3,3,19,14,4,2,0,0,2,0,full_time
+NOR_401843490,2026,2026-11-22,,Marius Hansen Grotta,Aalesund,Rosenborg,2,2,14,20,5,7,4,11,12,19,2,3,0,0,3,0,full_time
+NOR_401843492,2026,2026-11-28,,Marius Lien,Bodo/Glimt,KFUM Oslo,6,0,27,14,14,5,8,5,10,7,0,1,0,0,0,1,full_time
+NOR_401843497,2026,2026-11-28,,Tore Hansen,Rosenborg,Molde,2,1,24,8,7,4,13,0,11,11,2,2,0,0,3,1,full_time
+NOR_401843491,2026,2026-11-29,,Jørgen Haugen,IK Start,Sarpsborg FK,2,1,13,15,6,6,5,4,12,12,2,2,0,0,0,1,full_time
+NOR_401843493,2026,2026-11-29,,Marius Hansen Grotta,Viking FK,Vålerenga,7,2,28,14,14,2,18,4,8,14,1,2,0,0,0,1,full_time
+NOR_401843494,2026,2026-11-29,,Stian Røvig Sletner,SK Brann,Kristiansund BK,2,0,19,6,9,2,8,5,11,13,0,3,0,0,3,0,full_time
+NOR_401843495,2026,2026-11-29,,Mischa Kellerhals,Fredrikstad,Aalesund,4,3,32,11,13,8,14,4,7,17,1,2,0,0,1,1,full_time
+NOR_401843498,2026,2026-11-29,,Mathias Støfringshaug,Sandefjord,Tromso,2,2,15,9,8,4,4,3,11,20,1,1,0,0,0,1,full_time
+NOR_401843496,2026,2026-11-30,,Espen Eskas,Lillestrom,Hamarkameratene,2,0,11,18,3,2,8,1,18,12,1,1,0,0,0,0,full_time
+NOR_401843502,2026,2026-12-04,,Sigurd Smehus Kringstad,Molde,Viking FK,3,5,21,18,6,7,7,4,15,19,5,6,0,0,2,2,full_time
+NOR_401843500,2026,2026-12-05,,Usman Aslam,Vålerenga,Rosenborg,3,3,20,16,10,6,8,5,20,12,3,2,0,0,1,1,full_time
+NOR_401843506,2026,2026-12-05,,Ola Hobber Nilsen,Aalesund,Bodo/Glimt,1,4,8,27,1,9,2,7,14,12,1,1,0,0,0,3,full_time
+NOR_401843499,2026,2026-12-06,,Stian Røvig Sletner,Tromso,IK Start,5,0,25,6,9,3,7,1,9,10,1,3,0,0,4,1,full_time
+NOR_401843501,2026,2026-12-06,,Christian Moen,Sarpsborg FK,SK Brann,3,2,17,10,6,3,2,2,7,11,1,1,0,0,0,0,full_time
+NOR_401843503,2026,2026-12-06,,Tore Hansen,Kristiansund BK,Lillestrom,4,0,11,10,7,5,9,4,13,14,1,3,0,0,0,1,full_time
+NOR_401843504,2026,2026-12-06,,Jørgen Haugen,KFUM Oslo,Fredrikstad,2,1,16,6,5,4,4,5,6,12,1,3,0,0,1,3,full_time
+NOR_401843505,2026,2026-12-06,,Rohit Saggi,Hamarkameratene,Sandefjord,3,3,14,12,6,4,5,3,13,16,2,3,0,0,1,0,full_time

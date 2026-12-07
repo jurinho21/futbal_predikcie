@@ -1,0 +1,241 @@
+match_id,season,date,round,referee,home_team,away_team,home_score,away_score,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_corners,away_corners,home_fouls,away_fouls,home_yellow,away_yellow,home_red,away_red,home_offsides,away_offsides,status
+NOR_727630,2025,2025-03-29,,Marius Hansen Grotta,Stromsgodset,Rosenborg,1,2,12,17,4,6,2,6,12,10,5,6,0,0,,,full_time
+NOR_727631,2025,2025-03-29,,Tore Hansen,Fredrikstad,SK Brann,3,0,12,9,5,4,3,7,8,12,0,1,0,0,,,full_time
+NOR_727632,2025,2025-03-30,,Rohit Saggi,Vålerenga,Viking FK,3,1,16,15,4,6,8,7,12,11,3,2,0,1,,,full_time
+NOR_727633,2025,2025-03-30,,Sigurd Smehus Kringstad,Tromso,Haugesund,1,0,17,4,9,3,9,2,13,13,1,1,0,0,,,full_time
+NOR_727634,2025,2025-03-30,,Kristoffer Hagenes,Hamarkameratene,Kristiansund BK,2,1,11,14,5,5,1,6,16,13,3,1,0,0,,,full_time
+NOR_727635,2025,2025-03-30,,Christian Moen,KFUM Oslo,Sandefjord,3,1,13,8,4,3,4,5,16,10,1,2,0,0,,,full_time
+NOR_727636,2025,2025-03-30,,Daniel Higraff,Molde,Sarpsborg FK,0,2,7,9,3,6,8,1,10,12,3,2,0,0,,,full_time
+NOR_727637,2025,2025-03-30,,Usman Aslam,Bryne,Bodo/Glimt,0,1,10,10,2,4,4,8,11,6,1,0,0,0,,,full_time
+NOR_727638,2025,2025-04-05,,Rohit Saggi,Rosenborg,Fredrikstad,1,0,17,6,6,3,8,6,14,10,1,1,0,0,,,full_time
+NOR_727643,2025,2025-04-05,,Espen Eskas,Bodo/Glimt,Hamarkameratene,3,0,23,8,8,2,6,4,7,6,0,1,0,0,,,full_time
+NOR_727639,2025,2025-04-06,,Ola Hobber Nilsen,SK Brann,Tromso,3,1,12,3,5,2,5,0,6,9,0,2,0,0,,,full_time
+NOR_727640,2025,2025-04-06,,Mathias Støfringshaug,Kristiansund BK,Bryne,2,1,13,10,5,3,8,1,7,11,3,2,0,0,,,full_time
+NOR_727641,2025,2025-04-06,,Svein Tore Sinnes,Haugesund,Stromsgodset,0,5,12,22,3,9,4,10,8,13,1,2,0,0,,,full_time
+NOR_727642,2025,2025-04-06,,Marius Lien,Sarpsborg FK,Vålerenga,1,1,13,8,3,4,9,3,18,13,2,1,0,0,,,full_time
+NOR_727644,2025,2025-04-06,,Kristoffer Hagenes,Sandefjord,Molde,3,0,13,11,7,3,1,9,15,16,3,3,0,0,,,full_time
+NOR_727645,2025,2025-04-06,,Tore Hansen,Viking FK,KFUM Oslo,3,1,18,6,2,2,5,1,13,13,2,2,0,0,,,full_time
+NOR_727646,2025,2025-04-09,,Marius Hansen Grotta,Fredrikstad,Vålerenga,2,0,12,7,3,3,6,5,18,15,2,3,0,0,,,full_time
+NOR_727647,2025,2025-04-10,,Sigurd Smehus Kringstad,SK Brann,Stromsgodset,2,1,19,10,3,4,9,10,17,15,2,1,0,0,,,full_time
+NOR_727648,2025,2025-04-10,,Usman Aslam,Viking FK,Kristiansund BK,3,1,16,12,8,4,11,9,9,13,1,1,0,0,,,full_time
+NOR_727649,2025,2025-04-20,,Stian Røvig Sletner,Tromso,Kristiansund BK,2,3,18,10,6,5,9,4,13,8,2,3,0,0,,,full_time
+NOR_727650,2025,2025-04-21,,Sigurd Smehus Kringstad,Vålerenga,Rosenborg,0,2,18,12,9,4,5,5,15,12,1,2,0,0,,,full_time
+NOR_727651,2025,2025-04-21,,Ola Hobber Nilsen,Bryne,Haugesund,3,1,14,11,5,4,0,4,15,15,2,1,0,0,,,full_time
+NOR_727652,2025,2025-04-21,,Christian Moen,Stromsgodset,SK Brann,1,2,19,27,4,11,10,9,7,3,2,1,0,0,,,full_time
+NOR_727653,2025,2025-04-21,,Daniel Higraff,Fredrikstad,Sandefjord,3,1,9,18,3,3,1,8,14,14,1,2,0,0,,,full_time
+NOR_727654,2025,2025-04-21,,Sivert Amland,Hamarkameratene,Viking FK,2,5,7,24,2,12,4,12,8,10,1,0,0,0,,,full_time
+NOR_727655,2025,2025-04-21,,Usman Aslam,KFUM Oslo,Sarpsborg FK,1,3,5,14,1,6,2,4,11,7,1,0,1,0,,,full_time
+NOR_727656,2025,2025-04-21,,Rohit Saggi,Molde,Bodo/Glimt,2,2,13,12,4,6,4,3,11,7,3,1,0,0,,,full_time
+NOR_727657,2025,2025-04-27,,Espen Eskas,Rosenborg,Molde,0,0,12,3,3,0,4,4,11,15,1,2,0,0,,,full_time
+NOR_727658,2025,2025-04-27,,Mathias Støfringshaug,Bodo/Glimt,KFUM Oslo,3,0,11,5,5,2,11,6,5,9,1,1,0,0,,,full_time
+NOR_727659,2025,2025-04-27,,Kristoffer Hagenes,Kristiansund BK,Vålerenga,0,2,13,10,2,2,6,2,13,17,1,3,0,0,,,full_time
+NOR_727660,2025,2025-04-27,,Eivind Bodding,Haugesund,Fredrikstad,0,0,9,14,1,4,2,10,9,9,2,2,0,0,,,full_time
+NOR_727661,2025,2025-04-27,,Svein Tore Sinnes,SK Brann,Bryne,3,2,15,10,6,6,12,0,17,14,2,4,0,0,,,full_time
+NOR_727662,2025,2025-04-27,,Marius Lien,Sandefjord,Hamarkameratene,2,0,16,13,6,3,5,5,13,15,0,1,0,0,,,full_time
+NOR_727663,2025,2025-04-27,,Tore Hansen,Sarpsborg FK,Stromsgodset,2,3,18,11,5,5,7,3,10,11,0,0,0,0,,,full_time
+NOR_727664,2025,2025-04-27,,Marius Hansen Grotta,Viking FK,Tromso,4,4,22,10,8,6,11,2,4,11,2,4,0,0,,,full_time
+NOR_727665,2025,2025-04-30,,Marius Lien,Viking FK,Haugesund,5,1,35,6,9,1,14,3,10,6,1,1,0,1,,,full_time
+NOR_727666,2025,2025-05-01,,Usman Aslam,Rosenborg,Kristiansund BK,1,1,26,2,4,1,15,2,9,9,0,2,0,1,,,full_time
+NOR_727668,2025,2025-05-02,,Sigurd Smehus Kringstad,Hamarkameratene,KFUM Oslo,0,0,11,14,4,2,0,7,10,9,2,2,0,0,,,full_time
+NOR_727669,2025,2025-05-03,,Tore Hansen,Vålerenga,SK Brann,2,4,21,11,5,4,4,6,14,12,2,3,0,0,,,full_time
+NOR_727670,2025,2025-05-04,,Daniel Higraff,Stromsgodset,Kristiansund BK,1,2,15,13,6,6,9,4,13,11,3,3,0,0,,,full_time
+NOR_727671,2025,2025-05-04,,Ola Hobber Nilsen,Viking FK,Sarpsborg FK,0,0,18,9,5,3,12,4,11,12,2,0,0,0,,,full_time
+NOR_727672,2025,2025-05-04,,Rohit Saggi,Tromso,Sandefjord,0,1,9,22,0,5,3,3,15,9,2,1,0,1,,,full_time
+NOR_727673,2025,2025-05-04,,Stian Røvig Sletner,Molde,Haugesund,2,1,14,7,7,3,5,3,16,12,2,4,0,0,,,full_time
+NOR_727674,2025,2025-05-04,,Sivert Amland,Rosenborg,Bryne,3,0,19,7,5,0,5,6,8,10,2,0,0,0,,,full_time
+NOR_727676,2025,2025-05-11,,Marius Hansen Grotta,SK Brann,Rosenborg,0,0,14,6,3,3,8,6,16,12,2,2,0,0,,,full_time
+NOR_727677,2025,2025-05-11,,Christian Moen,Sarpsborg FK,Hamarkameratene,4,0,16,7,6,4,3,3,11,9,0,2,0,0,,,full_time
+NOR_727678,2025,2025-05-11,,Mathias Støfringshaug,Sandefjord,Vålerenga,2,1,11,9,4,2,4,8,10,15,1,1,0,1,,,full_time
+NOR_727679,2025,2025-05-11,,Svein Tore Sinnes,Kristiansund BK,Fredrikstad,0,1,8,10,1,3,2,3,10,15,2,3,0,0,,,full_time
+NOR_727680,2025,2025-05-11,,Eivind Bodding,KFUM Oslo,Tromso,1,3,6,11,2,5,2,5,14,8,1,1,0,0,,,full_time
+NOR_727681,2025,2025-05-11,,Kristoffer Hagenes,Bryne,Molde,0,3,9,13,1,5,4,3,9,8,2,1,0,0,,,full_time
+NOR_727682,2025,2025-05-11,,Espen Eskas,Haugesund,Viking FK,1,4,6,13,3,6,3,7,12,15,1,0,1,0,,,full_time
+NOR_727683,2025,2025-05-16,,Espen Eskas,Stromsgodset,Bryne,0,2,20,10,5,2,14,7,11,14,0,2,0,0,,,full_time
+NOR_727684,2025,2025-05-16,,Svein Tore Sinnes,Viking FK,Sandefjord,3,1,23,10,6,4,13,2,19,17,1,3,0,1,,,full_time
+NOR_727685,2025,2025-05-16,,Sigurd Smehus Kringstad,Molde,Kristiansund BK,0,1,22,6,7,2,7,0,4,7,1,1,0,0,,,full_time
+NOR_727686,2025,2025-05-16,,Rohit Saggi,SK Brann,Sarpsborg FK,2,2,15,14,6,6,10,2,19,16,0,1,0,0,,,full_time
+NOR_727687,2025,2025-05-16,,Sivert Amland,Fredrikstad,KFUM Oslo,1,0,6,8,1,2,4,6,10,8,1,2,0,0,,,full_time
+NOR_727688,2025,2025-05-16,,Daniel Higraff,Tromso,Bodo/Glimt,2,1,13,11,5,4,4,6,13,6,4,2,0,0,,,full_time
+NOR_727689,2025,2025-05-16,,Ola Hobber Nilsen,Rosenborg,Haugesund,1,0,21,7,8,1,6,3,9,16,2,2,0,0,,,full_time
+NOR_727690,2025,2025-05-16,,Usman Aslam,Vålerenga,Hamarkameratene,1,1,23,8,7,3,3,0,15,13,3,3,0,0,,,full_time
+NOR_727691,2025,2025-05-24,,Marius Lien,Bryne,Fredrikstad,4,3,19,11,8,3,7,3,11,5,1,0,0,0,,,full_time
+NOR_727692,2025,2025-05-24,,Tore Hansen,Bodo/Glimt,Rosenborg,4,0,18,9,8,3,5,3,11,9,2,1,0,0,,,full_time
+NOR_727693,2025,2025-05-25,,Rohit Saggi,Hamarkameratene,Molde,2,1,14,18,5,4,6,6,5,8,1,1,0,0,,,full_time
+NOR_727694,2025,2025-05-25,,Stian Røvig Sletner,Sandefjord,Stromsgodset,3,2,23,12,7,5,4,10,15,9,2,0,0,0,,,full_time
+NOR_727695,2025,2025-05-25,,Sivert Amland,Sarpsborg FK,Tromso,0,1,15,7,4,2,2,2,8,17,3,1,0,0,,,full_time
+NOR_727696,2025,2025-05-25,,Christian Moen,Kristiansund BK,Viking FK,0,1,11,8,4,4,5,6,4,9,0,2,0,0,,,full_time
+NOR_727697,2025,2025-05-25,,Mathias Støfringshaug,Haugesund,SK Brann,0,2,9,15,2,7,6,4,12,15,2,2,0,0,,,full_time
+NOR_727698,2025,2025-05-26,,Marius Hansen Grotta,KFUM Oslo,Vålerenga,0,1,14,12,1,2,5,10,13,15,3,2,1,0,,,full_time
+NOR_727699,2025,2025-05-28,,Espen Eskas,Fredrikstad,Rosenborg,0,2,9,11,2,6,5,6,9,12,0,2,0,0,,,full_time
+NOR_727700,2025,2025-05-28,,Kristoffer Hagenes,Bodo/Glimt,Viking FK,2,4,11,17,7,8,4,3,9,11,0,3,1,0,,,full_time
+NOR_727701,2025,2025-05-29,,Usman Aslam,SK Brann,Molde,0,3,19,4,7,3,9,0,9,22,4,6,0,2,,,full_time
+NOR_727702,2025,2025-05-31,,Mathias Støfringshaug,Stromsgodset,Hamarkameratene,0,3,17,16,6,7,5,4,9,12,1,3,0,0,,,full_time
+NOR_727703,2025,2025-05-31,,Sigurd Smehus Kringstad,Tromso,Vålerenga,2,1,15,10,3,4,5,7,18,11,3,2,0,0,,,full_time
+NOR_727704,2025,2025-06-01,,Tore Hansen,Fredrikstad,Sarpsborg FK,1,1,14,18,8,8,6,9,12,6,3,2,0,0,,,full_time
+NOR_727705,2025,2025-06-01,,Eivind Bodding,Bryne,Sandefjord,3,2,13,16,6,3,5,2,18,12,2,0,0,0,,,full_time
+NOR_727706,2025,2025-06-01,,Svein Tore Sinnes,Rosenborg,KFUM Oslo,1,1,5,14,1,8,6,4,10,19,2,2,0,0,,,full_time
+NOR_727707,2025,2025-06-01,,Marius Hansen Grotta,Haugesund,Bodo/Glimt,0,4,13,16,4,6,3,9,14,14,2,1,0,0,,,full_time
+NOR_727708,2025,2025-06-01,,Rohit Saggi,SK Brann,Kristiansund BK,4,2,13,9,8,4,3,9,13,10,2,1,0,0,,,full_time
+NOR_727709,2025,2025-06-01,,Ola Hobber Nilsen,Molde,Viking FK,0,1,9,15,0,3,7,4,14,14,2,2,0,0,,,full_time
+NOR_727714,2025,2025-06-21,,Ola Hobber Nilsen,Bodo/Glimt,SK Brann,3,0,13,8,5,3,9,2,9,12,1,0,0,0,,,full_time
+NOR_727710,2025,2025-06-22,,Stian Røvig Sletner,Sarpsborg FK,Bryne,1,1,6,10,3,4,3,2,10,14,1,0,0,0,,,full_time
+NOR_727711,2025,2025-06-22,,Mathias Støfringshaug,Viking FK,Fredrikstad,3,0,12,13,4,2,6,6,12,7,2,1,0,0,,,full_time
+NOR_727712,2025,2025-06-22,,Tore Hansen,Vålerenga,Molde,2,3,11,21,7,9,5,7,13,9,1,3,0,0,,,full_time
+NOR_727713,2025,2025-06-22,,Rohit Saggi,Sandefjord,Haugesund,4,0,11,17,8,6,3,8,16,9,1,0,0,0,,,full_time
+NOR_727715,2025,2025-06-22,,Kristoffer Hagenes,Hamarkameratene,Tromso,1,3,11,6,4,4,6,2,11,15,0,2,0,0,,,full_time
+NOR_727716,2025,2025-06-22,,Christian Moen,KFUM Oslo,Stromsgodset,5,0,15,10,7,2,6,2,6,11,2,3,0,0,,,full_time
+NOR_727717,2025,2025-06-22,,Marius Lien,Kristiansund BK,Rosenborg,4,1,15,12,9,5,3,9,9,9,3,2,0,0,,,full_time
+NOR_727719,2025,2025-06-28,,Rohit Saggi,Rosenborg,Viking FK,1,1,10,10,4,4,9,5,7,11,2,3,0,0,,,full_time
+NOR_727718,2025,2025-06-29,,Marius Lien,Molde,KFUM Oslo,2,3,11,6,3,4,4,0,16,16,2,1,0,0,,,full_time
+NOR_727720,2025,2025-06-29,,Eivind Bodding,Fredrikstad,Tromso,0,1,11,7,4,4,8,3,9,6,1,1,0,0,,,full_time
+NOR_727722,2025,2025-06-29,,Usman Aslam,Bodo/Glimt,Sarpsborg FK,1,2,29,11,5,6,10,2,5,10,0,1,0,0,,,full_time
+NOR_727723,2025,2025-06-29,,Stian Røvig Sletner,Haugesund,Kristiansund BK,0,0,9,8,3,1,5,4,4,9,0,2,0,0,,,full_time
+NOR_727724,2025,2025-06-29,,Marius Hansen Grotta,Stromsgodset,Vålerenga,0,2,4,16,1,3,4,3,13,8,0,0,0,0,,,full_time
+NOR_727725,2025,2025-06-29,,Ola Hobber Nilsen,Bryne,Hamarkameratene,1,1,15,14,7,4,10,5,14,12,3,2,0,0,,,full_time
+NOR_727721,2025,2025-06-30,,Mathias Støfringshaug,SK Brann,Sandefjord,1,0,25,7,9,2,9,3,8,12,1,2,0,0,,,full_time
+NOR_727727,2025,2025-07-05,,Sigurd Smehus Kringstad,Kristiansund BK,Bodo/Glimt,1,1,8,20,2,6,4,7,8,12,1,1,0,1,,,full_time
+NOR_727728,2025,2025-07-05,,Marius Hansen Grotta,Hamarkameratene,SK Brann,1,1,9,14,4,5,1,8,13,11,0,0,0,0,,,full_time
+NOR_727731,2025,2025-07-05,,Rohit Saggi,Tromso,Molde,1,0,16,2,3,0,2,2,15,10,3,0,0,1,,,full_time
+NOR_727732,2025,2025-07-05,,Sivert Amland,Viking FK,Stromsgodset,1,0,20,2,5,1,16,2,11,8,0,0,0,0,,,full_time
+NOR_727733,2025,2025-07-05,,Daniel Higraff,Vålerenga,Fredrikstad,1,1,16,16,5,7,5,5,6,15,0,3,0,0,,,full_time
+NOR_727726,2025,2025-07-06,,Eivind Bodding,KFUM Oslo,Bryne,1,1,14,7,3,3,7,2,12,4,2,0,0,1,,,full_time
+NOR_727729,2025,2025-07-06,,Christian Moen,Sandefjord,Rosenborg,2,0,14,12,6,3,2,3,11,13,2,3,0,0,,,full_time
+NOR_727730,2025,2025-07-06,,Svein Tore Sinnes,Sarpsborg FK,Haugesund,3,1,19,12,6,6,19,1,11,19,1,1,0,0,,,full_time
+NOR_727738,2025,2025-07-12,,Marius Lien,Bodo/Glimt,Sandefjord,2,0,24,4,5,1,4,1,6,14,0,4,0,0,,,full_time
+NOR_727739,2025,2025-07-12,,Ola Hobber Nilsen,Fredrikstad,Molde,4,2,13,11,6,6,7,4,5,8,1,3,0,0,,,full_time
+NOR_727734,2025,2025-07-13,,Usman Aslam,Bryne,Vålerenga,1,0,15,12,6,4,6,2,11,10,2,1,0,0,,,full_time
+NOR_727735,2025,2025-07-13,,Sivert Amland,Haugesund,KFUM Oslo,0,2,9,16,4,4,3,11,11,5,0,1,0,0,,,full_time
+NOR_727736,2025,2025-07-13,,Mathias Støfringshaug,Kristiansund BK,Sarpsborg FK,0,0,6,32,3,9,4,12,3,6,1,3,1,0,,,full_time
+NOR_727737,2025,2025-07-13,,Tore Hansen,SK Brann,Viking FK,3,1,17,7,4,3,5,2,12,14,2,4,1,0,,,full_time
+NOR_727740,2025,2025-07-13,,Stian Røvig Sletner,Stromsgodset,Tromso,2,3,9,21,3,9,4,4,12,8,1,0,0,0,,,full_time
+NOR_727741,2025,2025-07-13,,Sigurd Smehus Kringstad,Rosenborg,Hamarkameratene,2,0,10,11,5,0,9,6,6,12,0,2,0,0,,,full_time
+NOR_727667,2025,2025-07-16,,Rohit Saggi,Fredrikstad,Bodo/Glimt,0,1,9,25,3,6,3,8,11,9,0,1,0,0,,,full_time
+NOR_727745,2025,2025-07-18,,Tore Hansen,Sarpsborg FK,Rosenborg,2,2,16,13,7,4,4,1,15,15,2,5,0,0,,,full_time
+NOR_727746,2025,2025-07-19,,Marius Hansen Grotta,Viking FK,Bodo/Glimt,2,4,13,16,5,8,4,4,14,15,0,3,0,0,,,full_time
+NOR_727747,2025,2025-07-19,,Svein Tore Sinnes,Molde,Stromsgodset,4,1,13,5,4,2,6,5,9,5,2,0,0,0,,,full_time
+NOR_727748,2025,2025-07-19,,Rohit Saggi,KFUM Oslo,SK Brann,2,0,10,14,3,0,4,11,9,14,0,3,1,1,,,full_time
+NOR_727742,2025,2025-07-20,,Christian Moen,Tromso,Bryne,3,1,12,10,6,6,5,3,9,7,1,3,0,0,,,full_time
+NOR_727743,2025,2025-07-20,,Kristoffer Hagenes,Vålerenga,Haugesund,3,0,30,8,13,4,10,7,11,13,1,3,0,0,,,full_time
+NOR_727744,2025,2025-07-20,,Eivind Bodding,Sandefjord,Kristiansund BK,6,0,15,10,6,3,6,7,9,5,1,0,0,0,,,full_time
+NOR_727749,2025,2025-07-20,,Espen Eskas,Hamarkameratene,Fredrikstad,1,1,12,12,2,6,9,4,13,11,0,1,0,0,,,full_time
+NOR_727751,2025,2025-07-25,,Sigurd Smehus Kringstad,Fredrikstad,Stromsgodset,3,2,21,10,5,4,7,1,12,9,1,1,0,0,,,full_time
+NOR_727750,2025,2025-07-26,,Mathias Støfringshaug,Haugesund,Hamarkameratene,0,3,11,10,4,4,5,8,10,9,0,0,0,0,,,full_time
+NOR_727752,2025,2025-07-26,,Sivert Amland,Bodo/Glimt,Vålerenga,7,2,23,5,13,2,6,1,13,9,0,0,0,0,,,full_time
+NOR_727754,2025,2025-07-26,,Usman Aslam,Kristiansund BK,KFUM Oslo,0,5,6,14,1,7,3,3,15,12,3,1,0,0,,,full_time
+NOR_727755,2025,2025-07-26,,Stian Røvig Sletner,Sandefjord,Sarpsborg FK,3,2,23,14,10,7,4,5,11,10,4,4,0,0,,,full_time
+NOR_727753,2025,2025-07-27,,Marius Lien,Rosenborg,Tromso,4,1,11,8,5,2,4,7,12,20,2,3,0,1,,,full_time
+NOR_727756,2025,2025-07-27,,Espen Eskas,Bryne,Viking FK,1,3,13,9,5,5,2,5,15,16,3,3,0,0,,,full_time
+NOR_727675,2025,2025-07-30,,Tore Hansen,Bodo/Glimt,Stromsgodset,1,0,18,8,5,2,8,1,4,10,0,1,0,0,,,full_time
+NOR_727757,2025,2025-08-02,,Ola Hobber Nilsen,Sarpsborg FK,SK Brann,1,4,13,31,4,11,3,15,9,12,1,0,0,0,,,full_time
+NOR_727759,2025,2025-08-02,,Kristoffer Hagenes,Tromso,Fredrikstad,0,0,12,12,5,3,1,5,14,15,0,4,0,0,,,full_time
+NOR_727758,2025,2025-08-03,,Rohit Saggi,Vålerenga,Sandefjord,2,1,16,18,5,6,7,11,16,15,0,2,0,0,,,full_time
+NOR_727760,2025,2025-08-03,,Christian Moen,Stromsgodset,Haugesund,2,0,22,6,11,3,5,4,10,12,1,0,0,0,,,full_time
+NOR_727761,2025,2025-08-03,,Svein Tore Sinnes,Hamarkameratene,Bodo/Glimt,1,3,9,14,4,5,5,9,11,7,2,0,0,0,,,full_time
+NOR_727762,2025,2025-08-03,,Mathias Støfringshaug,Molde,Bryne,2,0,17,8,6,2,14,2,9,12,2,0,0,0,,,full_time
+NOR_727763,2025,2025-08-03,,Daniel Higraff,KFUM Oslo,Rosenborg,4,1,12,4,5,2,3,3,15,10,2,1,0,0,,,full_time
+NOR_727764,2025,2025-08-09,,Eivind Bodding,Molde,Hamarkameratene,1,0,23,8,7,3,10,2,10,13,0,0,0,0,,,full_time
+NOR_727766,2025,2025-08-09,,Ola Hobber Nilsen,Bodo/Glimt,Tromso,1,1,11,5,2,3,12,3,8,7,0,1,0,0,,,full_time
+NOR_727765,2025,2025-08-10,,Usman Aslam,Sandefjord,Viking FK,1,2,8,10,2,4,0,5,14,23,2,3,0,0,,,full_time
+NOR_727767,2025,2025-08-10,,Marius Lien,Bryne,KFUM Oslo,0,0,5,5,2,2,2,2,14,9,1,2,0,0,,,full_time
+NOR_727768,2025,2025-08-10,,Sigurd Smehus Kringstad,Haugesund,Sarpsborg FK,3,2,7,29,5,6,2,11,16,11,3,1,0,1,,,full_time
+NOR_727774,2025,2025-08-15,,Espen Eskas,Stromsgodset,Bodo/Glimt,0,5,1,30,1,12,1,16,5,5,1,0,1,0,,,full_time
+NOR_727769,2025,2025-08-17,,Marius Hansen Grotta,Hamarkameratene,Bryne,1,0,11,5,5,3,5,2,13,22,2,3,0,0,,,full_time
+NOR_727770,2025,2025-08-17,,Daniel Higraff,Kristiansund BK,Sandefjord,2,2,16,19,7,8,8,7,13,8,3,3,0,0,,,full_time
+NOR_727771,2025,2025-08-17,,Mathias Støfringshaug,Vålerenga,Sarpsborg FK,4,0,18,11,8,2,5,6,9,11,1,2,0,0,,,full_time
+NOR_727772,2025,2025-08-17,,Tore Hansen,Tromso,SK Brann,1,2,12,10,4,2,4,4,15,10,2,3,0,0,,,full_time
+NOR_727773,2025,2025-08-17,,Sigurd Smehus Kringstad,KFUM Oslo,Molde,0,0,17,3,5,0,8,2,16,9,3,2,0,0,,,full_time
+NOR_727778,2025,2025-08-22,,Sivert Amland,KFUM Oslo,Hamarkameratene,2,2,12,5,4,4,2,1,8,10,1,2,0,0,,,full_time
+NOR_727776,2025,2025-08-24,,Stian Røvig Sletner,Bryne,Stromsgodset,2,2,21,12,8,6,11,9,15,10,2,1,0,0,,,full_time
+NOR_727777,2025,2025-08-24,,Usman Aslam,Haugesund,Vålerenga,2,3,9,13,6,7,3,1,10,14,3,2,0,0,,,full_time
+NOR_727779,2025,2025-08-24,,Rohit Saggi,Molde,Tromso,2,0,6,11,3,2,4,9,12,19,2,2,0,0,,,full_time
+NOR_727781,2025,2025-08-25,,Ola Hobber Nilsen,Sarpsborg FK,Kristiansund BK,0,1,9,12,2,4,10,3,19,10,2,2,0,0,,,full_time
+NOR_727782,2025,2025-08-30,,Christian Moen,Vålerenga,Bryne,3,2,18,15,3,5,10,1,10,13,2,2,0,0,,,full_time
+NOR_727783,2025,2025-08-31,,Daniel Higraff,Stromsgodset,Molde,3,1,17,14,8,3,2,6,16,8,1,4,0,0,,,full_time
+NOR_727784,2025,2025-08-31,,Marius Hansen Grotta,Fredrikstad,Haugesund,2,2,20,11,3,3,5,0,10,8,2,1,0,0,,,full_time
+NOR_727785,2025,2025-08-31,,Tore Hansen,Sandefjord,Bodo/Glimt,1,2,8,14,2,2,4,8,8,8,5,2,0,0,,,full_time
+NOR_727786,2025,2025-08-31,,Svein Tore Sinnes,Tromso,KFUM Oslo,2,0,5,11,2,3,3,5,13,7,2,0,1,0,,,full_time
+NOR_727787,2025,2025-08-31,,Kristoffer Hagenes,Viking FK,Rosenborg,2,1,11,14,3,2,8,7,18,18,3,4,0,0,,,full_time
+NOR_727788,2025,2025-08-31,,Marius Lien,Hamarkameratene,Sarpsborg FK,1,3,8,19,6,7,6,13,8,11,0,0,1,0,,,full_time
+NOR_727789,2025,2025-08-31,,Sigurd Smehus Kringstad,Kristiansund BK,SK Brann,2,2,8,17,3,6,2,8,13,11,4,2,0,0,,,full_time
+NOR_727794,2025,2025-09-12,,Usman Aslam,Bodo/Glimt,Kristiansund BK,7,1,18,9,8,4,3,1,10,10,0,1,0,0,,,full_time
+NOR_727792,2025,2025-09-13,,Daniel Higraff,Molde,Fredrikstad,1,2,31,11,6,5,14,2,13,9,3,2,0,0,,,full_time
+NOR_727793,2025,2025-09-13,,Rohit Saggi,SK Brann,Vålerenga,3,2,17,9,11,4,11,4,14,9,4,2,0,1,,,full_time
+NOR_727790,2025,2025-09-14,,Mathias Støfringshaug,Bryne,Tromso,0,2,5,7,3,4,2,5,8,10,1,0,0,0,,,full_time
+NOR_727791,2025,2025-09-14,,Sivert Amland,Sarpsborg FK,Sandefjord,2,1,9,24,5,8,3,6,13,16,3,1,0,0,,,full_time
+NOR_727795,2025,2025-09-14,,Ola Hobber Nilsen,Hamarkameratene,Stromsgodset,1,2,11,18,5,4,6,8,13,9,1,1,0,0,,,full_time
+NOR_727796,2025,2025-09-14,,Stian Røvig Sletner,Haugesund,Rosenborg,0,3,5,14,1,6,2,5,10,13,1,2,0,0,,,full_time
+NOR_727797,2025,2025-09-14,,Eivind Bodding,KFUM Oslo,Viking FK,2,2,10,6,4,3,4,6,15,11,3,1,0,0,,,full_time
+NOR_727798,2025,2025-09-20,,Marius Lien,Fredrikstad,Bryne,1,1,10,10,4,3,4,4,14,12,0,3,0,0,,,full_time
+NOR_727802,2025,2025-09-20,,Kristoffer Hagenes,Vålerenga,KFUM Oslo,1,1,7,9,1,2,1,4,11,20,2,4,0,0,,,full_time
+NOR_727803,2025,2025-09-20,,Mathias Støfringshaug,Sandefjord,SK Brann,0,3,11,14,6,5,4,6,14,15,0,2,1,0,,,full_time
+NOR_727799,2025,2025-09-21,,Marius Hansen Grotta,Stromsgodset,Sarpsborg FK,2,1,12,13,4,3,8,7,11,14,1,2,0,0,,,full_time
+NOR_727800,2025,2025-09-21,,Sigurd Smehus Kringstad,Tromso,Hamarkameratene,1,0,14,13,2,2,3,4,12,12,2,1,0,0,,,full_time
+NOR_727801,2025,2025-09-21,,Tore Hansen,Viking FK,Molde,1,0,29,20,7,4,16,5,9,4,1,1,0,0,,,full_time
+NOR_727804,2025,2025-09-21,,Svein Tore Sinnes,Kristiansund BK,Haugesund,2,0,22,5,7,3,3,1,10,12,2,1,0,0,,,full_time
+NOR_727805,2025,2025-09-21,,Espen Eskas,Rosenborg,Bodo/Glimt,1,1,16,12,2,3,8,3,17,5,3,1,0,0,,,full_time
+NOR_727808,2025,2025-09-27,,Rohit Saggi,Sarpsborg FK,Viking FK,3,3,10,21,4,6,5,12,17,14,1,0,0,0,,,full_time
+NOR_727775,2025,2025-09-28,,Tore Hansen,SK Brann,Fredrikstad,1,0,19,7,6,1,7,5,10,10,0,1,0,0,,,full_time
+NOR_727807,2025,2025-09-28,,Marius Lien,Molde,Vålerenga,4,1,21,16,8,2,5,6,14,10,1,1,0,0,,,full_time
+NOR_727809,2025,2025-09-28,,Usman Aslam,Hamarkameratene,Rosenborg,4,0,29,7,16,3,7,1,16,7,1,0,0,1,,,full_time
+NOR_727812,2025,2025-09-28,,Christian Moen,Tromso,Stromsgodset,3,1,12,7,9,2,5,6,13,5,3,1,0,0,,,full_time
+NOR_727813,2025,2025-09-28,,Kristoffer Hagenes,Bryne,Kristiansund BK,2,0,13,12,6,3,5,5,14,10,5,1,0,0,,,full_time
+NOR_727811,2025,2025-09-29,,Eivind Bodding,Haugesund,Sandefjord,2,3,9,17,6,6,1,6,13,18,2,3,0,0,,,full_time
+NOR_727806,2025,2025-10-01,,Marius Hansen Grotta,KFUM Oslo,Fredrikstad,2,1,8,7,3,4,2,3,12,13,2,1,0,0,,,full_time
+NOR_727814,2025,2025-10-04,,Marius Hansen Grotta,Sandefjord,Bryne,1,0,13,8,3,1,4,3,16,16,0,1,0,0,,,full_time
+NOR_727815,2025,2025-10-04,,Daniel Higraff,Vålerenga,Tromso,1,0,11,13,5,5,7,5,17,14,5,1,0,0,,,full_time
+NOR_727817,2025,2025-10-04,,Rohit Saggi,Kristiansund BK,Molde,2,1,13,16,5,7,5,7,8,10,1,2,0,0,,,full_time
+NOR_727816,2025,2025-10-05,,Ola Hobber Nilsen,Viking FK,SK Brann,3,0,13,5,7,2,6,4,10,14,1,3,0,0,,,full_time
+NOR_727818,2025,2025-10-05,,Stian Røvig Sletner,Fredrikstad,Hamarkameratene,1,1,15,21,9,5,7,8,8,12,0,1,0,0,,,full_time
+NOR_727819,2025,2025-10-05,,Marius Lien,Bodo/Glimt,Haugesund,2,0,36,3,13,1,19,0,9,7,0,0,0,0,,,full_time
+NOR_727820,2025,2025-10-05,,Svein Tore Sinnes,Rosenborg,Sarpsborg FK,2,3,19,13,8,6,11,2,10,24,0,3,1,0,,,full_time
+NOR_727821,2025,2025-10-05,,Sivert Amland,Stromsgodset,KFUM Oslo,1,1,11,13,4,5,3,7,14,8,1,3,0,0,,,full_time
+NOR_727822,2025,2025-10-18,,Ola Hobber Nilsen,Bryne,Rosenborg,2,2,17,13,8,5,7,6,15,12,1,3,0,0,,,full_time
+NOR_727824,2025,2025-10-18,,Usman Aslam,Sarpsborg FK,Bodo/Glimt,2,5,22,23,5,10,7,12,4,7,0,0,0,0,,,full_time
+NOR_727828,2025,2025-10-18,,Marius Hansen Grotta,SK Brann,Haugesund,4,1,20,11,9,5,8,5,9,16,1,3,0,0,,,full_time
+NOR_727823,2025,2025-10-19,,Kristoffer Hagenes,Molde,Sandefjord,1,3,22,11,4,7,10,4,8,13,2,3,0,0,,,full_time
+NOR_727825,2025,2025-10-19,,Daniel Higraff,Stromsgodset,Fredrikstad,0,3,25,16,4,9,6,4,6,8,0,1,0,0,,,full_time
+NOR_727826,2025,2025-10-19,,Espen Eskas,Tromso,Viking FK,1,3,12,9,4,4,1,3,19,17,1,1,0,0,,,full_time
+NOR_727827,2025,2025-10-19,,Tore Hansen,KFUM Oslo,Kristiansund BK,1,1,20,4,5,2,4,2,8,5,1,0,0,0,,,full_time
+NOR_727829,2025,2025-10-19,,Svein Tore Sinnes,Hamarkameratene,Vålerenga,2,1,16,20,7,6,6,8,13,12,3,1,0,0,,,full_time
+NOR_727831,2025,2025-10-25,,Marius Lien,Sarpsborg FK,KFUM Oslo,2,1,7,12,5,7,2,6,11,10,1,3,0,0,,,full_time
+NOR_727837,2025,2025-10-25,,Sivert Amland,Viking FK,Bryne,5,1,13,9,9,3,5,4,8,13,1,1,0,0,,,full_time
+NOR_727830,2025,2025-10-26,,Christian Moen,Sandefjord,Fredrikstad,0,0,12,8,4,5,5,3,11,6,0,0,0,0,,,full_time
+NOR_727832,2025,2025-10-26,,Eivind Bodding,Kristiansund BK,Hamarkameratene,1,3,17,17,5,6,5,7,11,10,2,1,0,0,,,full_time
+NOR_727833,2025,2025-10-26,,Kristoffer Hagenes,Haugesund,Tromso,2,3,8,18,3,5,3,5,17,20,3,2,0,0,,,full_time
+NOR_727834,2025,2025-10-26,,Ola Hobber Nilsen,Bodo/Glimt,Molde,4,1,15,6,6,2,2,1,11,16,1,2,0,0,,,full_time
+NOR_727835,2025,2025-10-26,,Sigurd Smehus Kringstad,Rosenborg,SK Brann,2,3,14,14,4,6,7,8,16,13,2,4,0,0,,,full_time
+NOR_727836,2025,2025-10-26,,Marius Hansen Grotta,Vålerenga,Stromsgodset,2,1,23,6,7,3,16,3,9,15,0,3,0,0,,,full_time
+NOR_727780,2025,2025-10-29,,Daniel Higraff,Rosenborg,Sandefjord,1,1,5,15,2,4,4,6,12,15,1,2,0,0,,,full_time
+NOR_727810,2025,2025-10-29,,Tore Hansen,SK Brann,Bodo/Glimt,1,2,13,4,4,2,2,1,17,10,4,2,0,0,,,full_time
+NOR_727839,2025,2025-11-01,,Sigurd Smehus Kringstad,Vålerenga,Bodo/Glimt,3,1,12,24,4,7,2,12,14,10,0,1,0,0,,,full_time
+NOR_727844,2025,2025-11-01,,Tore Hansen,Molde,Rosenborg,4,2,21,10,14,4,3,8,13,11,4,3,0,0,,,full_time
+NOR_727838,2025,2025-11-02,,Usman Aslam,Bryne,SK Brann,2,1,9,13,4,5,2,5,17,15,2,0,0,1,,,full_time
+NOR_727840,2025,2025-11-02,,Ola Hobber Nilsen,Fredrikstad,Kristiansund BK,3,1,14,18,5,3,2,1,8,12,1,2,0,0,,,full_time
+NOR_727841,2025,2025-11-02,,Marius Hansen Grotta,Hamarkameratene,Sandefjord,3,1,15,18,6,7,8,10,17,13,1,2,0,0,,,full_time
+NOR_727842,2025,2025-11-02,,Stian Røvig Sletner,Tromso,Sarpsborg FK,4,0,11,11,7,2,5,4,10,12,0,2,0,0,,,full_time
+NOR_727843,2025,2025-11-02,,Marius Lien,Stromsgodset,Viking FK,1,2,14,17,6,8,7,13,11,7,2,1,0,0,,,full_time
+NOR_727845,2025,2025-11-02,,Svein Tore Sinnes,KFUM Oslo,Haugesund,1,4,27,11,8,8,16,2,9,7,1,3,0,0,,,full_time
+NOR_727847,2025,2025-11-08,,Svein Tore Sinnes,Viking FK,Hamarkameratene,3,0,19,12,5,3,4,4,14,15,0,4,0,0,,,full_time
+NOR_727853,2025,2025-11-08,,Daniel Higraff,Sarpsborg FK,Fredrikstad,0,2,12,8,3,5,7,6,13,9,2,3,0,0,,,full_time
+NOR_727846,2025,2025-11-09,,Stian Røvig Sletner,Bodo/Glimt,Bryne,5,0,27,7,7,0,14,2,9,5,0,1,0,0,,,full_time
+NOR_727848,2025,2025-11-09,,Christian Moen,SK Brann,KFUM Oslo,1,1,10,5,3,4,7,3,8,9,1,2,0,0,,,full_time
+NOR_727849,2025,2025-11-09,,Eivind Bodding,Haugesund,Molde,0,2,10,13,2,3,5,4,11,9,0,2,0,0,,,full_time
+NOR_727850,2025,2025-11-09,,Sigurd Smehus Kringstad,Kristiansund BK,Stromsgodset,2,1,8,16,4,1,3,8,14,6,2,2,0,0,,,full_time
+NOR_727851,2025,2025-11-09,,Kristoffer Hagenes,Rosenborg,Vålerenga,1,0,21,5,5,2,11,4,10,10,2,3,0,1,,,full_time
+NOR_727852,2025,2025-11-09,,Marius Lien,Sandefjord,Tromso,1,0,6,25,1,3,2,4,16,10,2,2,0,0,,,full_time
+NOR_727854,2025,2025-11-21,,Usman Aslam,KFUM Oslo,Bodo/Glimt,1,2,8,19,3,6,4,6,16,8,5,0,0,0,,,full_time
+NOR_727857,2025,2025-11-22,,Svein Tore Sinnes,Molde,SK Brann,4,0,9,10,5,2,1,4,11,10,4,0,0,0,,,full_time
+NOR_727858,2025,2025-11-22,,Marius Hansen Grotta,Stromsgodset,Sandefjord,2,6,19,24,6,15,10,7,12,18,3,0,0,0,,,full_time
+NOR_727859,2025,2025-11-22,,Ola Hobber Nilsen,Tromso,Rosenborg,1,0,15,5,5,0,5,2,15,10,3,2,0,0,,,full_time
+NOR_727860,2025,2025-11-22,,Daniel Higraff,Vålerenga,Kristiansund BK,3,3,13,16,5,7,5,6,13,12,2,0,1,0,,,full_time
+NOR_727855,2025,2025-11-23,,Christian Moen,Bryne,Sarpsborg FK,0,3,18,16,4,9,5,2,11,8,3,1,0,0,,,full_time
+NOR_727856,2025,2025-11-23,,Tore Hansen,Hamarkameratene,Haugesund,5,0,23,10,11,2,11,5,14,7,1,0,0,0,,,full_time
+NOR_727861,2025,2025-11-23,,Sigurd Smehus Kringstad,Fredrikstad,Viking FK,0,1,12,16,4,8,3,6,10,13,6,3,0,0,,,full_time
+NOR_727862,2025,2025-11-30,,Sivert Amland,Haugesund,Bryne,1,4,7,14,2,7,2,8,6,8,0,0,0,0,,,full_time
+NOR_727863,2025,2025-11-30,,Tore Hansen,Viking FK,Vålerenga,5,1,15,10,5,4,6,3,18,13,1,3,0,0,,,full_time
+NOR_727864,2025,2025-11-30,,Marius Hansen Grotta,Bodo/Glimt,Fredrikstad,5,0,22,3,9,1,7,5,8,5,0,2,0,0,,,full_time
+NOR_727865,2025,2025-11-30,,Rohit Saggi,Sarpsborg FK,Molde,1,0,8,26,4,9,4,11,5,11,0,1,0,0,,,full_time
+NOR_727866,2025,2025-11-30,,Eivind Bodding,Sandefjord,KFUM Oslo,2,0,12,12,3,6,3,12,15,11,2,2,0,0,,,full_time
+NOR_727867,2025,2025-11-30,,Daniel Higraff,Rosenborg,Stromsgodset,6,0,24,13,11,2,5,3,8,10,0,2,0,0,,,full_time
+NOR_727868,2025,2025-11-30,,Marius Lien,SK Brann,Hamarkameratene,3,1,19,3,8,3,8,3,11,8,1,4,0,1,,,full_time
+NOR_727869,2025,2025-11-30,,Usman Aslam,Kristiansund BK,Tromso,1,3,4,14,2,7,0,4,13,14,1,2,0,0,,,full_time

@@ -275,7 +275,8 @@ function marketBlock(league, match, market, m) {
 }
 
 const FLAG_CODES = {nikeliga: "sk", chanceliga: "cz", eredivisie: "nl", ligue1: "fr", proleague: "be",
-  premier_league: "gb-eng", bundesliga: "de", la_liga: "es", serie_a: "it", primeira_liga: "pt"};
+  premier_league: "gb-eng", bundesliga: "de", la_liga: "es", serie_a: "it", primeira_liga: "pt",
+  super_lig: "tr", eliteserien: "no"};
 // Windows nezobrazuje emoji vlajky, preto obrázkové ikony; neznáma liga ostane pri emoji.
 const flagIcon = l => FLAG_CODES[l.key] ? `<span class="fi fi-${FLAG_CODES[l.key]}"></span>` : l.flag;
 

@@ -108,7 +108,7 @@ def _json_updater(module: str, name: str) -> Callable[[str], UpdateResult]:
 
 # football-data.co.uk kód → (football-data.org kód pre rozhodcov, ESPN kód ako druhý zdroj)
 _FD_REFEREES = {"E0": (None, None), "D1": ("BL1", None), "SP1": ("PD", "esp.1"),
-                "I1": ("SA", None), "P1": ("PPL", "por.1")}
+                "I1": ("SA", None), "P1": ("PPL", "por.1"), "T1": (None, "tur.1")}
 
 
 def _footballdata_updater(code: str) -> Callable[[str], UpdateResult]:
@@ -117,9 +117,13 @@ def _footballdata_updater(code: str) -> Callable[[str], UpdateResult]:
         stats = update_league(code, season)
         msg = f"Zápasov: {stats['matches']} (odohraných {stats['played']}), so sudcom {stats['with_referee']}."
         errors = []
-        try:   # football-data.co.uk nemá rozpis budúcich zápasov → football-data.org
-            from scrapers.footballdata.fixtures import update_fixtures
-            fx = update_fixtures(code, season)
+        try:   # football-data.co.uk nemá rozpis budúcich zápasov → football-data.org (Turecko: ESPN)
+            if code == "T1":
+                from scrapers.espn.season import update_fixtures_for
+                fx = update_fixtures_for("super_lig", "tur.1", "T1", season)
+            else:
+                from scrapers.footballdata.fixtures import update_fixtures
+                fx = update_fixtures(code, season)
             msg += f" Rozpis: {fx['fixtures']} budúcich zápasov."
             if fx["unknown_teams"]:
                 errors.append("Rozpis: nepreložené tímy " + ", ".join(fx["unknown_teams"]))
@@ -152,12 +156,21 @@ def _footballdata_updater(code: str) -> Callable[[str], UpdateResult]:
     return run
 
 
+def _update_eliteserien(season: str) -> UpdateResult:
+    from scrapers.espn.season import update_league
+    r = update_league("eliteserien", season)
+    return UpdateResult(f"Odohraných: {r['played']} (nových {r['new']}), so sudcom {r['with_referee']}. "
+                        f"Rozpis: {r['fixtures']} budúcich zápasov.")
+
+
 def _fd(key: str, name: str, flag: str, code: str) -> League:
     # Rozhodcovia sa nominujú pár dní pred zápasom → pri rozpise sa dajú vybrať ručne.
-    return League(key, name, flag, "football-data.co.uk + football-data.org", "csv", manual_only=False,
-                  referee_select=True,
-                  update_cli=(f"python -m scrapers.footballdata.scraper --league {code} && "
-                              f"python -m scrapers.footballdata.fixtures --league {code} && "
+    fixtures = ("python -m scrapers.espn.season --turkey-fixtures && "
+                "python -m scrapers.footballdata.referees_espn --league tur.1" if code == "T1"
+                else f"python -m scrapers.footballdata.fixtures --league {code}")
+    source = "football-data.co.uk + ESPN" if code == "T1" else "football-data.co.uk + football-data.org"
+    return League(key, name, flag, source, "csv", manual_only=False, referee_select=True,
+                  update_cli=(f"python -m scrapers.footballdata.scraper --league {code} && {fixtures} && "
                               f"python -m scrapers.footballdata.offsides_espn --league {code}"),
                   updater=_footballdata_updater(code))
 
@@ -182,6 +195,10 @@ LEAGUES: list[League] = [
     _fd("la_liga", "La Liga", "🇪🇸", "SP1"),
     _fd("serie_a", "Serie A", "🇮🇹", "I1"),
     _fd("primeira_liga", "Primeira Liga", "🇵🇹", "P1"),
+    _fd("super_lig", "Süper Lig", "🇹🇷", "T1"),
+    # kalendárna sezóna: priečinok _2627 = rok 2026
+    League("eliteserien", "Eliteserien", "🇳🇴", "ESPN", "csv", manual_only=False, referee_select=True,
+           update_cli="python -m scrapers.espn.season", updater=_update_eliteserien),
 ]
 
 BY_KEY: dict[str, League] = {lg.key: lg for lg in LEAGUES}

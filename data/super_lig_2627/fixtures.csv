@@ -1,0 +1,19 @@
+match_id,date,round,home_team,away_team,referee,status
+T1_401888364,2026-12-11 18:00,,Corum,Amedspor,,pre_match
+T1_401888221,2026-12-12 11:30,,Erzurumspor,Kasimpasa,,pre_match
+T1_401888226,2026-12-12 14:00,,Alanyaspor,Samsunspor,,pre_match
+T1_401888227,2026-12-12 17:00,,Eyupspor,Galatasaray,,pre_match
+T1_401888222,2026-12-13 11:30,,Kocaelispor,Genclerbirligi,,pre_match
+T1_401888225,2026-12-13 14:00,,Rizespor,Buyuksehyr,,pre_match
+T1_401888224,2026-12-13 14:00,,Goztep,Konyaspor,,pre_match
+T1_401888223,2026-12-13 17:00,,Fenerbahce,Trabzonspor,,pre_match
+T1_401888228,2026-12-14 18:00,,Gaziantep,Besiktas,,pre_match
+T1_401888363,2026-12-18 18:00,,Amedspor,Goztep,,pre_match
+T1_401888219,2026-12-18 18:00,,Kasimpasa,Fenerbahce,,pre_match
+T1_401888217,2026-12-19 11:30,,Konyaspor,Eyupspor,,pre_match
+T1_401888218,2026-12-19 14:00,,Buyuksehyr,Erzurumspor,,pre_match
+T1_401888216,2026-12-19 17:00,,Galatasaray,Alanyaspor,,pre_match
+T1_401888362,2026-12-20 11:30,,Genclerbirligi,Corum,,pre_match
+T1_401888214,2026-12-20 14:00,,Samsunspor,Gaziantep,,pre_match
+T1_401888215,2026-12-20 17:00,,Besiktas,Rizespor,,pre_match
+T1_401888220,2026-12-21 18:00,,Trabzonspor,Kocaelispor,,pre_match

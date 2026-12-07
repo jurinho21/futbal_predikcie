@@ -55,6 +55,14 @@ ALIASES = {
     "Hradec Králové": "FC Hradec Králové", "Viktoria Plzeň": "FC Viktoria Plzeň", "Teplice": "FK Teplice",
     "Sigma Olomouc": "SK Sigma Olomouc", "Artis Brno": "SK Artis Brno", "Slovácko": "1.FC Slovácko",
     "Jablonec": "FK Jablonec", "Sparta Praha": "AC Sparta Praha", "Mladá Boleslav": "FK Mladá Boleslav",
+    # Eliteserien
+    "Sarpsborg 08": "Sarpsborg FK", "Brann Bergen": "SK Brann", "Brann": "SK Brann", "Start": "IK Start",
+    "Viking Stavanger": "Viking FK", "Viking": "Viking FK", "HamKam": "Hamarkameratene", "Molde FK": "Molde",
+    "B.Glimt": "Bodo/Glimt", "Kristiansund": "Kristiansund BK",
+    # Süper Lig
+    "Corum FK": "Corum", "Amed SK": "Amedspor", "Basaksehir": "Buyuksehyr", "Istanbul Basaksehir": "Buyuksehyr",
+    "Gaziantep BB": "Gaziantep", "Gaziantep FK": "Gaziantep", "BB Erzurumspor": "Erzurumspor",
+    "Caykur Rizespor": "Rizespor", "Göztepe": "Goztep", "Goztepe": "Goztep",
 }
 
 

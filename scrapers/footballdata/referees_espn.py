@@ -4,6 +4,8 @@ espn_referees.py — doplní rozhodcov z ESPN API do matches.csv
 ESPN API je verejné, nevyžaduje API kľúč.
 Podporované ligy:
     por.1  — Primeira Liga
+    esp.1  — La Liga
+    tur.1  — Süper Lig
     (rozšíriteľné na ďalšie)
 
 Použitie:
@@ -33,6 +35,7 @@ HEADERS = headers()
 LEAGUES = {
     "por.1": {"name": "Primeira Liga", "dir": "primeira_liga"},
     "esp.1": {"name": "La Liga",       "dir": "la_liga"},
+    "tur.1": {"name": "Süper Lig",     "dir": "super_lig"},
 }
 
 # ESPN názvy tímov → CSV názvy
@@ -50,6 +53,15 @@ TEAM_MAP = {
     "Deportivo":             "La Coruna",
     "Espanyol":              "Espanol",
     "Rayo Vallecano":        "Vallecano",
+    # Süper Lig
+    "Istanbul Basaksehir":   "Buyuksehyr",
+    "Erzurum BB":            "Erzurumspor",
+    "Amed SFK":              "Amedspor",
+    "Caykur Rizespor":       "Rizespor",
+    "Fatih Karagümrük":      "Karagumruk",
+    "Goztepe":               "Goztep",
+    "Çorum FK":              "Corum",
+    "Gaziantep FK":          "Gaziantep",
 }
 
 
