@@ -25,7 +25,7 @@ def _prepare(df: Optional[pd.DataFrame], cols: dict) -> Optional[pd.DataFrame]:
     for col in (h, a):
         out[col] = pd.to_numeric(out[col], errors="coerce")
     # Zdroj, ktorý nikdy nezapíše nulu, ju vynecháva: prázdne je 0, ak má zápas ostatné štatistiky (strely).
-    known = out[[h, a]].stack()
+    known = out[[h, a]].stack().dropna()      # sezóna úplne bez údaja nie sú nuly
     if len(known) and not (known == 0).any() and "home_shots" in out.columns:
         played = pd.to_numeric(out["home_shots"], errors="coerce").notna()
         if "status" in out.columns:

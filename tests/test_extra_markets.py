@@ -53,3 +53,22 @@ def test_history_level_moves_towards_current_season():
     old[["home_shots", "away_shots"]] = old[["home_shots", "away_shots"]] / 2
     moved = _to_current_level(old, current, cols, k=20)
     assert abs(moved["home_shots"].mean() - (current["home_shots"].mean() + old["home_shots"].mean()) / 2) < 1e-9
+
+
+def test_season_without_offsides_is_not_zero():
+    from model.extra import _prepare
+    df = _frame()
+    df["home_offsides"] = df["away_offsides"] = ""
+    assert _prepare(df, config.EXTRA_MARKETS["offsides"])["total_offsides"].isna().all()
+
+
+def test_blank_missing_offsides_keeps_real_zeros():
+    from scrapers.footballdata.offsides_espn import blank_missing_offsides
+
+    def month(m, pairs):
+        return [{"date": f"2026-{m:02d}-01", "home_offsides": h, "away_offsides": a} for h, a in pairs]
+
+    broken = month(3, [("0", "0")] * 8)
+    normal = month(9, [("0", "0")] + [("2", "1")] * 9)
+    assert blank_missing_offsides(broken + normal) == 8
+    assert broken[0]["home_offsides"] == "" and normal[0]["home_offsides"] == "0"
