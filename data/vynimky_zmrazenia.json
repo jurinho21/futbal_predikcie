@@ -1,0 +1,33 @@
+{
+  "popis": "Evidencia výnimiek a zmien pravidiel počas zmrazenia (config.RULES_FREEZE_TARGET). Nový záznam pridaj pri každej výnimke; RULES_LOGIC sa zvyšuje len pri zmene logiky výberu.",
+  "vynimky": [
+    {
+      "datum": "2026-12-04",
+      "rozhodol": "používateľ",
+      "zmena": "web/autotips.py po prvom tipe na zápas od kancelárie už z jej neskorších čítaní nič nezapisuje.",
+      "rules_logic_zvyseny": false,
+      "dopad_na_vzorku": "vzorka pokračuje bez rozdelenia"
+    },
+    {
+      "datum": "2026-12-04",
+      "rozhodol": "používateľ",
+      "zmena": "Zámok platí po trhoch: trh, ktorý pri zápase pribudne až po prvom tipe, dostane tipy z prvého čítania, v ktorom sa objaví.",
+      "rules_logic_zvyseny": false,
+      "dopad_na_vzorku": "vzorka pokračuje bez rozdelenia"
+    },
+    {
+      "datum": "2026-12-04",
+      "rozhodol": "používateľ",
+      "zmena": "Kalibrácia pravdepodobností zavedená len v tieňovom režime: počíta sa na stránke z vyhodnotených tipov, nemení model_prob ani výber tipov.",
+      "rules_logic_zvyseny": false,
+      "dopad_na_vzorku": "žiadny"
+    },
+    {
+      "datum": "2026-12-05",
+      "rozhodol": "používateľ",
+      "zmena": "Strana trhu (total, domáci, hostia), ktorá ešte nemá tip od tej istej kancelárie, sa posúdi znova podľa aktuálneho nastavenia, ak je línia nová alebo jej kurz oproti predošlému čítaniu stúpol. Strana s tipom ostáva zamknutá. web/autotips.py si pamätá videné línie a kurzy v data/auto_tipy.json. Ak už má trh najlepší tip (ktorákoľvek strana), nový tip z inej strany sa zapíše ako value.",
+      "rules_logic_zvyseny": false,
+      "dopad_na_vzorku": "vzorka pokračuje bez rozdelenia; zápas môže mať na trhu viac tipov (po jednom na stranu)"
+    }
+  ]
+}

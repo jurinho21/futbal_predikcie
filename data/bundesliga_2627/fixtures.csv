@@ -1,13 +1,4 @@
 match_id,date,round,home_team,away_team,referee,status
-D1_20261204_BAYERNMU_PADERBOR,2026-12-04 20:30,12,Bayern Munich,Paderborn,,pre_match
-D1_20261205_UNIONBER_HAMBURG,2026-12-05 15:30,12,Union Berlin,Hamburg,,pre_match
-D1_20261205_LEVERKUS_M'GLADBA,2026-12-05 15:30,12,Leverkusen,M'gladbach,,pre_match
-D1_20261205_RBLEIPZI_MAINZ,2026-12-05 15:30,12,RB Leipzig,Mainz,,pre_match
-D1_20261205_FREIBURG_HOFFENHE,2026-12-05 15:30,12,Freiburg,Hoffenheim,,pre_match
-D1_20261205_AUGSBURG_FCKOLN,2026-12-05 15:30,12,Augsburg,FC Koln,,pre_match
-D1_20261205_EINFRANK_WERDERBR,2026-12-05 18:30,12,Ein Frankfurt,Werder Bremen,,pre_match
-D1_20261206_SCHALKE0_DORTMUND,2026-12-06 15:30,12,Schalke 04,Dortmund,,pre_match
-D1_20261206_ELVERSBE_STUTTGAR,2026-12-06 17:30,12,Elversberg,Stuttgart,,pre_match
 D1_20261211_HAMBURG_SCHALKE0,2026-12-11 20:30,13,Hamburg,Schalke 04,,pre_match
 D1_20261212_PADERBOR_ELVERSBE,2026-12-12 15:30,13,Paderborn,Elversberg,,pre_match
 D1_20261212_STUTTGAR_UNIONBER,2026-12-12 15:30,13,Stuttgart,Union Berlin,,pre_match

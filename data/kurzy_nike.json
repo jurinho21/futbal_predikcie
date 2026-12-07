@@ -1,11 +1,11 @@
 {
  "book": "Niké",
  "url": "https://www.nike.sk",
- "fetched": "2026-12-04 20:46",
- "note": "",
+ "fetched": "2026-12-05 10:05",
+ "note": "Nike zaverecne",
  "matches": {
   "nikeliga:MŠK Žilina_FC Spartak Trnava": {
-   "fetched": "2026-12-04 20:46",
+   "fetched": "2026-12-05 10:05",
    "markets": {
     "fouls": {
      "total": {

@@ -1,12 +1,4 @@
 match_id,date,round,home_team,away_team,referee,status
-I1_20261204_BOLOGNA_ROMA,2026-12-04 20:45,14,Bologna,Roma,,pre_match
-I1_20261205_MONZA_COMO,2026-12-05 15:00,14,Monza,Como,,pre_match
-I1_20261205_FROSINON_INTER,2026-12-05 18:00,14,Frosinone,Inter,,pre_match
-I1_20261205_NAPOLI_LECCE,2026-12-05 20:45,14,Napoli,Lecce,,pre_match
-I1_20261206_GENOA_TORINO,2026-12-06 12:30,14,Genoa,Torino,,pre_match
-I1_20261206_LAZIO_ATALANTA,2026-12-06 15:00,14,Lazio,Atalanta,,pre_match
-I1_20261206_JUVENTUS_UDINESE,2026-12-06 18:00,14,Juventus,Udinese,,pre_match
-I1_20261206_MILAN_PARMA,2026-12-06 20:45,14,Milan,Parma,,pre_match
 I1_20261207_VENEZIA_SASSUOLO,2026-12-07 18:30,14,Venezia,Sassuolo,,pre_match
 I1_20261207_FIORENTI_CAGLIARI,2026-12-07 20:45,14,Fiorentina,Cagliari,,pre_match
 I1_20261211_UDINESE_FROSINON,2026-12-11 20:45,15,Udinese,Frosinone,,pre_match

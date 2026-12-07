@@ -1,0 +1,8 @@
+checked_at,tip_id,match_date,home_team,away_team,book,bet_type,line,direction,stats_actual,stats_status,home_cards,away_cards,book_status,source
+2026-12-04 22:43,85a0959fa61b,2026-12-04 17:00,FK Pardubice,SK Slavia Praha,Tipsport,home,1.5,U,4,lost,4,0,lost,https://www.flashscore.com/match/football/fk-pardubice-Ys4YYBPn/slavia-prague-viXGgnyB/?mid=jTOSJbmf
+2026-12-04 22:43,50c124482e2f,2026-12-04 17:00,FK Pardubice,SK Slavia Praha,Fortuna,1x2,0,X,4:0,lost,4,0,lost,https://www.flashscore.com/match/football/fk-pardubice-Ys4YYBPn/slavia-prague-viXGgnyB/?mid=jTOSJbmf
+2026-12-04 23:31,1c0b5c9b222d,2026-12-04 20:00,Telstar,FC Groningen,Fortuna,1x2,0,X,2:2,won,2,2,won,https://www.flashscore.com/match/football/groningen-MBUGcjb9/telstar-Aw0qTPat/?mid=nV0g660B
+2026-12-04 23:31,7c0d1ab7db52,2026-12-04 20:00,Telstar,FC Groningen,Fortuna,total,2.5,U,4,lost,2,2,lost,https://www.flashscore.com/match/football/groningen-MBUGcjb9/telstar-Aw0qTPat/?mid=nV0g660B
+2026-12-04 23:31,3f2fbe2fdee7,2026-12-04 20:45,Toulouse FC,PSG,Fortuna,away,1.5,O,2,won,2,2,won,https://www.flashscore.com/match/football/psg-CjhkPw0k/toulouse-MLmY2yB1/?mid=YoDu3Xa5
+2026-12-04 23:31,e11b0f903802,2026-12-04 20:45,Toulouse FC,PSG,Fortuna,1x2,0,2,2:2,lost,2,2,lost,https://www.flashscore.com/match/football/psg-CjhkPw0k/toulouse-MLmY2yB1/?mid=YoDu3Xa5
+2026-12-04 23:31,6fb95d6801f4,2026-12-04 20:45,Toulouse FC,PSG,Fortuna,1x2,0,X,2:2,won,2,2,won,https://www.flashscore.com/match/football/psg-CjhkPw0k/toulouse-MLmY2yB1/?mid=YoDu3Xa5

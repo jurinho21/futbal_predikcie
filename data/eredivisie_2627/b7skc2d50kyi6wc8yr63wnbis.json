@@ -2,14 +2,260 @@
   "oid": "b7skc2d50kyi6wc8yr63wnbis",
   "slug": "https://eredivisie.com/competition/match/willem-ii-feyenoord/",
   "date": "2026-12-05 16:30",
-  "status": "pre_match",
-  "attendance": 0,
+  "status": "full_time",
+  "attendance": 14700,
   "referee": "Jeroen Manschot",
   "home_team": "Willem II",
   "away_team": "Feyenoord",
-  "home_score": 0,
+  "home_score": 1,
   "away_score": 0,
-  "home": {},
-  "away": {},
-  "goals": []
+  "home": {
+    "passes_accurate": {
+      "total": 222,
+      "first_half": 115,
+      "second_half": 107
+    },
+    "shots_blocked": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "cleanSheet": {
+      "total": 1,
+      "first_half": null,
+      "second_half": null
+    },
+    "corners_taken": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "fouls": {
+      "total": 13,
+      "first_half": 10,
+      "second_half": 3
+    },
+    "fouls_won": {
+      "total": 11,
+      "first_half": 3,
+      "second_half": 8
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "goalKicks": {
+      "total": 10,
+      "first_half": 5,
+      "second_half": 5
+    },
+    "goals": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 7,
+      "first_half": 0,
+      "second_half": 7
+    },
+    "shots_on_target": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "possession": {
+      "total": 31,
+      "first_half": 32,
+      "second_half": 30
+    },
+    "saves": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "shots_off_target": {
+      "total": 10,
+      "first_half": 6,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 44,
+      "first_half": 14,
+      "second_half": 30
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 298,
+      "first_half": 152,
+      "second_half": 146
+    },
+    "shots": {
+      "total": 18,
+      "first_half": 9,
+      "second_half": 9
+    },
+    "tackles": {
+      "total": 24,
+      "first_half": 7,
+      "second_half": 17
+    },
+    "totalThrows": {
+      "total": 10,
+      "first_half": 3,
+      "second_half": 7
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "tackles_won": {
+      "total": 15,
+      "first_half": 5,
+      "second_half": 10
+    },
+    "formation": {
+      "total": 4141,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 549,
+      "first_half": 275,
+      "second_half": 274
+    },
+    "shots_blocked": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "corners_taken": {
+      "total": 7,
+      "first_half": 0,
+      "second_half": 7
+    },
+    "fouls": {
+      "total": 12,
+      "first_half": 3,
+      "second_half": 9
+    },
+    "fouls_won": {
+      "total": 13,
+      "first_half": 10,
+      "second_half": 3
+    },
+    "goalKicks": {
+      "total": 8,
+      "first_half": 4,
+      "second_half": 4
+    },
+    "goals_conceded": {
+      "total": 1,
+      "first_half": 1,
+      "second_half": 0
+    },
+    "corners_conceded": {
+      "total": 2,
+      "first_half": 2,
+      "second_half": 0
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "possession": {
+      "total": 68,
+      "first_half": 67,
+      "second_half": 69
+    },
+    "saves": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "shots_off_target": {
+      "total": 8,
+      "first_half": 2,
+      "second_half": 6
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 0,
+      "second_half": 5
+    },
+    "clearances": {
+      "total": 14,
+      "first_half": 6,
+      "second_half": 8
+    },
+    "passes": {
+      "total": 628,
+      "first_half": 321,
+      "second_half": 307
+    },
+    "shots": {
+      "total": 18,
+      "first_half": 3,
+      "second_half": 15
+    },
+    "tackles": {
+      "total": 15,
+      "first_half": 4,
+      "second_half": 11
+    },
+    "totalThrows": {
+      "total": 26,
+      "first_half": 15,
+      "second_half": 11
+    },
+    "yellow_cards": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 7,
+      "first_half": 0,
+      "second_half": 7
+    },
+    "tackles_won": {
+      "total": 11,
+      "first_half": 3,
+      "second_half": 8
+    },
+    "formation": {
+      "total": 433,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 39,
+      "team": "home",
+      "player": "D. Haen",
+      "assist": "T. Vilhena",
+      "type": "goal",
+      "period": 1
+    }
+  ]
 }

@@ -1,0 +1,336 @@
+checked_at,tip_id,match_date,home_team,away_team,book,source_book,market,bet_type,line,direction,status,actual_value,profit,note
+2026-12-04 23:44,95fd8fc2af4e,2026-12-04 20:30,Bayern Munich,Paderborn,Tipsport,Tipsport,fouls,total,18.5,O,lost,<=16,-1.0,Fauly spolu: vyhralo menej ako 16.5
+2026-12-04 23:44,afcc49cf467d,2026-12-04 20:30,Bayern Munich,Paderborn,Tipsport,Tipsport,corners,away,3.5,O,won,>=4,2.11,Rohy Paderborn: vyhralo viac ako 3.5
+2026-12-04 23:44,01742469339a,2026-12-04 21:00,Alaves,Espanol,Tipsport,Tipsport,yellow_cards,total,6.5,O,lost,6,-1.0,ZK: viac ako 5.5 aj menej ako 6.5
+2026-12-04 23:44,2b85d7efa9f8,2026-12-04 20:45,Bologna,Roma,Fortuna,Tipsport,shots_on_target,1x2,0,1,won,domaci>hostia,2.1,Viac striel na branu: Bologna
+2026-12-04 23:44,bbd15d3fba94,2026-12-04 20:45,Bologna,Roma,Fortuna,Tipsport,fouls,1x2,0,2,won,hostia>domaci,0.95,Viac faulov: AS Roma
+2026-12-04 23:51,3418f65d70b1,2026-12-04 21:15,Sp Lisbon,Maritimo,Tipsport,Tipsport,fouls,total,23.5,O,lost,<=23,-1.0,Fauly spolu: vyhralo menej ako 23.5
+2026-12-04 23:51,e2694395ede1,2026-12-04 21:15,Sp Lisbon,Maritimo,Fortuna,Tipsport,fouls,1x2,0,1,lost,hostia>domaci,-1.0,Viac faulov: Maritimo
+2026-12-04 23:51,204852818953,2026-12-04 21:15,Sp Lisbon,Maritimo,Fortuna,Tipsport,corners,home,4.5,U,lost,6,-1.0,"Rohy: spolu 11, Sporting viac a menej ako 6.5"
+2026-12-05 00:05,95fd8fc2af4e,2026-12-04 20:30,Bayern Munich,Paderborn,Tipsport,Fortuna,fouls,total,18.5,O,lost,<=14,-1.0,Fortuna potvrdila
+2026-12-05 00:05,afcc49cf467d,2026-12-04 20:30,Bayern Munich,Paderborn,Tipsport,Fortuna,corners,away,3.5,O,won,4,2.11,Fortuna potvrdila
+2026-12-05 00:05,9e068362d2a9,2026-12-04 21:00,Alaves,Espanol,Fortuna,Fortuna,fouls,home,13.5,O,won,>=15,1.3,Fortuna Alaves fauly viac ako 14.5
+2026-12-05 00:05,555dc1505139,2026-12-04 21:15,Sp Lisbon,Maritimo,Fortuna,Fortuna,shots_on_target,away,2.5,O,lost,2,-1.0,Fortuna strely na branu 7:2
+2026-12-05 00:05,e18707fa716c,2026-12-04 21:15,Sp Lisbon,Maritimo,Fortuna,Fortuna,yellow_cards,1x2,0,1,lost,hostia>domaci,-1.0,Fortuna viac ZK: Maritimo
+2026-12-05 00:05,d21c475b1af4,2026-12-04 21:15,Sp Lisbon,Maritimo,Fortuna,Fortuna,yellow_cards,home,2.5,O,lost,<=1,-1.0,Fortuna Sporting ZK menej ako 1.5
+2026-12-05 00:05,e2694395ede1,2026-12-04 21:15,Sp Lisbon,Maritimo,Fortuna,Fortuna,fouls,1x2,0,1,lost,8:15,-1.0,Fortuna potvrdila
+2026-12-05 00:05,bf017de49470,2026-12-04 21:15,Sp Lisbon,Maritimo,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,hostia>domaci,-1.0,Fortuna viac ZK: Maritimo
+2026-12-05 00:05,3418f65d70b1,2026-12-04 21:15,Sp Lisbon,Maritimo,Tipsport,Fortuna,fouls,total,23.5,O,lost,23,-1.0,Fortuna potvrdila
+2026-12-05 00:05,ea59489f8351,2026-12-04 20:45,Bologna,Roma,Fortuna,Fortuna,shots_on_target,home,4.5,O,won,7,1.9,Fortuna strely na branu 7:4
+2026-12-05 00:05,4fd9f6349c46,2026-12-04 20:45,Bologna,Roma,Fortuna,Fortuna,fouls,home,10.5,U,lost,>=13,-1.0,Fortuna Bologna fauly viac ako 12.5
+2026-12-05 00:05,d06e8a7852e2,2026-12-04 20:45,Bologna,Roma,Fortuna,Fortuna,shots_on_target,home,5.5,O,won,7,3.75,Fortuna strely na branu 7:4
+2026-12-05 00:05,2b85d7efa9f8,2026-12-04 20:45,Bologna,Roma,Fortuna,Fortuna,shots_on_target,1x2,0,1,won,7:4,2.1,Fortuna potvrdila
+2026-12-05 21:32,5900f977bbbb,2026-12-05 15:30,Augsburg,FC Koln,Tipsport,Tipsport,corners,total,12.5,O,lost,9,-1.0,Tipsport corners total: vyhralo menej ako 12.5
+2026-12-05 21:32,b14b27054f23,2026-12-05 15:30,Leverkusen,M'gladbach,Tipsport,Tipsport,corners,away,3.5,O,lost,2,-1.0,Tipsport corners away: vyhralo menej ako 3.5
+2026-12-05 21:32,49dcf0573af8,2026-12-05 15:30,Augsburg,FC Koln,Tipsport,Tipsport,shots_on_target,home,6.5,O,won,7-10,1.58,Tipsport shots_on_target home: vyhralo viac ako 6.5
+2026-12-05 21:32,07ca48568e64,2026-12-05 15:30,Augsburg,FC Koln,Tipsport,Tipsport,shots_on_target,1x2,0,1,won,,0.65,Tipsport 1x2 vyhralo domaci
+2026-12-05 21:32,304ab14ce046,2026-12-05 15:30,Freiburg,Hoffenheim,Tipsport,Tipsport,shots_on_target,home,4.5,U,lost,7-9,-1.0,Tipsport shots_on_target home: vyhralo viac ako 4.5
+2026-12-05 21:32,5d9973372eb0,2026-12-05 15:30,Freiburg,Hoffenheim,Tipsport,Tipsport,shots_on_target,1x2,0,2,lost,,-1.0,Tipsport 1x2 vyhralo domaci
+2026-12-05 21:32,e6680656eb9f,2026-12-05 15:00,1.FC Slovácko,FK Jablonec,Tipsport,Tipsport,fouls,home,10.5,U,lost,>=16,-1.0,Tipsport fouls home: vyhralo viac ako 10.5
+2026-12-05 21:32,34941f9566d8,2026-12-05 15:00,SK Sigma Olomouc,SK Artis Brno,Tipsport,Tipsport,corners,total,9.5,U,won,9,1.54,Tipsport corners total: vyhralo menej ako 9.5
+2026-12-05 21:32,479b62ce734b,2026-12-05 15:00,FC Slovan Liberec,FC Zbrojovka Brno,Tipsport,Tipsport,corners,away,3.5,U,lost,6-11,-1.0,Tipsport corners away: vyhralo viac ako 3.5
+2026-12-05 21:32,19ac3075de5c,2026-12-05 15:00,1.FC Slovácko,FK Jablonec,Tipsport,Tipsport,yellow_cards,total,2.5,U,lost,>=5,-1.0,Tipsport yellow_cards total: vyhralo viac ako 2.5
+2026-12-05 21:32,3b55c39a8924,2026-12-05 15:00,FC Slovan Liberec,FC Zbrojovka Brno,Tipsport,Tipsport,corners,1x2,0,1,lost,,-1.0,Tipsport 1x2 vyhralo hostia
+2026-12-05 21:32,d637ca99a7f6,2026-12-05 15:00,1.FC Slovácko,FK Jablonec,Tipsport,Tipsport,corners,1x2,0,1,won,,1.25,Tipsport 1x2 vyhralo domaci
+2026-12-05 21:32,7b28b41bc660,2026-12-05 15:00,SK Sigma Olomouc,SK Artis Brno,Tipsport,Tipsport,yellow_cards,home,1.5,O,won,>=4,1.19,Tipsport yellow_cards home: vyhralo viac ako 1.5
+2026-12-05 21:32,a0ff2a1ce905,2026-12-05 15:00,SK Sigma Olomouc,SK Artis Brno,Tipsport,Tipsport,yellow_cards,1x2,0,1,won,,2.66,Tipsport 1x2 vyhralo domaci
+2026-12-05 21:32,e2d14e4ba334,2026-12-05 15:00,1.FC Slovácko,FK Jablonec,Tipsport,Tipsport,corners,away,3.5,U,won,<=3,1.94,Tipsport corners away: vyhralo menej ako 3.5
+2026-12-05 21:32,f9c50cb0a6a9,2026-12-05 15:00,FC Slovan Liberec,FC Zbrojovka Brno,Tipsport,Tipsport,yellow_cards,total,2.5,U,lost,>=5,-1.0,Tipsport yellow_cards total: vyhralo viac ako 2.5
+2026-12-05 21:32,fd5bf13ab925,2026-12-05 15:00,SK Sigma Olomouc,SK Artis Brno,Tipsport,Tipsport,corners,home,6.5,U,won,4,0.69,Tipsport corners home: vyhralo menej ako 6.5
+2026-12-05 21:32,abb5aa7867a1,2026-12-05 16:30,Willem II,Feyenoord,Tipsport,Tipsport,yellow_cards,1x2,0,2,lost,,-1.0,Tipsport 1x2 vyhralo rovnako
+2026-12-05 21:32,5e731dd83451,2026-12-05 16:30,Willem II,Feyenoord,Tipsport,Tipsport,yellow_cards,away,1.5,O,lost,<=1,-1.0,Tipsport yellow_cards away: vyhralo menej ako 1.5
+2026-12-05 21:32,8977692bf8e8,2026-12-05 16:30,Willem II,Feyenoord,Tipsport,Tipsport,corners,home,2.5,O,lost,2,-1.0,Tipsport corners home: vyhralo menej ako 2.5
+2026-12-05 21:32,7da8dc49a7b8,2026-12-05 16:15,Vallecano,Levante,Tipsport,Tipsport,corners,total,12.5,O,won,>=14,2.76,Tipsport corners total: vyhralo viac ako 12.5
+2026-12-05 21:32,b138617fdf90,2026-12-05 14:00,Santander,La Coruna,Tipsport,Tipsport,yellow_cards,total,3.5,U,won,<=3,1.97,Tipsport yellow_cards total: vyhralo menej ako 3.5
+2026-12-05 21:32,817cfa8a5c5a,2026-12-05 17:15,LOSC,AJ Auxerre,Tipsport,Tipsport,corners,1x2,0,2,lost,9:3,-1.0,Tipsport 1x2 vyhralo domaci
+2026-12-05 21:32,fc4b9d7848f9,2026-12-05 17:15,LOSC,AJ Auxerre,Tipsport,Tipsport,corners,home,5.5,U,lost,9,-1.0,Tipsport corners home: vyhralo viac ako 5.5
+2026-12-05 21:32,c53d6a83220c,2026-12-05 17:15,LOSC,AJ Auxerre,Tipsport,Tipsport,corners,away,4.5,O,lost,3,-1.0,Tipsport corners away: vyhralo menej ako 4.5
+2026-12-05 21:32,af96575a5f06,2026-12-05 15:30,MFK Zemplín Michalovce,ŠK Slovan Bratislava,Tipsport,Tipsport,corners,away,5.5,U,lost,10-12,-1.0,Tipsport corners away: vyhralo viac ako 5.5
+2026-12-05 21:32,e286e103174e,2026-12-05 18:00,MŠK Žilina,FC Spartak Trnava,Tipsport,Tipsport,corners,home,4.5,U,lost,5,-1.0,Tipsport corners home: vyhralo viac ako 4.5
+2026-12-05 21:32,aa5db6ac561c,2026-12-05 15:30,KFC Komárno,MFK Dukla Banská Bystrica,Tipsport,Tipsport,corners,away,4.5,O,won,>=6,1.31,Tipsport corners away: vyhralo viac ako 4.5
+2026-12-05 21:32,12b604aa0bea,2026-12-05 15:30,MFK Ružomberok,AS Trenčín,Tipsport,Tipsport,fouls,total,24.5,U,lost,>=25,-1.0,Tipsport fouls total: vyhralo viac ako 24.5
+2026-12-05 21:32,2dcd84a37810,2026-12-05 15:30,MFK Ružomberok,AS Trenčín,Tipsport,Tipsport,yellow_cards,total,2.5,U,lost,4,-1.0,Tipsport yellow_cards total: vyhralo viac ako 2.5
+2026-12-05 21:32,7faab2e942f0,2026-12-05 15:30,KFC Komárno,MFK Dukla Banská Bystrica,Tipsport,Tipsport,yellow_cards,total,2.5,U,lost,3,-1.0,Tipsport yellow_cards total: vyhralo viac ako 2.5
+2026-12-05 21:32,8a5880932bea,2026-12-05 18:00,MŠK Žilina,FC Spartak Trnava,Tipsport,Tipsport,yellow_cards,away,2.5,O,won,>=3,1.17,Tipsport yellow_cards away: vyhralo viac ako 2.5
+2026-12-05 21:32,e8b0a3b1cbf4,2026-12-05 15:30,MFK Ružomberok,AS Trenčín,Tipsport,Tipsport,yellow_cards,1x2,0,X,lost,,-1.0,Tipsport 1x2 vyhralo hostia
+2026-12-05 21:32,8ce2e2fe3770,2026-12-05 15:30,KFC Komárno,MFK Dukla Banská Bystrica,Tipsport,Tipsport,yellow_cards,1x2,0,X,lost,,-1.0,Tipsport 1x2 vyhralo domaci
+2026-12-05 21:32,dfb098548f07,2026-12-05 13:30,Chelsea,Liverpool,Tipsport,Tipsport,fouls,total,22.5,U,lost,26,-1.0,Tipsport fouls total: vyhralo viac ako 22.5
+2026-12-05 21:32,decf49146bbe,2026-12-05 16:00,Bournemouth,Hull,Tipsport,Tipsport,fouls,total,23.5,O,lost,10-19,-1.0,Tipsport fouls total: vyhralo menej ako 23.5
+2026-12-05 21:32,6e130b7d4311,2026-12-05 16:00,Leeds,Ipswich,Tipsport,Tipsport,fouls,home,12.5,O,won,>=13,2.17,Tipsport fouls home: vyhralo viac ako 12.5
+2026-12-05 21:32,46b5672da072,2026-12-05 16:00,Man United,Coventry,Tipsport,Tipsport,shots_on_target,away,3.5,O,won,>=5,0.97,Tipsport shots_on_target away: vyhralo viac ako 3.5
+2026-12-05 21:32,a4093228e6f8,2026-12-05 16:00,Leeds,Ipswich,Tipsport,Tipsport,shots_on_target,away,3.5,O,lost,<=2,-1.0,Tipsport shots_on_target away: vyhralo menej ako 3.5
+2026-12-05 21:32,20cd592f9a91,2026-12-05 13:30,Chelsea,Liverpool,Tipsport,Tipsport,shots_on_target,home,4.5,O,won,>=8,1.18,Tipsport shots_on_target home: vyhralo viac ako 4.5
+2026-12-05 21:32,20719f638aaf,2026-12-05 18:30,Nott'm Forest,Brighton,Tipsport,Tipsport,yellow_cards,home,1.5,U,won,<=1,1.69,Tipsport yellow_cards home: vyhralo menej ako 1.5
+2026-12-05 21:32,110c0dba4615,2026-12-05 16:00,Bournemouth,Hull,Tipsport,Tipsport,corners,home,5.5,U,lost,>=12,-1.0,Tipsport corners home: vyhralo viac ako 5.5
+2026-12-05 21:32,78d94ec3d790,2026-12-05 13:30,Chelsea,Liverpool,Tipsport,Tipsport,yellow_cards,home,1.5,U,lost,>=3,-1.0,Tipsport yellow_cards home: vyhralo viac ako 1.5
+2026-12-05 21:32,d751e776f2a0,2026-12-05 16:00,Leeds,Ipswich,Tipsport,Tipsport,yellow_cards,total,3.5,U,lost,5,-1.0,Tipsport yellow_cards total: vyhralo viac ako 3.5
+2026-12-05 21:32,dd7ad4e43611,2026-12-05 13:30,Chelsea,Liverpool,Tipsport,Tipsport,yellow_cards,1x2,0,2,won,,1.35,Tipsport 1x2 vyhralo hostia
+2026-12-05 21:32,827ac067c354,2026-12-05 16:00,Leeds,Ipswich,Tipsport,Tipsport,yellow_cards,1x2,0,X,lost,2:3,-1.0,Tipsport 1x2 vyhralo hostia
+2026-12-05 21:32,9bfa35b6b82c,2026-12-05 16:00,Leeds,Ipswich,Tipsport,Tipsport,corners,away,4.5,O,lost,<=2,-1.0,Tipsport corners away: vyhralo menej ako 4.5
+2026-12-05 21:32,0e47074b9905,2026-12-05 16:00,Man United,Coventry,Tipsport,Tipsport,corners,total,12.5,O,lost,9,-1.0,Tipsport corners total: vyhralo menej ako 12.5
+2026-12-05 21:32,d4a350993235,2026-12-05 13:30,Chelsea,Liverpool,Tipsport,Tipsport,corners,home,5.5,O,won,6-10,1.56,Tipsport corners home: vyhralo viac ako 5.5
+2026-12-05 21:32,6029a3b19184,2026-12-05 16:00,Man United,Coventry,Tipsport,Tipsport,yellow_cards,away,1.5,U,lost,2,-1.0,Tipsport yellow_cards away: vyhralo viac ako 1.5
+2026-12-05 21:32,cdaec8d6c201,2026-12-05 18:30,Nott'm Forest,Brighton,Tipsport,Tipsport,yellow_cards,1x2,0,2,won,,1.15,Tipsport 1x2 vyhralo hostia
+2026-12-05 21:32,18be5f254f0d,2026-12-05 16:00,Bournemouth,Hull,Tipsport,Tipsport,fouls,home,11.5,O,lost,10,-1.0,Tipsport fouls home: vyhralo menej ako 11.5
+2026-12-05 21:32,a11ae18340ad,2026-12-05 16:00,Man United,Coventry,Tipsport,Tipsport,shots_on_target,home,5.5,U,lost,>=8,-1.0,Tipsport shots_on_target home: vyhralo viac ako 5.5
+2026-12-05 21:32,3b5951373817,2026-12-05 13:30,Chelsea,Liverpool,Tipsport,Tipsport,shots_on_target,away,4.5,U,won,<=4,1.38,Tipsport shots_on_target away: vyhralo menej ako 4.5
+2026-12-05 21:32,7a3ec16d0a52,2026-12-05 13:30,Chelsea,Liverpool,Tipsport,Tipsport,fouls,home,8.5,U,lost,13,-1.0,Tipsport fouls home: vyhralo viac ako 8.5
+2026-12-05 21:32,a4d2f919e8c7,2026-12-05 16:00,Bournemouth,Hull,Tipsport,Tipsport,corners,away,4.5,O,lost,<=2,-1.0,Tipsport corners away: vyhralo menej ako 4.5
+2026-12-05 21:32,30ab15ededa2,2026-12-05 19:00,Santa Clara,Porto,Tipsport,Tipsport,corners,1x2,0,1,lost,,-1.0,Tipsport 1x2 vyhralo hostia
+2026-12-05 21:32,48db75e70f91,2026-12-05 16:30,Nacional,Benfica,Tipsport,Tipsport,fouls,total,22.5,O,lost,<=22,-1.0,Tipsport fouls total: vyhralo menej ako 22.5
+2026-12-05 21:32,15c06d0e76d0,2026-12-05 16:30,Nacional,Benfica,Tipsport,Tipsport,corners,home,2.5,O,lost,<=2,-1.0,Tipsport corners home: vyhralo menej ako 2.5
+2026-12-05 21:32,7d858964d36e,2026-12-05 18:00,Frosinone,Inter,Tipsport,Tipsport,corners,total,13.5,O,lost,12,-1.0,Tipsport corners total: vyhralo menej ako 13.5
+2026-12-05 21:51,931381b81935,2026-12-05 15:30,Augsburg,FC Koln,Fortuna,Fortuna,fouls,total,18.5,U,won,<=16,2.0,Fortuna fouls total: vyhralo menej ako 18.5
+2026-12-05 21:51,4555a93c5e8f,2026-12-05 18:30,Ein Frankfurt,Werder Bremen,Fortuna,Fortuna,fouls,total,22.5,U,won,21,0.75,Fortuna fouls total: vyhralo menej ako 22.5
+2026-12-05 21:51,cf06a483bffc,2026-12-05 15:30,Union Berlin,Hamburg,Fortuna,Fortuna,shots_on_target,total,7.5,U,lost,10,-1.0,Fortuna shots_on_target total: vyhralo viac ako 7.5
+2026-12-05 21:51,d800b58515dd,2026-12-05 15:30,Freiburg,Hoffenheim,Fortuna,Fortuna,fouls,1x2,0,2,won,,0.38,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,0e0108fe0737,2026-12-05 15:30,Augsburg,FC Koln,Fortuna,Fortuna,corners,1x2,0,1,won,7:2,0.88,Fortuna 1x2 vyhralo domaci
+2026-12-05 21:51,3cae6fc9043e,2026-12-05 15:30,RB Leipzig,Mainz,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,4f89a512acb2,2026-12-05 18:30,Ein Frankfurt,Werder Bremen,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,1120e322fb92,2026-12-05 15:30,Freiburg,Hoffenheim,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo domaci
+2026-12-05 21:51,af9418bdd7a7,2026-12-05 15:30,Augsburg,FC Koln,Fortuna,Fortuna,yellow_cards,1x2,0,X,won,,3.0,Fortuna 1x2 vyhralo rovnako
+2026-12-05 21:51,ff3cf7728ae9,2026-12-05 15:30,Freiburg,Hoffenheim,Fortuna,Fortuna,shots_on_target,total,7.5,U,lost,9,-1.0,Fortuna shots_on_target total: vyhralo viac ako 7.5
+2026-12-05 21:51,56755afacd50,2026-12-05 15:00,1.FC Slovácko,FK Jablonec,Fortuna,Fortuna,fouls,1x2,0,2,lost,,-1.0,Fortuna 1x2 vyhralo domaci
+2026-12-05 21:51,0e9e1aca1c07,2026-12-05 15:00,1.FC Slovácko,FK Jablonec,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,bdbc1b98c9c0,2026-12-05 18:00,AC Sparta Praha,FK Mladá Boleslav,Fortuna,Fortuna,yellow_cards,home,2.5,O,lost,<=1,-1.0,Fortuna yellow_cards home: vyhralo menej ako 2.5
+2026-12-05 21:51,3370dfe049f9,2026-12-05 15:00,FC Slovan Liberec,FC Zbrojovka Brno,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,f79a97582cbe,2026-12-05 14:00,Santander,La Coruna,Fortuna,Fortuna,shots_on_target,1x2,0,1,won,,0.68,Fortuna 1x2 vyhralo domaci
+2026-12-05 21:51,a1c40c617df4,2026-12-05 14:00,Santander,La Coruna,Fortuna,Fortuna,fouls,total,21.5,U,won,20,2.2,Fortuna fouls total: vyhralo menej ako 21.5
+2026-12-05 21:51,c5553db6d7f7,2026-12-05 18:30,Villarreal,Sociedad,Fortuna,Fortuna,yellow_cards,total,3.5,U,won,2,1.87,Fortuna yellow_cards total: vyhralo menej ako 3.5
+2026-12-05 21:51,ca6da31d2bbb,2026-12-05 18:30,Villarreal,Sociedad,Fortuna,Fortuna,yellow_cards,1x2,0,X,won,,3.5,Fortuna 1x2 vyhralo rovnako
+2026-12-05 21:51,4982bcd165dd,2026-12-05 14:00,Santander,La Coruna,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,36cc3361fdc4,2026-12-05 17:15,LOSC,AJ Auxerre,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,7f49769d7af1,2026-12-05 18:30,Nott'm Forest,Brighton,Fortuna,Fortuna,fouls,1x2,0,2,won,,1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,3fff3731291f,2026-12-05 16:00,Bournemouth,Hull,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,cd33dd22540d,2026-12-05 16:00,Bournemouth,Hull,Fortuna,Fortuna,shots_on_target,total,7.5,U,lost,>=12,-1.0,Fortuna shots_on_target total: vyhralo viac ako 7.5
+2026-12-05 21:51,aa680709381c,2026-12-05 16:00,Man United,Coventry,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,5087192bfda4,2026-12-05 18:30,Nott'm Forest,Brighton,Fortuna,Fortuna,fouls,total,25.5,U,won,<=19,0.85,Fortuna fouls total: vyhralo menej ako 25.5
+2026-12-05 21:51,ff020065d71f,2026-12-05 19:00,Santa Clara,Porto,Fortuna,Fortuna,fouls,1x2,0,2,won,,1.25,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,271a3c3579df,2026-12-05 16:30,Nacional,Benfica,Fortuna,Fortuna,yellow_cards,total,5.5,O,won,>=7,3.05,Fortuna yellow_cards total: vyhralo viac ako 5.5
+2026-12-05 21:51,040192c477ea,2026-12-05 16:30,Nacional,Benfica,Fortuna,Fortuna,yellow_cards,1x2,0,2,lost,,-1.0,Fortuna 1x2 vyhralo domaci
+2026-12-05 21:51,abb9902ad851,2026-12-05 15:00,Monza,Como,Fortuna,Fortuna,fouls,total,18.5,U,lost,22-23,-1.0,Fortuna fouls total: vyhralo viac ako 18.5
+2026-12-05 21:51,29dcdc4cafc0,2026-12-05 18:00,Frosinone,Inter,Fortuna,Fortuna,fouls,1x2,0,2,lost,,-1.0,Fortuna 1x2 vyhralo domaci
+2026-12-05 21:51,a2ac1b1b85be,2026-12-05 15:00,Monza,Como,Fortuna,Fortuna,yellow_cards,1x2,0,2,lost,,-1.0,Fortuna 1x2 vyhralo domaci
+2026-12-05 21:51,eff66a438dbe,2026-12-05 18:00,Frosinone,Inter,Fortuna,Fortuna,shots_on_target,1x2,0,1,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 21:51,fd96b554e57f,2026-12-05 15:00,Monza,Como,Fortuna,Fortuna,yellow_cards,away,1.5,O,lost,<=1,-1.0,Fortuna yellow_cards away: vyhralo menej ako 1.5
+2026-12-05 21:51,e47d131d7c5e,2026-12-05 15:00,Monza,Como,Fortuna,Fortuna,fouls,1x2,0,2,lost,,-1.0,Fortuna 1x2 vyhralo domaci
+2026-12-05 21:51,a0bc1749f940,2026-12-05 15:00,Monza,Como,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo domaci
+2026-12-05 21:51,1753dc0f6dc2,2026-12-05 18:00,Frosinone,Inter,Fortuna,Fortuna,corners,home,6.5,O,lost,5,-1.0,Fortuna corners home: vyhralo menej ako 6.5
+2026-12-05 21:51,72edfdfab74a,2026-12-05 15:30,RB Leipzig,Mainz,Fortuna,Tipsport,shots_on_target,home,7.5,O,lost,<=6,-1.0,Tipsport shots_on_target home: vyhralo menej ako 7.5
+2026-12-05 21:51,fba56be65bf7,2026-12-05 15:30,Freiburg,Hoffenheim,Fortuna,Tipsport,fouls,away,13.5,O,lost,<=12,-1.0,Tipsport fouls away: vyhralo menej ako 13.5
+2026-12-05 21:51,8c7485607ead,2026-12-05 18:30,Nott'm Forest,Brighton,Fortuna,Tipsport,fouls,home,11.5,U,won,<=10,1.3,Tipsport fouls home: vyhralo menej ako 11.5
+2026-12-05 21:51,3b67bd54c7dd,2026-12-05 16:00,Leeds,Ipswich,Fortuna,Tipsport,shots_on_target,away,4.5,O,lost,<=2,-1.0,Tipsport shots_on_target away: vyhralo menej ako 4.5
+2026-12-05 22:04,936ed7b51dcb,2026-12-05 16:30,Willem II,Feyenoord,Fortuna,Fortuna,shots_on_target,home,3.5,O,won,6-11,1.5,Fortuna shots_on_target home: vyhralo viac ako 3.5
+2026-12-05 22:04,e77c42905c96,2026-12-05 14:00,Santander,La Coruna,Fortuna,Fortuna,fouls,home,13.5,U,won,10,0.67,Fortuna fouls home: vyhralo menej ako 13.5
+2026-12-05 22:04,ca09d4153663,2026-12-05 14:00,Santander,La Coruna,Fortuna,Fortuna,fouls,away,11.5,U,won,10,1.3,Fortuna fouls away: vyhralo menej ako 11.5
+2026-12-05 22:04,ba1e3583a97d,2026-12-05 17:15,LOSC,AJ Auxerre,Fortuna,Fortuna,shots_on_target,home,6.5,U,won,5,0.5,Fortuna shots_on_target home: vyhralo menej ako 6.5
+2026-12-05 22:04,ec30da7d785e,2026-12-05 19:00,Santa Clara,Porto,Fortuna,Fortuna,shots_on_target,away,4.5,U,won,4,1.4,Fortuna shots_on_target away: vyhralo menej ako 4.5
+2026-12-05 22:04,511ae152280d,2026-12-05 19:00,Santa Clara,Porto,Fortuna,Fortuna,fouls,home,12.5,U,lost,>=15,-1.0,Fortuna fouls home: vyhralo viac ako 12.5
+2026-12-05 22:04,d2ecd35b0f52,2026-12-05 16:30,Nacional,Benfica,Fortuna,Fortuna,shots_on_target,away,5.5,U,lost,8,-1.0,Fortuna shots_on_target away: vyhralo viac ako 5.5
+2026-12-05 22:04,3fc417669df1,2026-12-05 19:00,Santa Clara,Porto,Fortuna,Fortuna,shots_on_target,away,3.5,U,lost,4,-1.0,Fortuna shots_on_target away: vyhralo viac ako 3.5
+2026-12-05 22:04,363ae8407f49,2026-12-05 16:30,Nacional,Benfica,Fortuna,Fortuna,yellow_cards,away,2.5,O,won,>=3,2.6,Fortuna yellow_cards away: vyhralo viac ako 2.5
+2026-12-05 22:04,24d80f398b45,2026-12-05 18:00,Frosinone,Inter,Fortuna,Fortuna,shots_on_target,home,5.5,O,won,>=7,1.75,Fortuna shots_on_target home: vyhralo viac ako 5.5
+2026-12-05 22:04,748c9cd8bef6,2026-12-05 15:00,Monza,Como,Fortuna,Fortuna,shots_on_target,home,4.5,O,lost,4,-1.0,Fortuna shots_on_target home: vyhralo menej ako 4.5
+2026-12-05 22:04,fc44393a8635,2026-12-05 18:00,Frosinone,Inter,Fortuna,Fortuna,shots_on_target,home,6.5,O,won,>=7,3.25,Fortuna shots_on_target home: vyhralo viac ako 6.5
+2026-12-05 22:04,ea2899a84553,2026-12-05 18:00,Frosinone,Inter,Fortuna,Fortuna,fouls,home,11.5,U,lost,>=15,-1.0,Fortuna fouls home: vyhralo viac ako 11.5
+2026-12-05 22:49,9fb5b0c0841c,2026-12-05 20:00,AZ,PSV,Tipsport,Tipsport,shots_on_target,1x2,0,1,won,,1.15,Tipsport 1x2 vyhralo domaci
+2026-12-05 22:49,d582eeff304b,2026-12-05 20:00,AZ,PSV,Tipsport,Tipsport,yellow_cards,home,1.5,U,lost,>=2,-1.0,Tipsport yellow_cards home: vyhralo viac ako 1.5
+2026-12-05 22:49,d60e90ef38e2,2026-12-05 20:00,AZ,PSV,Tipsport,Tipsport,corners,away,4.5,U,lost,5,-1.0,Tipsport corners away: vyhralo viac ako 4.5
+2026-12-05 22:49,618a155721aa,2026-12-05 20:45,AS Monaco,Angers SCO,Tipsport,Tipsport,corners,away,3.5,O,lost,<=1,-1.0,Tipsport corners away: vyhralo menej ako 3.5
+2026-12-05 22:49,c8c7fa73ffe7,2026-12-05 20:45,Napoli,Lecce,Tipsport,Tipsport,corners,home,5.5,U,lost,>=11,-1.0,Tipsport corners home: vyhralo viac ako 5.5
+2026-12-05 22:56,35a783f6d1e8,2026-12-05 20:00,AZ,PSV,Fortuna,Fortuna,corners,1x2,0,1,won,6:5,1.12,Fortuna 1x2 vyhralo domaci
+2026-12-05 22:56,5c4ab69123e8,2026-12-05 20:00,AZ,PSV,Fortuna,Fortuna,corners,home,4.5,O,won,6,0.83,Fortuna corners home: vyhralo viac ako 4.5
+2026-12-05 22:56,30da2b110f0b,2026-12-05 20:00,AZ,PSV,Fortuna,Fortuna,fouls,home,9.5,U,lost,11,-1.0,Fortuna fouls home: vyhralo viac ako 9.5
+2026-12-05 22:56,64960a021d05,2026-12-05 20:00,AZ,PSV,Fortuna,Fortuna,fouls,1x2,0,2,won,11:13,0.85,Fortuna 1x2 vyhralo hostia
+2026-12-05 22:56,8d88aad209c3,2026-12-05 20:00,AZ,PSV,Fortuna,Fortuna,shots_on_target,home,6.5,O,won,7,2.0,Fortuna shots_on_target home: vyhralo viac ako 6.5
+2026-12-05 22:56,619ff2a3276a,2026-12-05 20:00,AZ,PSV,Fortuna,Fortuna,yellow_cards,1x2,0,X,won,,3.0,Fortuna 1x2 vyhralo rovnako
+2026-12-05 22:56,e79715b13445,2026-12-05 20:00,AZ,PSV,Fortuna,Fortuna,shots_on_target,away,3.5,U,won,3,2.5,Fortuna shots_on_target away: vyhralo menej ako 3.5
+2026-12-05 22:56,006953ab9fbd,2026-12-05 20:00,AZ,PSV,Fortuna,Fortuna,fouls,total,18.5,U,lost,24,-1.0,Fortuna fouls total: vyhralo viac ako 18.5
+2026-12-05 22:56,404bf8c7509c,2026-12-05 20:45,Strasbourg,FC Lorient,Fortuna,Fortuna,fouls,total,21.5,U,won,11-20,2.3,Fortuna fouls total: vyhralo menej ako 21.5
+2026-12-05 22:56,4b5d2633924b,2026-12-05 20:45,RC Lens,Havre AC,Fortuna,Fortuna,fouls,home,13.5,O,lost,<=11,-1.0,Fortuna fouls home: vyhralo menej ako 13.5
+2026-12-05 22:56,fa2f38d19382,2026-12-05 20:45,RC Lens,Havre AC,Fortuna,Fortuna,fouls,1x2,0,1,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 22:56,3eb017dcaf06,2026-12-05 20:45,AS Monaco,Angers SCO,Fortuna,Fortuna,fouls,home,11.5,O,won,15-24,1.25,Fortuna fouls home: vyhralo viac ako 11.5
+2026-12-05 22:56,51df292e22da,2026-12-05 20:45,Paris FC,LE Mans FC,Fortuna,Fortuna,shots_on_target,away,3.5,O,lost,0,-1.0,Fortuna shots_on_target away: vyhralo menej ako 3.5
+2026-12-05 22:56,6e178eee8aa0,2026-12-05 20:45,AS Monaco,Angers SCO,Fortuna,Fortuna,shots_on_target,home,5.5,U,won,<=4,1.6,Fortuna shots_on_target home: vyhralo menej ako 5.5
+2026-12-05 22:56,9ba3dbea45cf,2026-12-05 20:45,Strasbourg,FC Lorient,Fortuna,Fortuna,shots_on_target,home,5.5,O,lost,5,-1.0,Fortuna shots_on_target home: vyhralo menej ako 5.5
+2026-12-05 22:56,ba7314280530,2026-12-05 20:45,Paris FC,LE Mans FC,Fortuna,Fortuna,shots_on_target,away,4.5,O,lost,0,-1.0,Fortuna shots_on_target away: vyhralo menej ako 4.5
+2026-12-05 22:56,6a673b0e5157,2026-12-05 20:45,AS Monaco,Angers SCO,Fortuna,Fortuna,shots_on_target,home,4.5,U,won,<=4,3.0,Fortuna shots_on_target home: vyhralo menej ako 4.5
+2026-12-05 22:56,8854c7dd5348,2026-12-05 20:45,RC Lens,Havre AC,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo domaci
+2026-12-05 22:56,99eee7151350,2026-12-05 20:45,Strasbourg,FC Lorient,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna 1x2 vyhralo hostia
+2026-12-05 22:56,f2c3b529584d,2026-12-05 20:45,AS Monaco,Angers SCO,Fortuna,Fortuna,fouls,1x2,0,1,won,,1.05,Fortuna 1x2 vyhralo domaci
+2026-12-05 22:56,df70d55e3a01,2026-12-05 20:45,Strasbourg,FC Lorient,Fortuna,Fortuna,yellow_cards,away,1.5,U,won,<=1,1.05,Fortuna yellow_cards away: vyhralo menej ako 1.5
+2026-12-05 22:56,a5d60e58b431,2026-12-05 20:45,Napoli,Lecce,Fortuna,Fortuna,fouls,1x2,0,1,won,10:8,2.9,Fortuna 1x2 vyhralo domaci
+2026-12-05 22:56,e41843a57843,2026-12-05 20:45,Napoli,Lecce,Fortuna,Fortuna,fouls,away,10.5,U,won,8,1.5,Fortuna fouls away: vyhralo menej ako 10.5
+2026-12-05 22:56,87e464b81b98,2026-12-05 20:45,Napoli,Lecce,Fortuna,Fortuna,fouls,total,18.5,U,won,18,2.1,Fortuna fouls total: vyhralo menej ako 18.5
+2026-12-05 23:08,3358c8fc8cb9,2026-12-05 21:00,Fortuna Sittard,PEC Zwolle,Tipsport,Tipsport,yellow_cards,total,2.5,U,lost,>=4,-1.0,Tipsport yellow_cards total: vyhralo viac ako 2.5
+2026-12-05 23:08,34028594e7cc,2026-12-05 21:00,Fortuna Sittard,PEC Zwolle,Tipsport,Tipsport,shots_on_target,total,8.5,O,lost,<=8,-1.0,Tipsport shots_on_target total: vyhralo menej ako 8.5
+2026-12-05 23:08,61996f784624,2026-12-05 21:00,Fortuna Sittard,PEC Zwolle,Tipsport,Tipsport,yellow_cards,1x2,0,X,lost,,-1.0,Tipsport 1x2 vyhralo domaci
+2026-12-05 23:08,b734435c8967,2026-12-05 21:00,Barcelona,Celta,Tipsport,Tipsport,corners,away,2.5,O,won,3,1.43,Tipsport corners away: vyhralo viac ako 2.5
+2026-12-05 23:08,feac637c35a9,2026-12-05 21:00,Barcelona,Celta,Tipsport,Tipsport,yellow_cards,1x2,0,1,lost,,-1.0,Tipsport 1x2 vyhralo hostia
+2026-12-05 23:08,dfa53c0fe2c3,2026-12-05 21:00,Brentford,Man City,Tipsport,Tipsport,shots_on_target,away,4.5,U,lost,>=7,-1.0,Tipsport shots_on_target away: vyhralo viac ako 4.5
+2026-12-05 23:08,8fd079c7ee9c,2026-12-05 21:00,Brentford,Man City,Tipsport,Tipsport,fouls,away,10.5,O,won,>=12,1.95,Tipsport fouls away: vyhralo viac ako 10.5
+2026-12-05 23:08,02d0ba57e378,2026-12-05 21:00,Brentford,Man City,Tipsport,Tipsport,fouls,total,23.5,O,won,>=26,2.08,Tipsport fouls total: vyhralo viac ako 23.5
+2026-12-05 23:09,ad308e2ebe67,2026-12-05 21:00,Barcelona,Celta,Fortuna,Fortuna,yellow_cards,home,1.5,O,lost,1,-1.0,Fortuna yellow_cards home: vyhralo menej ako 1.5
+2026-12-05 23:09,cb924d505120,2026-12-05 21:00,Brentford,Man City,Fortuna,Fortuna,yellow_cards,home,1.5,U,won,1,1.45,Fortuna yellow_cards home: vyhralo menej ako 1.5
+2026-12-05 23:09,5ecc801a5964,2026-12-05 21:00,Brentford,Man City,Fortuna,Fortuna,yellow_cards,1x2,0,2,lost,1:1,-1.0,Fortuna 1x2 vyhralo rovnako
+2026-12-05 23:09,137707992907,2026-12-05 21:00,Fortuna Sittard,PEC Zwolle,Fortuna,Tipsport,fouls,1x2,0,2,won,,0.95,Tipsport 1x2 vyhralo hostia
+2026-12-05 23:23,1181388a9083,2026-12-05 21:00,Fortuna Sittard,PEC Zwolle,Fortuna,Fortuna,fouls,away,11.5,O,lost,10,-1.0,Fortuna fouls away: vyhralo menej ako 11.5
+2026-12-05 23:23,4d3b62467faf,2026-12-05 21:00,Barcelona,Celta,Fortuna,Fortuna,shots_on_target,home,7.5,U,won,6,1.25,Fortuna shots_on_target home: vyhralo menej ako 7.5
+2026-12-05 23:23,1fbf5d92c626,2026-12-05 21:00,Barcelona,Celta,Fortuna,Fortuna,fouls,total,24.5,O,won,>=26,1.95,Fortuna fouls total: vyhralo viac ako 24.5
+2026-12-06 11:50,8a1b188cd2b3,2026-12-05 21:30,Sp Braga,Arouca,Fortuna,Fortuna,corners,total,7.5,U,lost,10,-1.0,Fortuna corners total: vyhralo viac ako 9.5 a menej ako 10.5
+2026-12-06 11:50,2e692a664482,2026-12-05 21:30,Sp Braga,Arouca,Fortuna,Fortuna,fouls,total,21.5,U,lost,22,-1.0,Fortuna fouls total: vyhralo viac ako 21.5 a menej ako 22.5
+2026-12-06 11:50,ad8fb0351efc,2026-12-05 21:30,Sp Braga,Arouca,Fortuna,Fortuna,shots_on_target,home,3.5,U,lost,6,-1.0,Fortuna shots_on_target home: vyhralo viac ako 5.5 a menej ako 6.5
+2026-12-06 11:50,3e001899ef2c,2026-12-05 21:30,Sp Braga,Arouca,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,1:3,-1.0,Fortuna žlté karty: viac ich dostala Arouca
+2026-12-06 11:50,73a556682cd2,2026-12-05 21:30,Sp Braga,Arouca,Tipsport,Tipsport,yellow_cards,away,2.5,U,lost,3,-1.0,Tipsport yellow_cards away: vyhralo viac ako 2.5
+2026-12-06 11:50,b8214df9b421,2026-12-05 21:30,Sp Braga,Arouca,Tipsport,Tipsport,yellow_cards,1x2,0,1,lost,1:3,-1.0,Tipsport žlté karty: viac ich dostala Arouca
+2026-12-06 11:50,9dd2f688ef54,2026-12-05 21:30,Sp Braga,Arouca,Fortuna,Fortuna,shots_on_target,total,6.5,U,lost,9,-1.0,Fortuna shots_on_target total: vyhralo viac ako 8.5 a menej ako 9.5
+2026-12-06 11:50,d75982186ff8,2026-12-05 21:30,Sp Braga,Arouca,Fortuna,Fortuna,fouls,home,10.5,U,won,10,1.45,Fortuna fouls home: vyhralo menej ako 10.5
+2026-12-06 11:45,bdf0bd59de5b,2026-12-05 18:00,MŠK Žilina,FC Spartak Trnava,Niké,Niké,fouls,total,24.5,U,won,<=24,2.42,Niké fouls: vyhralo menej ako 24.5
+2026-12-06 11:45,be0657e87607,2026-12-05 18:00,MŠK Žilina,FC Spartak Trnava,Niké,Niké,shots_on_target,home,5.5,U,won,<=5,1.25,Niké shots_on_target: vyhralo menej ako 5.5
+2026-12-06 17:40,7571abe880b3,2026-12-06 15:30,Schalke 04,Dortmund,Tipsport,Tipsport,corners,1x2,0,1,lost,,-1.0,Tipsport rohy 1x2: viac Dortmund
+2026-12-06 17:40,b8329b32ed71,2026-12-06 15:30,Schalke 04,Dortmund,Tipsport,Tipsport,corners,home,4.5,O,lost,<=2,-1.0,Tipsport rohy Schalke: vyhralo menej ako 2.5
+2026-12-06 17:40,422fffcbcd5f,2026-12-06 15:30,Schalke 04,Dortmund,Fortuna,Fortuna,fouls,away,11.5,O,lost,10,-1.0,Fortuna fauly Dortmund: viac ako 9.5 a menej ako 10.5
+2026-12-06 17:40,0683353aa1fb,2026-12-06 15:30,Schalke 04,Dortmund,Fortuna,Fortuna,fouls,1x2,0,2,won,<=9:10,1.2,Fortuna fauly 1x2: viac Dortmund
+2026-12-06 17:40,81f3558dde8a,2026-12-06 15:30,Schalke 04,Dortmund,Fortuna,Fortuna,shots_on_target,away,4.5,U,won,<=3,1.45,Fortuna strely na bránu Dortmund: vyhralo menej ako 3.5
+2026-12-06 17:40,65260fdf2081,2026-12-06 15:30,Schalke 04,Dortmund,Fortuna,Fortuna,shots_on_target,away,3.5,U,won,<=3,3.0,Fortuna strely na bránu Dortmund: vyhralo menej ako 3.5
+2026-12-06 17:40,e259700e32f0,2026-12-06 15:30,Schalke 04,Dortmund,Fortuna,Fortuna,shots_on_target,1x2,0,1,won,3:<=2,2.3,Fortuna strely na bránu 1x2: viac Schalke
+2026-12-06 17:40,7472cf8c647e,2026-12-06 15:30,Schalke 04,Dortmund,Tipsport,Tipsport,yellow_cards,home,1.5,U,lost,>=3,-1.0,Tipsport ŽK Schalke: vyhralo viac ako 2.5
+2026-12-06 17:40,abc1671d31a5,2026-12-06 15:30,Schalke 04,Dortmund,Tipsport,Tipsport,yellow_cards,1x2,0,X,lost,,-1.0,Tipsport ŽK 1x2: viac Schalke
+2026-12-06 17:40,37ea02e275d8,2026-12-06 15:30,Schalke 04,Dortmund,Tipsport,Tipsport,corners,away,4.5,U,won,<=4,1.45,Tipsport rohy Dortmund: vyhralo menej ako 4.5
+2026-12-06 17:40,59d97c4a3f16,2026-12-06 15:30,Schalke 04,Dortmund,Fortuna,Fortuna,yellow_cards,total,4.5,U,won,4,0.72,Fortuna ŽK spolu: viac ako 3.5 a menej ako 4.5
+2026-12-06 17:40,e71e14a5e4f4,2026-12-06 15:30,Schalke 04,Dortmund,Fortuna,Fortuna,shots_on_target,total,7.5,U,won,<=5,2.6,"Fortuna strely na bránu spolu: menej ako 7.5 (Schalke 3, Dortmund menej)"
+2026-12-06 17:40,0e0e5afdb6b3,2026-12-06 15:00,FC Viktoria Plzeň,FK Teplice,Tipsport,Tipsport,shots_on_target,away,3.5,O,lost,<=2,-1.0,Tipsport strely na bránu Teplice: vyhralo menej ako 2.5
+2026-12-06 17:40,d76515add41f,2026-12-06 13:00,Bohemians Praha 1905,FC Zlín,Tipsport,Tipsport,shots_on_target,away,3.5,O,won,>=4,1.85,Tipsport strely na bránu Zlín: vyhralo viac ako 3.5
+2026-12-06 17:40,50a72e202b93,2026-12-06 13:00,Bohemians Praha 1905,FC Zlín,Tipsport,Tipsport,yellow_cards,total,2.5,U,lost,3,-1.0,Tipsport ŽK spolu: viac ako 2.5 a menej ako 3.5
+2026-12-06 17:40,647e59024b61,2026-12-06 13:00,Bohemians Praha 1905,FC Zlín,Tipsport,Tipsport,yellow_cards,1x2,0,X,lost,,-1.0,Tipsport ŽK 1x2: viac Zlín
+2026-12-06 17:40,0f8733c70481,2026-12-06 13:00,Bohemians Praha 1905,FC Zlín,Tipsport,Tipsport,fouls,total,22.5,U,lost,23,-1.0,Tipsport fauly spolu: viac ako 22.5 a menej ako 23.5
+2026-12-06 17:40,560b1b95ebe7,2026-12-06 15:00,FC Viktoria Plzeň,FK Teplice,Fortuna,Fortuna,corners,away,4.5,O,lost,<=1,-1.0,Fortuna rohy Teplice: vyhralo menej ako 1.5
+2026-12-06 17:40,43b2bd9d1f92,2026-12-06 14:30,Go Ahead Eagles,FC Twente,Tipsport,Tipsport,shots_on_target,1x2,0,1,lost,,-1.0,Tipsport strely na bránu 1x2: rovnako
+2026-12-06 17:40,32458936b976,2026-12-06 12:15,sc Heerenveen,SC Cambuur,Tipsport,Tipsport,yellow_cards,1x2,0,X,lost,,-1.0,Tipsport ŽK 1x2: viac Cambuur
+2026-12-06 17:40,4514117b6da1,2026-12-06 14:30,Ajax,FC Utrecht,Tipsport,Tipsport,corners,away,3.5,O,lost,3,-1.0,Tipsport rohy Utrecht: viac ako 2.5 a menej ako 3.5
+2026-12-06 17:40,ad37957d82b0,2026-12-06 12:15,sc Heerenveen,SC Cambuur,Tipsport,Tipsport,corners,home,6.5,U,lost,>=7,-1.0,Tipsport rohy Heerenveen: vyhralo viac ako 6.5
+2026-12-06 17:40,056b0daeb8c9,2026-12-06 14:30,Go Ahead Eagles,FC Twente,Fortuna,Fortuna,fouls,home,8.5,U,lost,9,-1.0,Fortuna fauly GAE: viac ako 8.5 a menej ako 9.5
+2026-12-06 17:40,991b1f3496a8,2026-12-06 14:30,Ajax,FC Utrecht,Fortuna,Fortuna,shots_on_target,away,4.5,O,lost,3,-1.0,Fortuna strely na bránu Utrecht: viac ako 2.5 a menej ako 3.5
+2026-12-06 17:40,5843f6e7ad7b,2026-12-06 14:30,Ajax,FC Utrecht,Fortuna,Fortuna,fouls,total,21.5,U,won,<=20,2.1,Fortuna fauly spolu: vyhralo menej ako 20.5
+2026-12-06 17:40,148d73a90f31,2026-12-06 14:30,Go Ahead Eagles,FC Twente,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,3:2,-1.0,Fortuna ŽK 1x2: viac Go Ahead Eagles
+2026-12-06 17:40,c961e35a7cf5,2026-12-06 14:30,Go Ahead Eagles,FC Twente,Fortuna,Fortuna,yellow_cards,home,1.5,U,lost,3,-1.0,"Fortuna ŽK GAE: viac ako 2.5, spolu 5, Twente 2"
+2026-12-06 17:40,3b0cf048a2ba,2026-12-06 14:30,Go Ahead Eagles,FC Twente,Fortuna,Fortuna,yellow_cards,total,2.5,U,lost,5,-1.0,Fortuna ŽK spolu: viac ako 4.5 a menej ako 5.5
+2026-12-06 17:40,ac6a6fbed293,2026-12-06 14:30,Ajax,FC Utrecht,Fortuna,Fortuna,fouls,away,13.5,U,won,<=12,1.3,Fortuna fauly Utrecht: vyhralo menej ako 12.5
+2026-12-06 17:40,2e85fdae8f17,2026-12-06 16:15,Ath Bilbao,Real Madrid,Tipsport,Tipsport,corners,home,5.5,O,won,>=6,1.91,Tipsport rohy Bilbao: vyhralo viac ako 5.5
+2026-12-06 17:40,8c33fe0280c5,2026-12-06 16:15,Ath Bilbao,Real Madrid,Tipsport,Tipsport,corners,1x2,0,1,won,,1.5,Tipsport rohy 1x2: viac Bilbao
+2026-12-06 17:40,edb04dac26b7,2026-12-06 16:15,Ath Bilbao,Real Madrid,Fortuna,Fortuna,shots_on_target,home,4.5,O,won,5,1.3,Fortuna strely na bránu Bilbao: viac ako 4.5 a menej ako 5.5
+2026-12-06 17:40,56d1b22de2e9,2026-12-06 16:15,Ath Bilbao,Real Madrid,Fortuna,Fortuna,shots_on_target,1x2,0,1,won,5:<=3,2.6,Fortuna strely na bránu 1x2: viac Bilbao
+2026-12-06 17:40,fbd9ee552e78,2026-12-06 16:15,Ath Bilbao,Real Madrid,Fortuna,Fortuna,fouls,away,8.5,U,won,<=8,1.4,Fortuna fauly Real Madrid: vyhralo menej ako 8.5
+2026-12-06 17:40,a55bf586fd13,2026-12-06 16:15,Ath Bilbao,Real Madrid,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna ŽK 1x2: viac Bilbao
+2026-12-06 17:40,900d76c3e187,2026-12-06 14:00,Osasuna,Elche,Fortuna,Fortuna,yellow_cards,home,2.5,O,lost,1,-1.0,Fortuna ŽK Osasuna: viac ako 0.5 a menej ako 1.5
+2026-12-06 17:40,2d46cfbf969b,2026-12-06 16:15,Ath Bilbao,Real Madrid,Tipsport,Tipsport,corners,total,12.5,O,lost,<=12,-1.0,Tipsport rohy spolu: vyhralo menej ako 12.5
+2026-12-06 17:40,1ed9d0a92fea,2026-12-06 16:15,Ath Bilbao,Real Madrid,Tipsport,Tipsport,yellow_cards,home,1.5,U,lost,>=3,-1.0,Tipsport ŽK Bilbao: vyhralo viac ako 2.5
+2026-12-06 17:40,589372382d7c,2026-12-06 16:15,Ath Bilbao,Real Madrid,Fortuna,Fortuna,shots_on_target,away,4.5,U,won,<=3,2.4,Fortuna strely na bránu Real Madrid: vyhralo menej ako 3.5
+2026-12-06 17:40,8b358a750467,2026-12-06 16:15,Ath Bilbao,Real Madrid,Fortuna,Fortuna,fouls,total,20.5,U,lost,>=27,-1.0,Fortuna fauly spolu: vyhralo viac ako 26.5
+2026-12-06 17:40,521fe7124f2a,2026-12-06 16:15,Ath Bilbao,Real Madrid,Tipsport,Tipsport,corners,away,4.5,U,won,<=4,1.65,Tipsport rohy Real Madrid: vyhralo menej ako 4.5
+2026-12-06 17:40,856a3c68164c,2026-12-06 15:00,Troyes,OL,Tipsport,Tipsport,corners,1x2,0,1,won,,1.17,Tipsport rohy 1x2: viac Troyes
+2026-12-06 17:40,00525ef156fd,2026-12-06 15:00,Troyes,OL,Tipsport,Tipsport,corners,away,3.5,U,won,<=3,1.75,Tipsport rohy Lyon: vyhralo menej ako 3.5
+2026-12-06 17:40,bbf3da39d365,2026-12-06 15:00,Troyes,OL,Fortuna,Fortuna,shots_on_target,home,4.5,O,won,5,1.65,Fortuna strely na bránu Troyes: viac ako 4.5 a menej ako 5.5
+2026-12-06 17:40,fa1f240cf851,2026-12-06 15:00,Troyes,OL,Fortuna,Fortuna,shots_on_target,1x2,0,1,won,5:4,1.35,Fortuna strely na bránu 1x2: viac Troyes
+2026-12-06 17:40,534fe55ac387,2026-12-06 15:00,Troyes,OL,Fortuna,Fortuna,yellow_cards,home,1.5,U,won,1,1.5,"Fortuna ŽK Troyes: menej ako 1.5, spolu 3, Lyon 2"
+2026-12-06 17:40,c792e688e92d,2026-12-06 15:00,Troyes,OL,Fortuna,Fortuna,yellow_cards,1x2,0,2,won,1:2,2.0,Fortuna ŽK 1x2: viac Lyon
+2026-12-06 17:40,d161d85a26e4,2026-12-06 15:00,Troyes,OL,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,1:2,-1.0,Fortuna ŽK 1x2: viac Lyon
+2026-12-06 17:40,35d322b2d061,2026-12-06 15:00,Troyes,OL,Tipsport,Tipsport,corners,home,5.5,O,won,>=6,1.76,Tipsport rohy Troyes: vyhralo viac ako 5.5
+2026-12-06 17:40,949cbe7ab650,2026-12-06 15:00,Troyes,OL,Tipsport,Tipsport,fouls,total,24.5,O,won,>=25,0.79,Tipsport fauly spolu: vyhralo viac ako 24.5
+2026-12-06 17:40,e51a3e162a2b,2026-12-06 15:00,Troyes,OL,Fortuna,Fortuna,shots_on_target,away,3.5,U,lost,4,-1.0,Fortuna strely na bránu Lyon: viac ako 3.5 a menej ako 4.5
+2026-12-06 17:40,bf43007c3e83,2026-12-06 15:30,FC DAC 1904 Dunajská Streda,MFK Skalica,Tipsport,Tipsport,corners,away,4.5,O,lost,4,-1.0,Tipsport rohy Skalica: viac ako 3.5 a menej ako 4.5
+2026-12-06 17:40,484585dfffac,2026-12-06 15:30,FC DAC 1904 Dunajská Streda,MFK Skalica,Tipsport,Tipsport,yellow_cards,total,2.5,U,won,<=2,1.59,Tipsport ŽK spolu: vyhralo menej ako 2.5
+2026-12-06 17:40,b6d91b575aeb,2026-12-06 15:30,FC DAC 1904 Dunajská Streda,MFK Skalica,Tipsport,Tipsport,yellow_cards,1x2,0,X,won,,2.82,Tipsport ŽK 1x2: rovnako
+2026-12-06 17:40,0e9f3b8072dd,2026-12-06 15:30,FC DAC 1904 Dunajská Streda,MFK Skalica,Tipsport,Tipsport,fouls,total,23.5,U,won,<=22,0.72,Tipsport fauly spolu: vyhralo menej ako 22.5
+2026-12-06 17:40,5121c05a0a5d,2026-12-06 15:30,FC DAC 1904 Dunajská Streda,MFK Skalica,Fortuna,Fortuna,corners,1x2,0,2,lost,5:4,-1.0,Fortuna rohy 1x2: viac DAC
+2026-12-06 17:40,d919a672631c,2026-12-06 15:30,FC DAC 1904 Dunajská Streda,MFK Skalica,Tipsport,Tipsport,corners,home,5.5,U,won,5,1.62,"Tipsport rohy DAC: menej ako 5.5, spolu 9, Skalica 4"
+2026-12-06 17:40,1f8a0b37e210,2026-12-06 15:00,Everton,Fulham,Tipsport,Tipsport,fouls,total,18.5,U,won,<=18,1.85,Tipsport fauly spolu: vyhralo menej ako 18.5
+2026-12-06 17:40,4035db02ebc9,2026-12-06 15:00,Newcastle,Sunderland,Tipsport,Tipsport,shots_on_target,1x2,0,2,lost,,-1.0,Tipsport strely na bránu 1x2: viac Newcastle
+2026-12-06 17:40,a0555b74caa8,2026-12-06 15:00,Everton,Fulham,Tipsport,Tipsport,yellow_cards,home,1.5,U,won,<=1,1.05,Tipsport ŽK Everton: vyhralo menej ako 1.5
+2026-12-06 17:40,e0a688013c04,2026-12-06 15:00,Everton,Fulham,Tipsport,Tipsport,corners,away,5.5,O,lost,5,-1.0,Tipsport rohy Fulham: viac ako 4.5 a menej ako 5.5
+2026-12-06 17:40,0cde37cfdf87,2026-12-06 15:00,Newcastle,Sunderland,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,2:3,-1.0,Fortuna ŽK 1x2: viac Sunderland
+2026-12-06 17:40,ce03ab7d922c,2026-12-06 15:00,Newcastle,Sunderland,Fortuna,Fortuna,fouls,1x2,0,2,won,13:>=14,1.5,Fortuna fauly 1x2: viac Sunderland
+2026-12-06 17:40,c5464a28986a,2026-12-06 15:00,Newcastle,Sunderland,Tipsport,Tipsport,shots_on_target,home,4.5,U,won,<=4,1.16,Tipsport strely na bránu Newcastle: vyhralo menej ako 4.5
+2026-12-06 17:40,571cde26ae52,2026-12-06 15:00,Newcastle,Sunderland,Fortuna,Fortuna,shots_on_target,total,6.5,U,lost,7,-1.0,Fortuna strely na bránu spolu: viac ako 6.5 a menej ako 7.5
+2026-12-06 17:40,70e426b46f02,2026-12-06 12:30,Genoa,Torino,Fortuna,Fortuna,yellow_cards,away,2.5,O,won,3,2.2,"Fortuna ŽK Torino: viac ako 2.5, spolu 4, Genoa 1"
+2026-12-06 17:40,30d4210cf70e,2026-12-06 15:00,Lazio,Atalanta,Fortuna,Fortuna,fouls,total,18.5,U,lost,22-24,-1.0,Fortuna fauly spolu: viac ako 21.5 a menej ako 24.5
+2026-12-06 17:40,fae0f72ecf18,2026-12-06 12:30,Genoa,Torino,Fortuna,Fortuna,fouls,total,24.5,O,won,25,1.85,Fortuna fauly spolu: viac ako 24.5 a menej ako 25.5
+2026-12-06 17:40,ee312d72634a,2026-12-06 15:00,Lazio,Atalanta,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,1:4,-1.0,Fortuna ŽK 1x2: viac Atalanta
+2026-12-06 17:40,245bf26f84e8,2026-12-06 15:00,Lazio,Atalanta,Fortuna,Fortuna,fouls,home,9.5,U,won,9,1.1,Fortuna fauly Lazio: viac ako 8.5 a menej ako 9.5
+2026-12-06 19:20,a0d359e0869f,2026-12-06 17:30,Elversberg,Stuttgart,Tipsport,Tipsport,corners,total,13.5,O,lost,13,-1.0,Tipsport rohy spolu: viac ako 12.5 a menej ako 13.5
+2026-12-06 19:20,654522ff2e90,2026-12-06 17:30,Elversberg,Stuttgart,Fortuna,Fortuna,shots_on_target,1x2,0,1,won,,1.6,Fortuna strely na bránu 1x2: viac Elversberg
+2026-12-06 19:20,414a8b1c0c26,2026-12-06 17:30,Elversberg,Stuttgart,Fortuna,Fortuna,shots_on_target,home,5.5,O,won,>=7,1.6,Fortuna strely na bránu Elversberg: vyhralo viac ako 6.5
+2026-12-06 19:20,9dc751c405c1,2026-12-06 17:30,Elversberg,Stuttgart,Fortuna,Fortuna,shots_on_target,home,6.5,O,won,>=7,3.0,Fortuna strely na bránu Elversberg: vyhralo viac ako 6.5
+2026-12-06 19:20,9cc8ee67a0f8,2026-12-06 17:30,Elversberg,Stuttgart,Fortuna,Fortuna,corners,1x2,0,1,lost,6:7,-1.0,Fortuna rohy 1x2: viac Stuttgart
+2026-12-06 19:20,750f6119b6bb,2026-12-06 17:30,Elversberg,Stuttgart,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,3:2,-1.0,Fortuna ŽK 1x2: viac Elversberg
+2026-12-06 19:20,373d0953cfdf,2026-12-06 18:00,FC Baník Ostrava,FC Hradec Králové,Tipsport,Tipsport,fouls,total,19.5,U,lost,22,-1.0,Tipsport fauly spolu: viac ako 21.5 a menej ako 22.5
+2026-12-06 19:20,6a484c64e00e,2026-12-06 18:00,FC Baník Ostrava,FC Hradec Králové,Tipsport,Tipsport,corners,home,6.5,O,lost,6,-1.0,Tipsport rohy Ostrava: viac ako 5.5 a menej ako 6.5
+2026-12-06 19:20,857af390f5b3,2026-12-06 18:00,FC Baník Ostrava,FC Hradec Králové,Tipsport,Tipsport,corners,1x2,0,1,won,,0.75,Tipsport rohy 1x2: viac Ostrava
+2026-12-06 19:20,76e46a856fb3,2026-12-06 18:00,FC Baník Ostrava,FC Hradec Králové,Tipsport,Tipsport,yellow_cards,home,1.5,U,lost,2,-1.0,"Tipsport ŽK Ostrava: viac ako 1.5, spolu 4, rovnako"
+2026-12-06 19:20,c6dc61641eb7,2026-12-06 17:15,Rennes,Brest,Tipsport,Tipsport,corners,total,12.5,O,lost,<=8,-1.0,Tipsport rohy spolu: vyhralo menej ako 8.5
+2026-12-06 19:20,ce6e970bca56,2026-12-06 17:15,Rennes,Brest,Fortuna,Fortuna,yellow_cards,home,2.5,O,lost,2,-1.0,Fortuna ŽK Rennes: viac ako 1.5 a menej ako 2.5
+2026-12-06 19:20,2540165e4f84,2026-12-06 17:15,Rennes,Brest,Tipsport,Tipsport,fouls,total,25.5,O,lost,<=25,-1.0,Tipsport fauly spolu: vyhralo menej ako 25.5
+2026-12-06 19:20,fae1fca0e644,2026-12-06 17:15,Rennes,Brest,Fortuna,Fortuna,fouls,home,13.5,O,lost,13,-1.0,Fortuna fauly Rennes: viac ako 12.5 a menej ako 13.5
+2026-12-06 19:20,62c3dbd3ae9f,2026-12-06 17:15,Rennes,Brest,Tipsport,Tipsport,corners,home,6.5,O,lost,<=4,-1.0,Tipsport rohy Rennes: vyhralo menej ako 4.5
+2026-12-06 19:20,5edb32dea285,2026-12-06 18:00,FC Košice,FK Železiarne Podbrezová,Tipsport,Tipsport,fouls,total,24.5,U,won,<=24,0.75,Tipsport fauly spolu: vyhralo menej ako 24.5
+2026-12-06 19:20,350575698401,2026-12-06 18:00,FC Košice,FK Železiarne Podbrezová,Tipsport,Tipsport,yellow_cards,home,1.5,U,lost,2,-1.0,"Tipsport ŽK Košice: viac ako 1.5, spolu 4, rovnako"
+2026-12-06 19:20,7a44e6f57f72,2026-12-06 17:30,Tottenham,Arsenal,Tipsport,Tipsport,shots_on_target,away,3.5,U,lost,4,-1.0,Tipsport strely na bránu Arsenal: viac ako 3.5 a menej ako 4.5
+2026-12-06 19:20,5951608c4c0a,2026-12-06 17:30,Tottenham,Arsenal,Tipsport,Tipsport,shots_on_target,1x2,0,1,lost,,-1.0,Tipsport strely na bránu 1x2: rovnako
+2026-12-06 19:20,03eb31b00d88,2026-12-06 17:30,Tottenham,Arsenal,Tipsport,Tipsport,corners,1x2,0,1,lost,,-1.0,Tipsport rohy 1x2: rovnako
+2026-12-06 19:20,6dac2d5469aa,2026-12-06 17:30,Tottenham,Arsenal,Tipsport,Tipsport,corners,away,4.5,U,won,<=3,1.11,Tipsport rohy Arsenal: vyhralo menej ako 3.5
+2026-12-06 19:20,340eb5a93d52,2026-12-06 17:30,Tottenham,Arsenal,Tipsport,Tipsport,fouls,total,29.5,O,lost,28,-1.0,Tipsport fauly spolu: viac ako 27.5 a menej ako 28.5
+2026-12-06 19:20,5072fecb2dac,2026-12-06 17:30,Tottenham,Arsenal,Tipsport,Tipsport,fouls,away,13.5,O,lost,12,-1.0,Tipsport fauly Arsenal: viac ako 11.5 a menej ako 12.5
+2026-12-06 19:20,5f804be42ef4,2026-12-06 16:30,Estrela,Gil Vicente,Fortuna,Fortuna,shots_on_target,home,2.5,U,won,2,2.1,Fortuna strely na bránu Estrela: viac ako 1.5 a menej ako 2.5
+2026-12-06 19:20,40e63bcca911,2026-12-06 16:30,Estrela,Gil Vicente,Tipsport,Tipsport,yellow_cards,total,3.5,U,lost,5,-1.0,Tipsport ŽK spolu: viac ako 4.5 a menej ako 5.5
+2026-12-06 19:20,95ca4fec551f,2026-12-06 16:30,Estrela,Gil Vicente,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,3:2,-1.0,Fortuna ŽK 1x2: viac Estrela
+2026-12-06 19:20,1678561c3e3f,2026-12-06 16:30,Estrela,Gil Vicente,Fortuna,Fortuna,shots_on_target,1x2,0,2,won,2:4,1.0,Fortuna strely na bránu 1x2: viac Gil Vicente
+2026-12-06 19:20,69f2ffbbea6c,2026-12-06 16:30,Rio Ave,Casa Pia,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna ŽK 1x2: viac Rio Ave
+2026-12-06 19:20,bc7e76280fba,2026-12-06 18:00,Juventus,Udinese,Fortuna,Fortuna,fouls,total,19.5,U,won,<=18,1.9,Fortuna fauly spolu: vyhralo menej ako 18.5
+2026-12-06 19:20,9062ef7584d5,2026-12-06 18:00,Juventus,Udinese,Fortuna,Fortuna,fouls,away,10.5,U,won,<=9,1.05,Fortuna fauly Udinese: vyhralo menej ako 9.5
+2026-12-06 19:20,20e4d6e91c57,2026-12-06 18:00,Juventus,Udinese,Fortuna,Fortuna,fouls,home,10.5,U,lost,11,-1.0,Fortuna fauly Juventus: viac ako 10.5 a menej ako 11.5
+2026-12-06 19:20,6f6c0e375ede,2026-12-06 18:00,Juventus,Udinese,Fortuna,Fortuna,shots_on_target,home,6.5,O,lost,6,-1.0,Fortuna strely na bránu Juventus: viac ako 5.5 a menej ako 6.5
+2026-12-06 19:20,9f8a6771b8aa,2026-12-06 18:00,Juventus,Udinese,Fortuna,Fortuna,shots_on_target,total,10.5,O,lost,6,-1.0,"Fortuna strely na bránu spolu: Juventus 6, Udinese 0"
+2026-12-06 22:53,55fab0c7db80,2026-12-06 18:30,Getafe,Valencia,Fortuna,Fortuna,shots_on_target,away,2.5,U,lost,3,-1.00,Fortuna strely na bránu Valencia: viac ako 2.5 a menej ako 3.5
+2026-12-06 22:53,49513048f2ea,2026-12-06 18:30,Getafe,Valencia,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,3:1,-1.00,"Fortuna ŽK: Getafe 3, Valencia 1; viac ŽK Getafe"
+2026-12-06 22:53,7ed60581d8e3,2026-12-06 18:30,Getafe,Valencia,Fortuna,Fortuna,yellow_cards,away,2.5,U,won,1,0.95,"Fortuna ŽK Valencia: menej ako 1.5 (Fortuna: Getafe 3, Valencia 1)"
+2026-12-06 22:53,ad800450ba04,2026-12-06 18:30,Getafe,Valencia,Tipsport,Tipsport,fouls,total,27.5,U,lost,29,-1.00,Tipsport fauly spolu: viac ako 28.5 (Fortuna: 29)
+2026-12-06 22:53,6acf75f39068,2026-12-06 18:30,Getafe,Valencia,Tipsport,Tipsport,fouls,1x2,0,1,lost,14:15,-1.00,"Tipsport: viac faulov Valencia; Fortuna Getafe 14, Valencia 15"
+2026-12-06 22:53,a5a096d3c436,2026-12-06 18:30,Getafe,Valencia,Fortuna,Fortuna,yellow_cards,total,6.5,U,won,4,0.47,Fortuna ŽK spolu: viac ako 3.5 a menej ako 4.5
+2026-12-06 22:53,6eac0f1e0732,2026-12-06 20:45,OM,OGC Nice,Tipsport,Tipsport,corners,total,12.5,O,lost,11,-1.00,Tipsport rohy spolu: viac ako 10.5; priebeh 11. roh (4:7)
+2026-12-06 22:53,e28f3602b15a,2026-12-06 19:00,Estoril,Guimaraes,Tipsport,Fortuna,fouls,total,26.5,U,lost,>=30,-1.00,Tipsport zápas nemá; Fortuna fauly spolu: viac ako 29.5
+2026-12-06 22:53,8cb1aff61fa2,2026-12-06 20:45,Milan,Parma,Fortuna,Fortuna,yellow_cards,1x2,0,1,lost,0:2,-1.00,"Fortuna ŽK: Milan 0, Parma 2; viac ŽK Parma"
+2026-12-06 22:53,24fc02ac93d6,2026-12-06 20:45,Milan,Parma,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,0:2,-1.00,"Fortuna ŽK: Milan 0, Parma 2; viac ŽK Parma"
+2026-12-06 22:53,6edb8e7a0fb7,2026-12-06 20:45,Milan,Parma,Fortuna,Fortuna,yellow_cards,away,1.5,U,lost,2,-1.00,Fortuna ŽK Parma: viac ako 1.5 a menej ako 2.5
+2026-12-06 22:53,68b84911a1ef,2026-12-06 20:45,Milan,Parma,Fortuna,Fortuna,yellow_cards,home,1.5,O,lost,0,-1.00,Fortuna ŽK Milan: menej ako 0.5
+2026-12-06 22:53,2e974ff62756,2026-12-06 20:45,Milan,Parma,Tipsport,Tipsport,corners,away,3.5,O,lost,0,-1.00,Parma 0 rohov (priebeh 11:0)
+2026-12-06 22:53,4692d26d76db,2026-12-06 20:45,Milan,Parma,Tipsport,Tipsport,corners,home,5.5,U,lost,11,-1.00,Tipsport rohy Milan: viac ako 7.5; priebeh 11:0
+
+2026-12-06 22:36,dcff917f6642,2026-12-06 21:00,Ath Madrid,Betis,Tipsport,Tipsport,corners,total,12.5,O,lost,<=11,-1.0,Tipsport rohy spolu: vyhralo menej ako 11.5
+2026-12-06 22:36,aba757e0a37c,2026-12-06 21:00,Ath Madrid,Betis,Fortuna,Fortuna,fouls,total,20.5,U,won,<=19,2.0,Fortuna fauly spolu: vyhralo menej ako 19.5
+2026-12-06 22:36,fee9bfc74286,2026-12-06 21:00,Ath Madrid,Betis,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,,-1.0,Fortuna ŽK 1x2: viac Betis
+2026-12-06 22:36,677397065c11,2026-12-06 21:00,Ath Madrid,Betis,Fortuna,Fortuna,yellow_cards,away,2.5,U,won,2,0.75,Fortuna ŽK Betis: viac ako 1.5 a menej ako 2.5
+2026-12-06 22:36,8521591658de,2026-12-06 21:00,Ath Madrid,Betis,Tipsport,Tipsport,shots_on_target,total,9.5,O,won,>=10,0.72,Tipsport strely na bránu spolu: vyhralo viac ako 9.5
+2026-12-06 22:36,1508759f8264,2026-12-06 21:00,Ath Madrid,Betis,Fortuna,Fortuna,shots_on_target,away,4.5,O,won,>=6,1.65,Fortuna strely na bránu Betis: vyhralo viac ako 5.5
+2026-12-06 22:36,9986824d8d6e,2026-12-06 21:00,Ath Madrid,Betis,Fortuna,Fortuna,shots_on_target,away,5.5,O,won,>=6,3.25,Fortuna strely na bránu Betis: vyhralo viac ako 5.5
+2026-12-06 22:36,fc040d39a8c1,2026-12-06 21:00,Ath Madrid,Betis,Fortuna,Fortuna,fouls,away,9.5,U,won,<=9,1.4,Fortuna fauly Betis: vyhralo menej ako 9.5
+2026-12-06 22:36,50d169025271,2026-12-06 20:45,OM,OGC Nice,Fortuna,Fortuna,fouls,total,20.5,U,won,<=19,2.1,Fortuna fauly spolu: vyhralo menej ako 19.5
+2026-12-06 22:36,fc886d21aee4,2026-12-06 20:45,OM,OGC Nice,Fortuna,Fortuna,fouls,home,10.5,U,won,<=10,1.6,Fortuna fauly Marseille: vyhralo menej ako 10.5
+2026-12-06 22:36,225bb2da6ec3,2026-12-06 20:45,OM,OGC Nice,Fortuna,Fortuna,shots_on_target,total,11.5,O,lost,8-9,-1.0,Fortuna strely na bránu spolu: viac ako 7.5 a menej ako 9.5
+2026-12-06 22:36,b7242f4984e2,2026-12-06 20:45,OM,OGC Nice,Fortuna,Fortuna,shots_on_target,home,6.5,O,lost,5,-1.0,Fortuna strely na bránu Marseille: viac ako 4.5 a menej ako 5.5
+2026-12-06 22:36,14938a9288ca,2026-12-06 20:45,OM,OGC Nice,Fortuna,Fortuna,shots_on_target,away,5.5,O,lost,4,-1.0,Fortuna strely na bránu Nice: viac ako 3.5 a menej ako 4.5
+2026-12-06 22:36,3427472010d6,2026-12-06 19:00,Estoril,Guimaraes,Tipsport,Tipsport,yellow_cards,total,3.5,U,lost,5,-1.0,Tipsport ŽK spolu: viac ako 4.5 a menej ako 5.5
+2026-12-06 22:36,b301240eb227,2026-12-06 20:45,Milan,Parma,Fortuna,Fortuna,shots_on_target,away,2.5,O,lost,0,-1.0,Fortuna strely na bránu Parma: menej ako 0.5
+2026-12-06 22:36,9f51a67603e4,2026-12-06 20:45,Milan,Parma,Fortuna,Fortuna,shots_on_target,away,3.5,O,lost,0,-1.0,Fortuna strely na bránu Parma: menej ako 0.5
+2026-12-06 22:36,c73fe2f2ad07,2026-12-06 20:45,Milan,Parma,Fortuna,Fortuna,fouls,total,18.5,U,lost,>=19,-1.0,Fortuna fauly spolu: vyhralo viac ako 18.5
+2026-12-06 22:36,262f9c4cc396,2026-12-06 20:45,Milan,Parma,Fortuna,Fortuna,fouls,away,9.5,U,lost,11,-1.0,Fortuna fauly Parma: viac ako 10.5 a menej ako 11.5
+2026-12-07 13:34,bdf5a8acbc0e,2026-12-06 21:30,Famalicao,Academico Viseu,Fortuna,Fortuna,fouls,total,26.5,U,won,26,2.0,
+2026-12-07 13:34,db160a032d0e,2026-12-06 21:30,Famalicao,Academico Viseu,Fortuna,Fortuna,yellow_cards,1x2,0,X,lost,1:3,-1.0,
+2026-12-07 13:34,052b3ca2111b,2026-12-06 21:30,Famalicao,Academico Viseu,Tipsport,Tipsport,yellow_cards,away,2.5,U,lost,>=3,-1.0,
+2026-12-07 13:34,bfbb4a0997df,2026-12-06 21:30,Famalicao,Academico Viseu,Tipsport,Tipsport,yellow_cards,1x2,0,1,lost,<=1:>=3,-1.0,
+2026-12-07 13:34,29e29e992df2,2026-12-06 21:30,Famalicao,Academico Viseu,Fortuna,Fortuna,yellow_cards,total,4.5,U,won,4,1.16,
+2026-12-07 13:34,7f6e67e22871,2026-12-06 21:30,Famalicao,Academico Viseu,Fortuna,Fortuna,fouls,away,14.5,U,won,14,1.5,
+2026-12-07 15:39,1214af311a47,2026-12-06 16:45,ADO Den Haag,Excelsior Rotterdam,Tipsport,Tipsport,fouls,total,21.5,U,void,,0.0,"odložený zápas; void na pokyn používateľa, vyhodnotenie kancelárie nevidené"
+2026-12-07 15:39,fd34b04cf414,2026-12-06 16:45,ADO Den Haag,Excelsior Rotterdam,Tipsport,Tipsport,yellow_cards,total,2.5,U,void,,0.0,"odložený zápas; void na pokyn používateľa, vyhodnotenie kancelárie nevidené"
+2026-12-07 15:39,c31aebcca89f,2026-12-06 16:45,ADO Den Haag,Excelsior Rotterdam,Tipsport,Tipsport,yellow_cards,1x2,0,X,void,,0.0,"odložený zápas; void na pokyn používateľa, vyhodnotenie kancelárie nevidené"
+2026-12-07 15:39,b0b990edc69d,2026-12-06 16:45,ADO Den Haag,Excelsior Rotterdam,Fortuna,Fortuna,corners,home,5.5,U,void,,0.0,"odložený zápas; void na pokyn používateľa, vyhodnotenie kancelárie nevidené"
+2026-12-07 15:39,d6e605065b52,2026-12-06 16:45,ADO Den Haag,Excelsior Rotterdam,Fortuna,Fortuna,fouls,1x2,0,2,void,,0.0,"odložený zápas; void na pokyn používateľa, vyhodnotenie kancelárie nevidené"

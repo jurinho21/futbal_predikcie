@@ -1,0 +1,306 @@
+book,league,match,kickoff,read,hours_before,markets
+Tipsport,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-05 01:25,39.1,corners
+Tipsport,primeira_liga,Rio Ave - Casa Pia,2026-12-06 16:30,2026-12-05 01:25,39.1,corners
+Tipsport,primeira_liga,Estoril - Guimaraes,2026-12-06 19:00,2026-12-05 01:25,41.6,corners
+Tipsport,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-05 01:25,44.1,corners
+Tipsport,serie_a,Monza - Como,2026-12-05 15:00,2026-12-05 01:25,13.6,corners
+Tipsport,ligue1,LOSC - AJ Auxerre,2026-12-05 17:15,2026-12-05 01:25,15.8,corners
+Tipsport,serie_a,Frosinone - Inter,2026-12-05 18:00,2026-12-05 01:25,16.6,corners
+Tipsport,serie_a,Napoli - Lecce,2026-12-05 20:45,2026-12-05 01:25,19.3,corners
+Tipsport,ligue1,RC Lens - Havre AC,2026-12-05 20:45,2026-12-05 01:26,19.3,corners
+Tipsport,ligue1,AS Monaco - Angers SCO,2026-12-05 20:45,2026-12-05 01:26,19.3,corners
+Tipsport,ligue1,Paris FC - LE Mans FC,2026-12-05 20:45,2026-12-05 01:26,19.3,corners
+Tipsport,ligue1,Strasbourg - FC Lorient,2026-12-05 20:45,2026-12-05 01:26,19.3,corners
+Tipsport,serie_a,Genoa - Torino,2026-12-06 12:30,2026-12-05 01:26,35.1,corners
+Tipsport,la_liga,Osasuna - Elche,2026-12-06 14:00,2026-12-05 01:26,36.6,corners
+Tipsport,serie_a,Lazio - Atalanta,2026-12-06 15:00,2026-12-05 01:26,37.6,corners
+Tipsport,ligue1,Troyes - OL,2026-12-06 15:00,2026-12-05 01:26,37.6,corners
+Tipsport,bundesliga,Schalke 04 - Dortmund,2026-12-06 15:30,2026-12-05 01:26,38.1,corners
+Tipsport,la_liga,Ath Bilbao - Real Madrid,2026-12-06 16:15,2026-12-05 01:26,38.8,corners
+Tipsport,ligue1,Rennes - Brest,2026-12-06 17:15,2026-12-05 01:27,39.8,corners
+Tipsport,bundesliga,Elversberg - Stuttgart,2026-12-06 17:30,2026-12-05 01:27,40.0,corners
+Tipsport,serie_a,Juventus - Udinese,2026-12-06 18:00,2026-12-05 01:27,40.5,corners
+Tipsport,la_liga,Getafe - Valencia,2026-12-06 18:30,2026-12-05 01:27,41.0,corners
+Tipsport,serie_a,Milan - Parma,2026-12-06 20:45,2026-12-05 01:27,43.3,corners
+Tipsport,ligue1,OM - OGC Nice,2026-12-06 20:45,2026-12-05 01:27,43.3,corners
+Tipsport,la_liga,Ath Madrid - Betis,2026-12-06 21:00,2026-12-05 01:27,43.5,corners
+Tipsport,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-05 01:27,67.8,corners
+Tipsport,serie_a,Venezia - Sassuolo,2026-12-07 18:30,2026-12-05 01:27,65.0,corners
+Tipsport,serie_a,Fiorentina - Cagliari,2026-12-07 20:45,2026-12-05 01:27,67.3,corners
+Tipsport,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-05 01:27,67.5,corners
+Fortuna,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-05 01:32,39.0,corners
+Fortuna,primeira_liga,Rio Ave - Casa Pia,2026-12-06 16:30,2026-12-05 01:33,39.0,corners
+Fortuna,primeira_liga,Estoril - Guimaraes,2026-12-06 19:00,2026-12-05 01:33,41.5,corners
+Fortuna,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-05 01:33,44.0,corners
+Fortuna,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-05 01:34,67.7,corners
+Fortuna,chanceliga,Bohemians Praha 1905 - FC Zlín,2026-12-06 13:00,2026-12-05 01:34,35.4,"corners,fouls,shots_on_target"
+Fortuna,chanceliga,FC Viktoria Plzeň - FK Teplice,2026-12-06 15:00,2026-12-05 01:34,37.4,"corners,fouls,shots_on_target"
+Fortuna,chanceliga,FC Baník Ostrava - FC Hradec Králové,2026-12-06 18:00,2026-12-05 01:35,40.4,"corners,fouls,shots_on_target"
+Fortuna,eredivisie,sc Heerenveen - SC Cambuur,2026-12-06 12:15,2026-12-05 01:35,34.7,corners
+Fortuna,eredivisie,Ajax - FC Utrecht,2026-12-06 14:30,2026-12-05 01:35,36.9,corners
+Fortuna,eredivisie,Go Ahead Eagles - FC Twente,2026-12-06 14:30,2026-12-05 01:36,36.9,corners
+Fortuna,nikeliga,KFC Komárno - MFK Dukla Banská Bystrica,2026-12-05 15:30,2026-12-05 01:36,13.9,
+Fortuna,nikeliga,MFK Zemplín Michalovce - ŠK Slovan Bratislava,2026-12-05 15:30,2026-12-05 01:36,13.9,
+Fortuna,nikeliga,MFK Ružomberok - AS Trenčín,2026-12-05 15:30,2026-12-05 01:37,13.9,
+Fortuna,nikeliga,MŠK Žilina - FC Spartak Trnava,2026-12-05 18:00,2026-12-05 01:37,16.4,
+Fortuna,nikeliga,FC DAC 1904 Dunajská Streda - MFK Skalica,2026-12-06 15:30,2026-12-05 01:37,37.9,
+Fortuna,nikeliga,FC Košice - FK Železiarne Podbrezová,2026-12-06 18:00,2026-12-05 01:38,40.4,
+Fortuna,eredivisie,ADO Den Haag - Excelsior Rotterdam,2026-12-06 16:45,2026-12-05 01:38,39.1,corners
+Fortuna,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-05 01:38,67.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Chelsea - Liverpool,2026-12-05 13:30,2026-12-05 08:28,5.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Santander - La Coruna,2026-12-05 14:00,2026-12-05 08:28,5.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,chanceliga,SK Sigma Olomouc - SK Artis Brno,2026-12-05 15:00,2026-12-05 08:28,6.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,chanceliga,1.FC Slovácko - FK Jablonec,2026-12-05 15:00,2026-12-05 08:28,6.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,chanceliga,FC Slovan Liberec - FC Zbrojovka Brno,2026-12-05 15:00,2026-12-05 08:28,6.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,bundesliga,Augsburg - FC Koln,2026-12-05 15:30,2026-12-05 08:28,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,bundesliga,Freiburg - Hoffenheim,2026-12-05 15:30,2026-12-05 08:30,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,bundesliga,Leverkusen - M'gladbach,2026-12-05 15:30,2026-12-05 08:30,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,nikeliga,KFC Komárno - MFK Dukla Banská Bystrica,2026-12-05 15:30,2026-12-05 08:30,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,nikeliga,MFK Zemplín Michalovce - ŠK Slovan Bratislava,2026-12-05 15:30,2026-12-05 08:30,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,nikeliga,MFK Ružomberok - AS Trenčín,2026-12-05 15:30,2026-12-05 08:30,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Bournemouth - Hull,2026-12-05 16:00,2026-12-05 08:30,7.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Leeds - Ipswich,2026-12-05 16:00,2026-12-05 08:30,7.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Man United - Coventry,2026-12-05 16:00,2026-12-05 08:30,7.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Vallecano - Levante,2026-12-05 16:15,2026-12-05 08:30,7.8,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,eredivisie,Willem II - Feyenoord,2026-12-05 16:30,2026-12-05 08:30,8.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Nacional - Benfica,2026-12-05 16:30,2026-12-05 08:31,8.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,ligue1,LOSC - AJ Auxerre,2026-12-05 17:15,2026-12-05 08:31,8.7,corners
+Tipsport,nikeliga,MŠK Žilina - FC Spartak Trnava,2026-12-05 18:00,2026-12-05 08:31,9.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Frosinone - Inter,2026-12-05 18:00,2026-12-05 08:31,9.5,"corners,yellow_cards"
+Tipsport,premier_league,Nott'm Forest - Brighton,2026-12-05 18:30,2026-12-05 08:31,10.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Santa Clara - Porto,2026-12-05 19:00,2026-12-05 08:31,10.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,eredivisie,AZ - PSV,2026-12-05 20:00,2026-12-05 08:31,11.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Monza - Como,2026-12-05 15:00,2026-12-05 08:31,6.5,"corners,yellow_cards"
+Tipsport,serie_a,Napoli - Lecce,2026-12-05 20:45,2026-12-05 08:32,12.2,"corners,yellow_cards"
+Tipsport,ligue1,RC Lens - Havre AC,2026-12-05 20:45,2026-12-05 08:32,12.2,corners
+Tipsport,ligue1,AS Monaco - Angers SCO,2026-12-05 20:45,2026-12-05 08:32,12.2,corners
+Tipsport,ligue1,Paris FC - LE Mans FC,2026-12-05 20:45,2026-12-05 08:32,12.2,corners
+Tipsport,ligue1,Strasbourg - FC Lorient,2026-12-05 20:45,2026-12-05 08:32,12.2,corners
+Tipsport,serie_a,Genoa - Torino,2026-12-06 12:30,2026-12-05 08:32,28.0,corners
+Tipsport,la_liga,Osasuna - Elche,2026-12-06 14:00,2026-12-05 08:32,29.5,corners
+Tipsport,serie_a,Lazio - Atalanta,2026-12-06 15:00,2026-12-05 08:32,30.5,corners
+Tipsport,ligue1,Troyes - OL,2026-12-06 15:00,2026-12-05 08:33,30.4,corners
+Tipsport,bundesliga,Schalke 04 - Dortmund,2026-12-06 15:30,2026-12-05 08:33,30.9,corners
+Tipsport,la_liga,Ath Bilbao - Real Madrid,2026-12-06 16:15,2026-12-05 08:33,31.7,corners
+Tipsport,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-05 08:33,31.9,corners
+Tipsport,primeira_liga,Rio Ave - Casa Pia,2026-12-06 16:30,2026-12-05 08:33,31.9,corners
+Tipsport,ligue1,Rennes - Brest,2026-12-06 17:15,2026-12-05 08:33,32.7,corners
+Tipsport,bundesliga,Elversberg - Stuttgart,2026-12-06 17:30,2026-12-05 08:33,33.0,corners
+Tipsport,serie_a,Juventus - Udinese,2026-12-06 18:00,2026-12-05 08:33,33.5,corners
+Tipsport,la_liga,Getafe - Valencia,2026-12-06 18:30,2026-12-05 08:34,33.9,corners
+Tipsport,primeira_liga,Estoril - Guimaraes,2026-12-06 19:00,2026-12-05 08:34,34.4,corners
+Tipsport,serie_a,Milan - Parma,2026-12-06 20:45,2026-12-05 08:34,36.2,corners
+Tipsport,ligue1,OM - OGC Nice,2026-12-06 20:45,2026-12-05 08:34,36.2,corners
+Tipsport,la_liga,Ath Madrid - Betis,2026-12-06 21:00,2026-12-05 08:34,36.4,corners
+Tipsport,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-05 08:34,36.9,corners
+Tipsport,serie_a,Venezia - Sassuolo,2026-12-07 18:30,2026-12-05 08:34,57.9,corners
+Tipsport,serie_a,Fiorentina - Cagliari,2026-12-07 20:45,2026-12-05 08:34,60.2,corners
+Tipsport,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-05 08:34,60.4,corners
+Tipsport,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-05 08:34,60.7,corners
+Fortuna,la_liga,Santander - La Coruna,2026-12-05 14:00,2026-12-05 08:31,5.5,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,bundesliga,Union Berlin - Hamburg,2026-12-05 15:30,2026-12-05 08:31,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,bundesliga,RB Leipzig - Mainz,2026-12-05 15:30,2026-12-05 08:31,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,bundesliga,Freiburg - Hoffenheim,2026-12-05 15:30,2026-12-05 08:32,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,bundesliga,Augsburg - FC Koln,2026-12-05 15:30,2026-12-05 08:32,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,premier_league,Leeds - Ipswich,2026-12-05 16:00,2026-12-05 08:33,7.5,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,premier_league,Bournemouth - Hull,2026-12-05 16:00,2026-12-05 08:33,7.5,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,LOSC - AJ Auxerre,2026-12-05 17:15,2026-12-05 08:33,8.7,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,premier_league,Nott'm Forest - Brighton,2026-12-05 18:30,2026-12-05 08:34,9.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,bundesliga,Ein Frankfurt - Werder Bremen,2026-12-05 18:30,2026-12-05 08:34,9.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Villarreal - Sociedad,2026-12-05 18:30,2026-12-05 08:34,9.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,nikeliga,KFC Komárno - MFK Dukla Banská Bystrica,2026-12-05 15:30,2026-12-05 08:35,6.9,corners
+Fortuna,nikeliga,MFK Zemplín Michalovce - ŠK Slovan Bratislava,2026-12-05 15:30,2026-12-05 08:38,6.9,corners
+Fortuna,nikeliga,MFK Ružomberok - AS Trenčín,2026-12-05 15:30,2026-12-05 08:38,6.9,corners
+Fortuna,nikeliga,MŠK Žilina - FC Spartak Trnava,2026-12-05 18:00,2026-12-05 08:39,9.3,corners
+Fortuna,nikeliga,FC DAC 1904 Dunajská Streda - MFK Skalica,2026-12-06 15:30,2026-12-05 08:39,30.9,corners
+Fortuna,nikeliga,FC Košice - FK Železiarne Podbrezová,2026-12-06 18:00,2026-12-05 08:39,33.4,corners
+Fortuna,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-05 08:40,60.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,premier_league,Man United - Coventry,2026-12-05 16:00,2026-12-05 08:40,7.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,chanceliga,1.FC Slovácko - FK Jablonec,2026-12-05 15:00,2026-12-05 08:43,6.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,chanceliga,FC Slovan Liberec - FC Zbrojovka Brno,2026-12-05 15:00,2026-12-05 08:44,6.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Monza - Como,2026-12-05 15:00,2026-12-05 08:44,6.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,Willem II - Feyenoord,2026-12-05 16:30,2026-12-05 08:44,7.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Nacional - Benfica,2026-12-05 16:30,2026-12-05 08:45,7.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,chanceliga,AC Sparta Praha - FK Mladá Boleslav,2026-12-05 18:00,2026-12-05 08:45,9.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Frosinone - Inter,2026-12-05 18:00,2026-12-05 08:45,9.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Santa Clara - Porto,2026-12-05 19:00,2026-12-05 08:46,10.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,AZ - PSV,2026-12-05 20:00,2026-12-05 08:46,11.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,chanceliga,FC Baník Ostrava - FC Hradec Králové,2026-12-06 18:00,2026-12-05 08:46,33.2,"corners,fouls,shots_on_target"
+Fortuna,chanceliga,Bohemians Praha 1905 - FC Zlín,2026-12-06 13:00,2026-12-05 08:47,28.2,"corners,fouls,shots_on_target"
+Fortuna,chanceliga,FC Viktoria Plzeň - FK Teplice,2026-12-06 15:00,2026-12-05 08:47,30.2,"corners,fouls,shots_on_target"
+Fortuna,eredivisie,ADO Den Haag - Excelsior Rotterdam,2026-12-06 16:45,2026-12-05 08:48,31.9,corners
+Fortuna,eredivisie,Ajax - FC Utrecht,2026-12-06 14:30,2026-12-05 08:48,29.7,corners
+Fortuna,eredivisie,Go Ahead Eagles - FC Twente,2026-12-06 14:30,2026-12-05 08:48,29.7,corners
+Fortuna,eredivisie,sc Heerenveen - SC Cambuur,2026-12-06 12:15,2026-12-05 08:49,27.4,corners
+Fortuna,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-05 08:49,31.7,corners
+Fortuna,primeira_liga,Rio Ave - Casa Pia,2026-12-06 16:30,2026-12-05 08:49,31.7,corners
+Fortuna,primeira_liga,Estoril - Guimaraes,2026-12-06 19:00,2026-12-05 08:50,34.2,corners
+Fortuna,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-05 08:50,36.7,corners
+Fortuna,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-05 08:50,60.4,corners
+Tipsport,serie_a,Napoli - Lecce,2026-12-05 20:45,2026-12-05 09:45,11.0,"corners,yellow_cards"
+Tipsport,ligue1,AS Monaco - Angers SCO,2026-12-05 20:45,2026-12-05 09:45,11.0,"corners,yellow_cards"
+Tipsport,premier_league,Brentford - Man City,2026-12-05 21:00,2026-12-05 09:45,11.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Barcelona - Celta,2026-12-05 21:00,2026-12-05 09:45,11.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,eredivisie,Fortuna Sittard - PEC Zwolle,2026-12-05 21:00,2026-12-05 09:45,11.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Sp Braga - Arouca,2026-12-05 21:30,2026-12-05 09:45,11.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,RC Lens - Havre AC,2026-12-05 20:45,2026-12-05 09:46,11.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,AS Monaco - Angers SCO,2026-12-05 20:45,2026-12-05 09:47,11.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,Paris FC - LE Mans FC,2026-12-05 20:45,2026-12-05 09:47,11.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,Strasbourg - FC Lorient,2026-12-05 20:45,2026-12-05 09:47,11.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Napoli - Lecce,2026-12-05 20:45,2026-12-05 09:48,10.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,Fortuna Sittard - PEC Zwolle,2026-12-05 21:00,2026-12-05 09:48,11.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,premier_league,Brentford - Man City,2026-12-05 21:00,2026-12-05 09:49,11.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Barcelona - Celta,2026-12-05 21:00,2026-12-05 09:49,11.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Sp Braga - Arouca,2026-12-05 21:30,2026-12-05 09:49,11.7,"corners,fouls,shots_on_target,yellow_cards"
+Niké,nikeliga,MŠK Žilina - FC Spartak Trnava,2026-12-05 18:00,2026-12-05 10:05,7.9,"corners,fouls,shots_on_target"
+Tipsport,serie_a,Genoa - Torino,2026-12-06 12:30,2026-12-05 22:19,14.2,"corners,yellow_cards"
+Tipsport,la_liga,Osasuna - Elche,2026-12-06 14:00,2026-12-05 22:19,15.7,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Lazio - Atalanta,2026-12-06 15:00,2026-12-05 22:19,16.7,"corners,yellow_cards"
+Tipsport,ligue1,Troyes - OL,2026-12-06 15:00,2026-12-05 22:19,16.7,corners
+Tipsport,bundesliga,Schalke 04 - Dortmund,2026-12-06 15:30,2026-12-05 22:19,17.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Ath Bilbao - Real Madrid,2026-12-06 16:15,2026-12-05 22:19,17.9,"corners,yellow_cards"
+Tipsport,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-05 22:19,18.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Rio Ave - Casa Pia,2026-12-06 16:30,2026-12-05 22:20,18.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,ligue1,Rennes - Brest,2026-12-06 17:15,2026-12-05 22:20,18.9,corners
+Tipsport,bundesliga,Elversberg - Stuttgart,2026-12-06 17:30,2026-12-05 22:20,19.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Juventus - Udinese,2026-12-06 18:00,2026-12-05 22:20,19.7,"corners,yellow_cards"
+Tipsport,la_liga,Getafe - Valencia,2026-12-06 18:30,2026-12-05 22:20,20.2,"corners,yellow_cards"
+Tipsport,primeira_liga,Estoril - Guimaraes,2026-12-06 19:00,2026-12-05 22:20,20.7,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Milan - Parma,2026-12-06 20:45,2026-12-05 22:20,22.4,"corners,yellow_cards"
+Tipsport,ligue1,OM - OGC Nice,2026-12-06 20:45,2026-12-05 22:20,22.4,corners
+Tipsport,la_liga,Ath Madrid - Betis,2026-12-06 21:00,2026-12-05 22:20,22.7,"corners,yellow_cards"
+Tipsport,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-05 22:20,23.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Venezia - Sassuolo,2026-12-07 18:30,2026-12-05 22:20,44.2,corners
+Tipsport,serie_a,Fiorentina - Cagliari,2026-12-07 20:45,2026-12-05 22:21,46.4,corners
+Tipsport,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-05 22:21,46.6,corners
+Tipsport,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-05 22:21,46.9,corners
+Fortuna,nikeliga,FC DAC 1904 Dunajská Streda - MFK Skalica,2026-12-06 15:30,2026-12-05 22:26,17.1,corners
+Fortuna,nikeliga,FC Košice - FK Železiarne Podbrezová,2026-12-06 18:00,2026-12-05 22:26,19.6,corners
+Fortuna,chanceliga,FC Baník Ostrava - FC Hradec Králové,2026-12-06 18:00,2026-12-05 22:27,19.6,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,chanceliga,Bohemians Praha 1905 - FC Zlín,2026-12-06 13:00,2026-12-05 22:27,14.6,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,chanceliga,FC Viktoria Plzeň - FK Teplice,2026-12-06 15:00,2026-12-05 22:27,16.6,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,ADO Den Haag - Excelsior Rotterdam,2026-12-06 16:45,2026-12-05 22:28,18.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,Ajax - FC Utrecht,2026-12-06 14:30,2026-12-05 22:28,16.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,Go Ahead Eagles - FC Twente,2026-12-06 14:30,2026-12-05 22:28,16.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,sc Heerenveen - SC Cambuur,2026-12-06 12:15,2026-12-05 22:29,13.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-05 22:29,18.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Rio Ave - Casa Pia,2026-12-06 16:30,2026-12-05 22:29,18.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Estoril - Guimaraes,2026-12-06 19:00,2026-12-05 22:30,20.5,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-05 22:30,23.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-05 22:30,46.5,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-05 22:31,46.7,corners
+Tipsport,serie_a,Genoa - Torino,2026-12-06 12:30,2026-12-05 22:41,13.8,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Ath Bilbao - Real Madrid,2026-12-06 16:15,2026-12-05 22:41,17.6,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Getafe - Valencia,2026-12-06 18:30,2026-12-05 22:41,19.8,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Ath Madrid - Betis,2026-12-06 21:00,2026-12-05 22:41,22.3,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,eredivisie,sc Heerenveen - SC Cambuur,2026-12-06 12:15,2026-12-06 11:04,1.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,chanceliga,Bohemians Praha 1905 - FC Zlín,2026-12-06 13:00,2026-12-06 11:04,1.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,eredivisie,Ajax - FC Utrecht,2026-12-06 14:30,2026-12-06 11:04,3.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,eredivisie,Go Ahead Eagles - FC Twente,2026-12-06 14:30,2026-12-06 11:04,3.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Everton - Fulham,2026-12-06 15:00,2026-12-06 11:04,3.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Newcastle - Sunderland,2026-12-06 15:00,2026-12-06 11:04,3.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,chanceliga,FC Viktoria Plzeň - FK Teplice,2026-12-06 15:00,2026-12-06 11:04,3.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,ligue1,Troyes - OL,2026-12-06 15:00,2026-12-06 11:04,3.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,bundesliga,Schalke 04 - Dortmund,2026-12-06 15:30,2026-12-06 11:04,4.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,nikeliga,FC DAC 1904 Dunajská Streda - MFK Skalica,2026-12-06 15:30,2026-12-06 11:05,4.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Ath Bilbao - Real Madrid,2026-12-06 16:15,2026-12-06 11:05,5.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-06 11:05,5.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,eredivisie,ADO Den Haag - Excelsior Rotterdam,2026-12-06 16:45,2026-12-06 11:05,5.7,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,ligue1,Rennes - Brest,2026-12-06 17:15,2026-12-06 11:05,6.2,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Tottenham - Arsenal,2026-12-06 17:30,2026-12-06 11:05,6.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,bundesliga,Elversberg - Stuttgart,2026-12-06 17:30,2026-12-06 11:05,6.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,chanceliga,FC Baník Ostrava - FC Hradec Králové,2026-12-06 18:00,2026-12-06 11:05,6.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,nikeliga,FC Košice - FK Železiarne Podbrezová,2026-12-06 18:00,2026-12-06 11:05,6.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Getafe - Valencia,2026-12-06 18:30,2026-12-06 11:06,7.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Estoril - Guimaraes,2026-12-06 19:00,2026-12-06 11:06,7.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Milan - Parma,2026-12-06 20:45,2026-12-06 11:06,9.7,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Ath Madrid - Betis,2026-12-06 21:00,2026-12-06 11:06,9.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-06 11:06,10.4,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Lazio - Atalanta,2026-12-06 15:00,2026-12-06 11:06,3.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Juventus - Udinese,2026-12-06 18:00,2026-12-06 11:06,6.9,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,ligue1,OM - OGC Nice,2026-12-06 20:45,2026-12-06 11:06,9.7,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Venezia - Sassuolo,2026-12-07 18:30,2026-12-06 11:06,31.4,corners
+Tipsport,serie_a,Fiorentina - Cagliari,2026-12-07 20:45,2026-12-06 11:06,33.6,corners
+Tipsport,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-06 11:06,33.9,corners
+Tipsport,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-06 11:07,34.1,corners
+Fortuna,serie_a,Genoa - Torino,2026-12-06 12:30,2026-12-06 11:11,1.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Osasuna - Elche,2026-12-06 14:00,2026-12-06 11:12,2.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,Ajax - FC Utrecht,2026-12-06 14:30,2026-12-06 11:12,3.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,Go Ahead Eagles - FC Twente,2026-12-06 14:30,2026-12-06 11:12,3.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,chanceliga,FC Viktoria Plzeň - FK Teplice,2026-12-06 15:00,2026-12-06 11:13,3.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,Troyes - OL,2026-12-06 15:00,2026-12-06 11:13,3.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,premier_league,Newcastle - Sunderland,2026-12-06 15:00,2026-12-06 11:14,3.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Lazio - Atalanta,2026-12-06 15:00,2026-12-06 11:14,3.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,bundesliga,Schalke 04 - Dortmund,2026-12-06 15:30,2026-12-06 11:15,4.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Ath Bilbao - Real Madrid,2026-12-06 16:15,2026-12-06 11:15,5.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-06 11:15,5.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Rio Ave - Casa Pia,2026-12-06 16:30,2026-12-06 11:16,5.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,ADO Den Haag - Excelsior Rotterdam,2026-12-06 16:45,2026-12-06 11:17,5.5,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,Rennes - Brest,2026-12-06 17:15,2026-12-06 11:17,6.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,bundesliga,Elversberg - Stuttgart,2026-12-06 17:30,2026-12-06 11:17,6.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Juventus - Udinese,2026-12-06 18:00,2026-12-06 11:18,6.7,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Getafe - Valencia,2026-12-06 18:30,2026-12-06 11:18,7.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,OM - OGC Nice,2026-12-06 20:45,2026-12-06 11:18,9.4,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Milan - Parma,2026-12-06 20:45,2026-12-06 11:19,9.4,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Ath Madrid - Betis,2026-12-06 21:00,2026-12-06 11:19,9.7,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-06 11:19,10.2,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,nikeliga,FC DAC 1904 Dunajská Streda - MFK Skalica,2026-12-06 15:30,2026-12-06 11:20,4.2,corners
+Fortuna,nikeliga,FC Košice - FK Železiarne Podbrezová,2026-12-06 18:00,2026-12-06 11:20,6.7,corners
+Fortuna,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-06 11:20,33.7,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-06 11:21,33.9,corners
+Tipsport,eredivisie,Ajax - FC Utrecht,2026-12-06 14:30,2026-12-06 13:27,1.1,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,eredivisie,Go Ahead Eagles - FC Twente,2026-12-06 14:30,2026-12-06 13:27,1.1,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Everton - Fulham,2026-12-06 15:00,2026-12-06 13:27,1.6,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Newcastle - Sunderland,2026-12-06 15:00,2026-12-06 13:27,1.6,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,chanceliga,FC Viktoria Plzeň - FK Teplice,2026-12-06 15:00,2026-12-06 13:27,1.6,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,ligue1,Troyes - OL,2026-12-06 15:00,2026-12-06 13:27,1.6,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,bundesliga,Schalke 04 - Dortmund,2026-12-06 15:30,2026-12-06 13:27,2.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,nikeliga,FC DAC 1904 Dunajská Streda - MFK Skalica,2026-12-06 15:30,2026-12-06 13:27,2.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Ath Bilbao - Real Madrid,2026-12-06 16:15,2026-12-06 13:27,2.8,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-06 13:28,3.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,ligue1,Rennes - Brest,2026-12-06 17:15,2026-12-06 13:28,3.8,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,premier_league,Tottenham - Arsenal,2026-12-06 17:30,2026-12-06 13:28,4.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,bundesliga,Elversberg - Stuttgart,2026-12-06 17:30,2026-12-06 13:28,4.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,chanceliga,FC Baník Ostrava - FC Hradec Králové,2026-12-06 18:00,2026-12-06 13:28,4.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,nikeliga,FC Košice - FK Železiarne Podbrezová,2026-12-06 18:00,2026-12-06 13:28,4.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Getafe - Valencia,2026-12-06 18:30,2026-12-06 13:28,5.0,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Estoril - Guimaraes,2026-12-06 19:00,2026-12-06 13:28,5.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Milan - Parma,2026-12-06 20:45,2026-12-06 13:28,7.3,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,ligue1,OM - OGC Nice,2026-12-06 20:45,2026-12-06 13:29,7.3,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Ath Madrid - Betis,2026-12-06 21:00,2026-12-06 13:29,7.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-06 13:29,8.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Osasuna - Elche,2026-12-06 14:00,2026-12-06 13:32,0.5,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,Ajax - FC Utrecht,2026-12-06 14:30,2026-12-06 13:32,1.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,Go Ahead Eagles - FC Twente,2026-12-06 14:30,2026-12-06 13:33,0.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,chanceliga,FC Viktoria Plzeň - FK Teplice,2026-12-06 15:00,2026-12-06 13:33,1.4,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,Troyes - OL,2026-12-06 15:00,2026-12-06 13:33,1.4,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,premier_league,Newcastle - Sunderland,2026-12-06 15:00,2026-12-06 13:34,1.4,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Lazio - Atalanta,2026-12-06 15:00,2026-12-06 13:34,1.4,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,nikeliga,FC DAC 1904 Dunajská Streda - MFK Skalica,2026-12-06 15:30,2026-12-06 13:34,1.9,corners
+Fortuna,bundesliga,Schalke 04 - Dortmund,2026-12-06 15:30,2026-12-06 13:35,1.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Ath Bilbao - Real Madrid,2026-12-06 16:15,2026-12-06 13:35,2.7,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Estrela - Gil Vicente,2026-12-06 16:30,2026-12-06 13:35,2.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Rio Ave - Casa Pia,2026-12-06 16:30,2026-12-06 13:36,2.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,eredivisie,ADO Den Haag - Excelsior Rotterdam,2026-12-06 16:45,2026-12-06 13:36,3.1,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,Rennes - Brest,2026-12-06 17:15,2026-12-06 13:36,3.6,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,bundesliga,Elversberg - Stuttgart,2026-12-06 17:30,2026-12-06 13:37,3.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Juventus - Udinese,2026-12-06 18:00,2026-12-06 13:37,4.4,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Getafe - Valencia,2026-12-06 18:30,2026-12-06 13:37,4.9,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,ligue1,OM - OGC Nice,2026-12-06 20:45,2026-12-06 13:38,7.1,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Milan - Parma,2026-12-06 20:45,2026-12-06 13:38,7.1,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Ath Madrid - Betis,2026-12-06 21:00,2026-12-06 13:38,7.4,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Famalicao - Academico Viseu,2026-12-06 21:30,2026-12-06 13:39,7.8,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-07 13:39,7.3,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Venezia - Sassuolo,2026-12-07 18:30,2026-12-07 13:39,4.8,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,serie_a,Fiorentina - Cagliari,2026-12-07 20:45,2026-12-07 13:39,7.1,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-07 13:39,7.6,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Venezia - Sassuolo,2026-12-07 18:30,2026-12-07 13:42,4.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Fiorentina - Cagliari,2026-12-07 20:45,2026-12-07 13:43,7.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-07 13:43,7.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-07 13:43,7.5,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-07 15:42,5.3,"corners,fouls,shots_on_target,yellow_cards"
+Tipsport,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-07 15:42,5.5,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Venezia - Sassuolo,2026-12-07 18:30,2026-12-07 15:43,2.8,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,serie_a,Fiorentina - Cagliari,2026-12-07 20:45,2026-12-07 15:43,5.0,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,la_liga,Sevilla - Malaga,2026-12-07 21:00,2026-12-07 15:44,5.3,"corners,fouls,shots_on_target,yellow_cards"
+Fortuna,primeira_liga,Alverca - Moreirense,2026-12-07 21:15,2026-12-07 15:44,5.5,"corners,fouls,shots_on_target,yellow_cards"

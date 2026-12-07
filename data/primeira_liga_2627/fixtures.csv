@@ -1,12 +1,4 @@
 match_id,date,round,home_team,away_team,referee,status
-P1_20261204_SPLISBON_MARITIMO,2026-12-04 21:15,13,Sp Lisbon,Maritimo,,pre_match
-P1_20261205_NACIONAL_BENFICA,2026-12-05 16:30,13,Nacional,Benfica,,pre_match
-P1_20261205_SANTACLA_PORTO,2026-12-05 19:00,13,Santa Clara,Porto,,pre_match
-P1_20261205_SPBRAGA_AROUCA,2026-12-05 21:30,13,Sp Braga,Arouca,,pre_match
-P1_20261206_ESTRELA_GILVICEN,2026-12-06 16:30,13,Estrela,Gil Vicente,,pre_match
-P1_20261206_RIOAVE_CASAPIA,2026-12-06 16:30,13,Rio Ave,Casa Pia,,pre_match
-P1_20261206_ESTORIL_GUIMARAE,2026-12-06 19:00,13,Estoril,Guimaraes,,pre_match
-P1_20261206_FAMALICA_ACADEMIC,2026-12-06 21:30,13,Famalicao,Academico Viseu,,pre_match
 P1_20261207_ALVERCA_MOREIREN,2026-12-07 21:15,13,Alverca,Moreirense,,pre_match
 P1_20261211_ACADEMIC_AROUCA,2026-12-11 21:15,14,Academico Viseu,Arouca,,pre_match
 P1_20261212_ESTORIL_SANTACLA,2026-12-12 16:30,14,Estoril,Santa Clara,,pre_match

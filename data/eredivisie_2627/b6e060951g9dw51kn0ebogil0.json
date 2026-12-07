@@ -2,14 +2,307 @@
   "oid": "b6e060951g9dw51kn0ebogil0",
   "slug": "https://eredivisie.com/competition/match/go-ahead-eagles-twente/",
   "date": "2026-12-06 14:30",
-  "status": "pre_match",
+  "status": "full_time",
   "attendance": 0,
   "referee": "Alex Bos",
   "home_team": "Go Ahead Eagles",
   "away_team": "FC Twente",
-  "home_score": 0,
-  "away_score": 0,
-  "home": {},
-  "away": {},
-  "goals": []
+  "home_score": 3,
+  "away_score": 2,
+  "home": {
+    "passes_accurate": {
+      "total": 246,
+      "first_half": 161,
+      "second_half": 85
+    },
+    "shots_blocked": {
+      "total": 4,
+      "first_half": 3,
+      "second_half": 1
+    },
+    "corners_taken": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "fouls": {
+      "total": 9,
+      "first_half": 4,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 14,
+      "first_half": 9,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "goals": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 2,
+      "second_half": 3
+    },
+    "possession": {
+      "total": 40,
+      "first_half": 47,
+      "second_half": 33
+    },
+    "saves": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "shots_off_target": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "clearances": {
+      "total": 32,
+      "first_half": 15,
+      "second_half": 17
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 335,
+      "first_half": 203,
+      "second_half": 132
+    },
+    "shots": {
+      "total": 13,
+      "first_half": 5,
+      "second_half": 8
+    },
+    "tackles": {
+      "total": 19,
+      "first_half": 10,
+      "second_half": 9
+    },
+    "totalThrows": {
+      "total": 15,
+      "first_half": 6,
+      "second_half": 9
+    },
+    "yellow_cards": {
+      "total": 3,
+      "first_half": 0,
+      "second_half": 3
+    },
+    "corners": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "tackles_won": {
+      "total": 14,
+      "first_half": 7,
+      "second_half": 7
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "away": {
+    "passes_accurate": {
+      "total": 405,
+      "first_half": 192,
+      "second_half": 213
+    },
+    "shots_blocked": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "corners_taken": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "fouls": {
+      "total": 14,
+      "first_half": 9,
+      "second_half": 5
+    },
+    "fouls_won": {
+      "total": 8,
+      "first_half": 3,
+      "second_half": 5
+    },
+    "assists": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "goalKicks": {
+      "total": 6,
+      "first_half": 3,
+      "second_half": 3
+    },
+    "goals": {
+      "total": 2,
+      "first_half": 0,
+      "second_half": 2
+    },
+    "goals_conceded": {
+      "total": 3,
+      "first_half": 1,
+      "second_half": 2
+    },
+    "corners_conceded": {
+      "total": 7,
+      "first_half": 4,
+      "second_half": 3
+    },
+    "shots_on_target": {
+      "total": 5,
+      "first_half": 1,
+      "second_half": 4
+    },
+    "possession": {
+      "total": 59,
+      "first_half": 52,
+      "second_half": 66
+    },
+    "saves": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "shots_off_target": {
+      "total": 7,
+      "first_half": 3,
+      "second_half": 4
+    },
+    "substitutions": {
+      "total": 4,
+      "first_half": 1,
+      "second_half": 3
+    },
+    "clearances": {
+      "total": 21,
+      "first_half": 12,
+      "second_half": 9
+    },
+    "offsides": {
+      "total": 1,
+      "first_half": 0,
+      "second_half": 1
+    },
+    "passes": {
+      "total": 487,
+      "first_half": 230,
+      "second_half": 257
+    },
+    "shots": {
+      "total": 18,
+      "first_half": 7,
+      "second_half": 11
+    },
+    "tackles": {
+      "total": 18,
+      "first_half": 9,
+      "second_half": 9
+    },
+    "totalThrows": {
+      "total": 29,
+      "first_half": 13,
+      "second_half": 16
+    },
+    "yellow_cards": {
+      "total": 2,
+      "first_half": 1,
+      "second_half": 1
+    },
+    "corners": {
+      "total": 4,
+      "first_half": 0,
+      "second_half": 4
+    },
+    "tackles_won": {
+      "total": 6,
+      "first_half": 2,
+      "second_half": 4
+    },
+    "formation": {
+      "total": 4231,
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "goals": [
+    {
+      "minute": 37,
+      "team": "home",
+      "player": "V. Edvardsen",
+      "assist": "M. Suray",
+      "type": "goal",
+      "period": 1
+    },
+    {
+      "minute": 62,
+      "team": "away",
+      "player": "R. Zerrouki",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 64,
+      "team": "home",
+      "player": "M. Suray",
+      "assist": "S. Tengstedt",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 67,
+      "team": "away",
+      "player": "M. Pjaca",
+      "assist": "Y. Taha",
+      "type": "goal",
+      "period": 2
+    },
+    {
+      "minute": 85,
+      "team": "home",
+      "player": "R. Weijenberg",
+      "assist": "",
+      "type": "goal",
+      "period": 2
+    }
+  ]
 }

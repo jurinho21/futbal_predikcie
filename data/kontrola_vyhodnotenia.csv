@@ -1,0 +1,18 @@
+checked_at,tip_id,match_date,home_team,away_team,book,market,bet_type,line,direction,project_status,book_status,result,note
+2026-12-04 23:26,8507aee2ed7c,2026-12-04 17:00,FK Pardubice,SK Slavia Praha,Tipsport,fouls,total,24.5,U,won,won,zhoda,Tipsport menej ako 24.5 vyhralo; chanceliga.cz fauly 12:2
+2026-12-04 23:26,7ba5a707305a,2026-12-04 17:00,FK Pardubice,SK Slavia Praha,Tipsport,shots_on_target,away,6.5,O,lost,lost,zhoda,Tipsport Slavia menej ako 6.5 striel na branu; chanceliga.cz 4
+2026-12-04 23:26,85a0959fa61b,2026-12-04 17:00,FK Pardubice,SK Slavia Praha,Tipsport,yellow_cards,home,1.5,U,lost,lost,zhoda,Tipsport Pardubice viac ako 1.5 ZK
+2026-12-04 23:26,50c124482e2f,2026-12-04 17:00,FK Pardubice,SK Slavia Praha,Fortuna,yellow_cards,1x2,0,X,lost,lost,zhoda,Fortuna viac zltych kariet: Pardubice
+2026-12-04 23:26,ed6a8cd5339a,2026-12-04 17:00,FK Pardubice,SK Slavia Praha,Fortuna,fouls,1x2,0,2,lost,lost,zhoda,Fortuna viac faulov: Pardubice
+2026-12-04 23:35,ca675f954540,2026-12-04 20:00,Telstar,FC Groningen,Fortuna,shots_on_target,away,6.5,O,won,won,zhoda,Fortuna Groningen viac ako 7.5 striel na branu
+2026-12-04 23:35,b75964bf3526,2026-12-04 20:00,Telstar,FC Groningen,Tipsport,shots_on_target,1x2,0,2,won,won,zhoda,Tipsport viac striel na branu: Groningen
+2026-12-04 23:35,caece8940a52,2026-12-04 20:00,Telstar,FC Groningen,Fortuna,shots_on_target,away,7.5,O,won,won,zhoda,Fortuna Groningen viac ako 7.5 striel na branu
+2026-12-04 23:35,1c0b5c9b222d,2026-12-04 20:00,Telstar,FC Groningen,Fortuna,yellow_cards,1x2,0,X,won,won,zhoda,Fortuna viac ZK: rovnako; Flashscore 2:2
+2026-12-04 23:35,7c0d1ab7db52,2026-12-04 20:00,Telstar,FC Groningen,Fortuna,yellow_cards,total,2.5,U,lost,lost,zhoda,Fortuna ZK viac ako 3.5; Flashscore 4
+2026-12-04 23:35,39e877a31ce2,2026-12-04 20:45,Toulouse FC,PSG,Tipsport,fouls,total,21.5,O,lost,lost,zhoda,Tipsport menej ako 21.5 faulov vyhralo
+2026-12-05 00:05,64105c0ab437,2026-12-04 20:45,Toulouse FC,PSG,Fortuna,shots_on_target,away,5.5,U,won,won,zhoda,"Fortuna: strely 2:5, ZK 2:2"
+2026-12-05 00:05,3f2fbe2fdee7,2026-12-04 20:45,Toulouse FC,PSG,Fortuna,yellow_cards,away,1.5,O,won,won,zhoda,"Fortuna: strely 2:5, ZK 2:2"
+2026-12-05 00:05,e11b0f903802,2026-12-04 20:45,Toulouse FC,PSG,Fortuna,yellow_cards,1x2,0,2,lost,lost,zhoda,"Fortuna: strely 2:5, ZK 2:2"
+2026-12-05 00:05,97b967628431,2026-12-04 20:45,Toulouse FC,PSG,Fortuna,shots_on_target,away,4.5,U,lost,lost,zhoda,"Fortuna: strely 2:5, ZK 2:2"
+2026-12-05 00:05,8157ad0b3c0d,2026-12-04 20:45,Toulouse FC,PSG,Fortuna,shots_on_target,1x2,0,1,lost,lost,zhoda,"Fortuna: strely 2:5, ZK 2:2"
+2026-12-05 00:05,6fb95d6801f4,2026-12-04 20:45,Toulouse FC,PSG,Fortuna,yellow_cards,1x2,0,X,won,won,zhoda,"Fortuna: strely 2:5, ZK 2:2"

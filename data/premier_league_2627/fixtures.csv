@@ -1,14 +1,4 @@
 match_id,date,round,home_team,away_team,referee,status
-E0_20261205_CHELSEA_LIVERPOO,2026-12-05 13:30,14,Chelsea,Liverpool,,pre_match
-E0_20261205_MANUNITE_COVENTRY,2026-12-05 16:00,14,Man United,Coventry,,pre_match
-E0_20261205_LEEDS_IPSWICH,2026-12-05 16:00,14,Leeds,Ipswich,,pre_match
-E0_20261205_BOURNEMO_HULL,2026-12-05 16:00,14,Bournemouth,Hull,,pre_match
-E0_20261205_ASTONVIL_CRYSTALP,2026-12-05 16:00,14,Aston Villa,Crystal Palace,,pre_match
-E0_20261205_NOTT'MFO_BRIGHTON,2026-12-05 18:30,14,Nott'm Forest,Brighton,,pre_match
-E0_20261205_BRENTFOR_MANCITY,2026-12-05 21:00,14,Brentford,Man City,,pre_match
-E0_20261206_NEWCASTL_SUNDERLA,2026-12-06 15:00,14,Newcastle,Sunderland,,pre_match
-E0_20261206_EVERTON_FULHAM,2026-12-06 15:00,14,Everton,Fulham,,pre_match
-E0_20261206_TOTTENHA_ARSENAL,2026-12-06 17:30,14,Tottenham,Arsenal,,pre_match
 E0_20261212_IPSWICH_NEWCASTL,2026-12-12 16:00,15,Ipswich,Newcastle,,pre_match
 E0_20261212_LIVERPOO_LEEDS,2026-12-12 16:00,15,Liverpool,Leeds,,pre_match
 E0_20261212_FULHAM_BRENTFOR,2026-12-12 16:00,15,Fulham,Brentford,,pre_match
