@@ -140,6 +140,14 @@ def _footballdata_updater(code: str) -> Callable[[str], UpdateResult]:
                 msg += f" Doplnení rozhodcovia (ESPN): {filled}."
             except Exception as exc:
                 errors.append(f"Rozhodcovia ESPN: {exc}")
+        try:   # football-data.co.uk ofsajdy neuvádza → ESPN
+            from scrapers.footballdata.offsides_espn import patch_offsides
+            off = patch_offsides(code, season)
+            msg += f" Doplnené ofsajdy (ESPN): {off['filled']}, bez nich ostáva {off['missing']}."
+            if off["unknown_teams"]:
+                errors.append("Ofsajdy: nepreložené tímy " + ", ".join(off["unknown_teams"]))
+        except Exception as exc:
+            errors.append(f"Ofsajdy ESPN: {exc}")
         return UpdateResult(msg, errors)
     return run
 
@@ -149,7 +157,8 @@ def _fd(key: str, name: str, flag: str, code: str) -> League:
     return League(key, name, flag, "football-data.co.uk + football-data.org", "csv", manual_only=False,
                   referee_select=True,
                   update_cli=(f"python -m scrapers.footballdata.scraper --league {code} && "
-                              f"python -m scrapers.footballdata.fixtures --league {code}"),
+                              f"python -m scrapers.footballdata.fixtures --league {code} && "
+                              f"python -m scrapers.footballdata.offsides_espn --league {code}"),
                   updater=_footballdata_updater(code))
 
 

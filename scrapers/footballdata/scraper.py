@@ -50,6 +50,9 @@ COL_MAP = {
     "AR":       "away_red",
 }
 
+# football-data.co.uk ich nemá, dopĺňa ich offsides_espn.py
+OFFSIDE_COLUMNS = ["home_offsides", "away_offsides"]
+
 OUT_COLUMNS = [
     "match_id", "season", "date", "round",
     "referee", "home_team", "away_team", "home_score", "away_score",
@@ -59,6 +62,7 @@ OUT_COLUMNS = [
     "home_fouls", "away_fouls",
     "home_yellow", "away_yellow",
     "home_red", "away_red",
+    "home_offsides", "away_offsides",
     "status",
 ]
 
@@ -179,6 +183,21 @@ def preserve_referees(rows: list[dict], out_csv: Path) -> int:
     return preserved
 
 
+def preserve_offsides(rows: list[dict], out_csv: Path) -> int:
+    """Prenesie ofsajdy z existujúceho CSV (zdroj sťahovania ich neobsahuje)."""
+    if not out_csv.exists():
+        return 0
+    with open(out_csv, encoding="utf-8", newline="") as f:
+        existing = {r["match_id"]: r for r in csv.DictReader(f)}
+    preserved = 0
+    for row in rows:
+        old = existing.get(row["match_id"], {})
+        if row["status"] == "full_time" and all(old.get(c) for c in OFFSIDE_COLUMNS):
+            row.update({c: old[c] for c in OFFSIDE_COLUMNS})
+            preserved += 1
+    return preserved
+
+
 def update_league(code: str, season: str = CURRENT_SEASON) -> dict:
     """Stiahne CSV ligy a prepíše matches.csv (rozhodcovia doplnení inými skriptami sa zachovajú).
     Vracia štatistiku {"matches", "played", "scheduled", "with_referee"}."""
@@ -188,6 +207,7 @@ def update_league(code: str, season: str = CURRENT_SEASON) -> dict:
 
     rows = parse_csv(fetch_league(code, season), code, label(season))
     n_preserved = preserve_referees(rows, out_csv)
+    preserve_offsides(rows, out_csv)
     n_corrections = apply_corrections(rows, data_dir)
     save_matches(rows, out_csv, season)
 

@@ -6,7 +6,8 @@
 // Vráti riadky F|… v tom istom formáte ako fortuna_zapas.js (kurzy_import.py ich prijme bezo zmeny).
 window.__fort = async (PATHS, GAP = 20) => {
   const API = 'https://api.ifortuna.sk/offer';
-  const ID = {f:['hv','kn','ko','hu'], s:['h7','kr','ks','gg'], c:['0i','0j','0k','0e'], y:['hb','l5','l6','gj']};  // spolu, domáci, hostia, 1X2
+  const ID = {f:['hv','kn','ko','hu'], s:['h7','kr','ks','gg'], c:['0i','0j','0k','0e'], y:['hb','l5','l6','gj'],
+              r:['h5','kp','kq','gd'], o:['h3','kx','ky','gh']};  // spolu, domáci, hostia, 1X2
   const W = ms => new Promise(r => setTimeout(r, ms));
   const p2 = n => String(n).padStart(2, '0');
   const stamp = t => `${t.getFullYear()}-${p2(t.getMonth()+1)}-${p2(t.getDate())} ${p2(t.getHours())}:${p2(t.getMinutes())}`;

@@ -26,8 +26,10 @@ Mobilná stránka: `public/index.html` sa pred publikovaním upraví skriptom `m
 ## Doplnkové trhy
 
 Strely spolu a ofsajdy (`model/extra.py`, od 7. 12. 2026): tipy idú vždy len medzi sledované, v Streamlit appke nie sú.
-Ofsajdy má Niké liga, Chance liga, Eredivisie, Ligue 1 a Pro League; football-data.co.uk ich neuvádza.
-V `kurzy_import.py` majú bloky kód `r` (strely) a `o` (ofsajdy).
+Ofsajdy má všetkých 10 líg: v piatich ligách z football-data.co.uk ich dopĺňa ESPN
+(`scrapers/footballdata/offsides_espn.py`).
+V `kurzy_import.py` majú bloky kód `r` (strely) a `o` (ofsajdy). Kurzy na ne čítajú `tools/fortuna_api.js`
+a `tools/tipsport_zapasy.js` (pri Tipsporte spustiť túto kópiu, nie tú zo skillu).
 
 ## Pravidlá počas zmrazenia
 

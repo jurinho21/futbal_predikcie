@@ -1,108 +1,108 @@
-match_id,season,date,round,referee,home_team,away_team,home_score,away_score,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_corners,away_corners,home_fouls,away_fouls,home_yellow,away_yellow,home_red,away_red,status
-P1_20260807_ESTORIL_FAMALICA,2026,2026-08-07,,Rodrigo da Fonseca Silva,Estoril,Famalicao,1,1,14,6,3,3,7,6,12,13,1,2,0,0,full_time
-P1_20260808_MARITIMO_CASAPIA,2026,2026-08-08,,Sérgio Guelho,Maritimo,Casa Pia,1,0,16,9,4,4,2,6,17,13,2,2,0,0,full_time
-P1_20260808_GUIMARAE_AROUCA,2026,2026-08-08,,Miguel Nogueira,Guimaraes,Arouca,0,1,24,4,3,2,5,2,9,7,2,5,0,1,full_time
-P1_20260808_ESTRELA_SPLISBON,2026,2026-08-08,,João Gonçalves,Estrela,Sp Lisbon,2,2,9,15,4,8,5,4,13,14,2,2,0,0,full_time
-P1_20260809_PORTO_ALVERCA,2026,2026-08-09,,Luís Godinho,Porto,Alverca,2,0,10,15,4,5,7,9,13,10,0,4,0,0,full_time
-P1_20260809_BENFICA_ACADEMIC,2026,2026-08-09,,David Silva,Benfica,Academico Viseu,2,2,28,8,11,4,10,2,14,13,2,4,0,0,full_time
-P1_20260809_GILVICEN_RIOAVE,2026,2026-08-09,,Gustavo Correia,Gil Vicente,Rio Ave,1,0,13,6,5,2,5,2,14,9,1,3,0,1,full_time
-P1_20260809_MOREIREN_SPBRAGA,2026,2026-08-09,,José Bessa,Moreirense,Sp Braga,2,2,7,13,3,4,4,2,15,20,4,2,0,0,full_time
-P1_20260810_SANTACLA_NACIONAL,2026,2026-08-10,,Hélder Carvalho,Santa Clara,Nacional,2,2,19,10,7,4,4,4,15,14,2,2,0,0,full_time
-P1_20260814_SPLISBON_GUIMARAE,2026,2026-08-14,,David Silva,Sp Lisbon,Guimaraes,3,2,5,12,3,3,5,1,12,21,4,4,0,0,full_time
-P1_20260815_ALVERCA_ESTRELA,2026,2026-08-15,,José Bessa,Alverca,Estrela,2,2,14,10,4,7,2,0,10,12,2,4,1,0,full_time
-P1_20260815_ACADEMIC_SANTACLA,2026,2026-08-15,,João Gonçalves,Academico Viseu,Santa Clara,0,1,10,8,1,2,4,2,11,16,1,3,0,0,full_time
-P1_20260815_RIOAVE_PORTO,2026,2026-08-15,,Miguel Fonseca,Rio Ave,Porto,0,2,13,14,1,6,6,6,1,10,0,0,0,0,full_time
-P1_20260816_NACIONAL_ESTORIL,2026,2026-08-16,,Bruno Costa,Nacional,Estoril,2,0,20,9,3,5,7,4,13,13,2,4,0,1,full_time
-P1_20260816_AROUCA_MOREIREN,2026,2026-08-16,,André Narciso,Arouca,Moreirense,4,0,14,5,6,1,5,3,10,9,3,4,0,0,full_time
-P1_20260816_FAMALICA_MARITIMO,2026,2026-08-16,,Miguel Nogueira,Famalicao,Maritimo,1,2,14,9,4,4,5,1,11,16,1,2,0,0,full_time
-P1_20260817_CASAPIA_BENFICA,2026,2026-08-17,,João Pinheiro,Casa Pia,Benfica,0,7,3,20,0,8,1,3,11,13,3,0,1,0,full_time
-P1_20260822_MARITIMO_ACADEMIC,2026,2026-08-22,,Luís Carlos Mateus Filipe,Maritimo,Academico Viseu,2,2,11,13,4,7,4,5,15,16,2,6,0,0,full_time
-P1_20260822_ESTORIL_RIOAVE,2026,2026-08-22,,Carlos Macedo,Estoril,Rio Ave,0,2,18,3,6,3,6,3,11,14,1,1,0,0,full_time
-P1_20260822_SPLISBON_ALVERCA,2026,2026-08-22,,Fábio Veríssimo,Sp Lisbon,Alverca,3,1,15,10,7,3,3,4,13,17,1,3,0,0,full_time
-P1_20260823_GUIMARAE_NACIONAL,2026,2026-08-23,,Pedro Ramalho,Guimaraes,Nacional,1,0,23,7,5,0,4,3,18,8,2,1,0,0,full_time
-P1_20260823_SANTACLA_FAMALICA,2026,2026-08-23,,Iancu Vasilica,Santa Clara,Famalicao,1,0,12,9,2,3,1,9,16,16,1,3,0,0,full_time
-P1_20260823_PORTO_AROUCA,2026,2026-08-23,,João Pinheiro,Porto,Arouca,2,0,23,4,10,1,12,2,16,8,1,0,0,0,full_time
-P1_20260824_GILVICEN_CASAPIA,2026,2026-08-24,,Anzhony Rodrigues,Gil Vicente,Casa Pia,2,0,8,13,4,2,3,4,11,12,1,1,0,0,full_time
-P1_20260828_RIOAVE_SPLISBON,2026,2026-08-28,,Bruno Costa,Rio Ave,Sp Lisbon,0,4,6,14,0,7,2,3,7,14,1,1,0,0,full_time
-P1_20260829_ALVERCA_SANTACLA,2026,2026-08-29,,Diogo Rosa,Alverca,Santa Clara,1,1,5,15,1,3,10,4,14,9,1,2,0,0,full_time
-P1_20260829_AROUCA_MARITIMO,2026,2026-08-29,,Gustavo Correia,Arouca,Maritimo,2,1,17,12,7,4,2,3,8,9,2,1,0,0,full_time
-P1_20260829_ACADEMIC_PORTO,2026,2026-08-29,,Miguel Nogueira,Academico Viseu,Porto,0,3,9,5,1,4,1,1,13,19,0,0,0,0,full_time
-P1_20260830_NACIONAL_ESTRELA,2026,2026-08-30,,Carlos Macedo,Nacional,Estrela,2,3,10,14,5,4,4,3,12,9,2,1,0,0,full_time
-P1_20260830_CASAPIA_MOREIREN,2026,2026-08-30,,Luís Godinho,Casa Pia,Moreirense,0,1,14,6,2,5,5,1,14,18,1,3,0,0,full_time
-P1_20260830_FAMALICA_GILVICEN,2026,2026-08-30,,David Silva,Famalicao,Gil Vicente,0,0,7,7,1,1,6,3,10,19,2,4,0,0,full_time
-P1_20260831_BENFICA_ESTORIL,2026,2026-08-31,,Hélder Carvalho,Benfica,Estoril,2,1,25,4,8,2,9,0,14,12,0,1,0,0,full_time
-P1_20260831_SPBRAGA_GUIMARAE,2026,2026-08-31,,André Narciso,Sp Braga,Guimaraes,1,0,9,8,4,2,2,2,11,18,2,3,0,0,full_time
-P1_20260904_PORTO_MOREIREN,2026,2026-09-04,,António Nobre,Porto,Moreirense,2,1,23,7,9,2,9,1,11,12,1,2,0,1,full_time
-P1_20260905_ESTRELA_FAMALICA,2026,2026-09-05,,Vitor Ferreira,Estrela,Famalicao,2,2,14,14,4,4,5,5,11,9,3,2,0,0,full_time
-P1_20260905_ALVERCA_SPBRAGA,2026,2026-09-05,,Luís Godinho,Alverca,Sp Braga,1,2,6,16,2,6,2,2,11,15,1,4,0,0,full_time
-P1_20260905_MARITIMO_BENFICA,2026,2026-09-05,,Sérgio Guelho,Maritimo,Benfica,0,3,6,11,1,6,3,5,22,14,2,3,0,0,full_time
-P1_20260905_SPLISBON_NACIONAL,2026,2026-09-05,,João Pinheiro,Sp Lisbon,Nacional,2,0,19,3,8,2,12,0,10,7,2,1,0,0,full_time
-P1_20260906_SANTACLA_RIOAVE,2026,2026-09-06,,Anzhony Rodrigues,Santa Clara,Rio Ave,4,0,16,5,6,3,8,2,12,9,1,1,0,0,full_time
-P1_20260906_GUIMARAE_CASAPIA,2026,2026-09-06,,Gustavo Correia,Guimaraes,Casa Pia,0,0,29,7,8,3,17,4,16,6,2,2,0,0,full_time
-P1_20260906_GILVICEN_ACADEMIC,2026,2026-09-06,,Pedro Ramalho,Gil Vicente,Academico Viseu,0,1,33,6,7,1,7,1,11,13,0,2,0,0,full_time
-P1_20260907_ESTORIL_AROUCA,2026,2026-09-07,,Fábio Veríssimo,Estoril,Arouca,0,0,18,12,8,2,8,2,12,9,4,1,0,0,full_time
-P1_20260909_MOREIREN_BENFICA,2026,2026-09-09,,Fábio Veríssimo,Moreirense,Benfica,0,4,8,21,1,9,3,7,17,10,4,2,0,0,full_time
-P1_20260910_ESTRELA_SPBRAGA,2026,2026-09-10,,Iancu Vasilica,Estrela,Sp Braga,2,1,9,9,5,4,5,9,12,14,2,1,0,0,full_time
-P1_20260912_NACIONAL_ALVERCA,2026,2026-09-12,,Miguel Fonseca,Nacional,Alverca,1,3,13,10,3,7,2,0,7,16,0,3,0,0,full_time
-P1_20260912_CASAPIA_PORTO,2026,2026-09-12,,José Bessa,Casa Pia,Porto,1,4,15,17,5,4,5,10,13,10,4,1,0,0,full_time
-P1_20260912_ACADEMIC_GUIMARAE,2026,2026-09-12,,Carlos Macedo,Academico Viseu,Guimaraes,2,1,11,22,4,7,4,8,14,11,4,3,0,1,full_time
-P1_20260913_AROUCA_SANTACLA,2026,2026-09-13,,Vitor Ferreira,Arouca,Santa Clara,1,2,10,12,4,5,5,2,14,12,3,5,0,1,full_time
-P1_20260913_BENFICA_GILVICEN,2026,2026-09-13,,João Gonçalves,Benfica,Gil Vicente,3,1,17,4,5,2,14,0,11,18,2,3,0,0,full_time
-P1_20260913_FAMALICA_SPLISBON,2026,2026-09-13,,Luís Godinho,Famalicao,Sp Lisbon,1,1,5,16,2,5,4,4,14,11,2,4,1,0,full_time
-P1_20260914_RIOAVE_ESTRELA,2026,2026-09-14,,Gustavo Correia,Rio Ave,Estrela,3,3,11,20,6,6,4,5,16,12,2,3,0,0,full_time
-P1_20260914_MOREIREN_MARITIMO,2026,2026-09-14,,Fabio Melo,Moreirense,Maritimo,3,1,11,9,5,2,3,5,14,16,1,3,0,0,full_time
-P1_20260914_SPBRAGA_ESTORIL,2026,2026-09-14,,David Silva,Sp Braga,Estoril,1,0,20,12,7,1,4,2,9,12,0,4,0,1,full_time
-P1_20260919_GILVICEN_MARITIMO,2026,2026-09-19,,Bruno Costa,Gil Vicente,Maritimo,1,1,19,10,4,3,4,3,9,13,1,1,0,0,full_time
-P1_20260919_NACIONAL_FAMALICA,2026,2026-09-19,,Gustavo Correia,Nacional,Famalicao,0,4,12,12,3,7,7,3,11,10,1,3,1,0,full_time
-P1_20260919_ALVERCA_RIOAVE,2026,2026-09-19,,Luís Carlos Mateus Filipe,Alverca,Rio Ave,1,0,23,6,6,3,8,3,12,8,2,2,0,0,full_time
-P1_20260919_SPLISBON_AROUCA,2026,2026-09-19,,David Silva,Sp Lisbon,Arouca,2,2,10,15,3,5,4,2,9,17,4,5,1,0,full_time
-P1_20260920_ESTRELA_ACADEMIC,2026,2026-09-20,,André Narciso,Estrela,Academico Viseu,0,2,16,8,2,4,5,2,10,11,2,3,0,0,full_time
-P1_20260920_GUIMARAE_MOREIREN,2026,2026-09-20,,Sérgio Guelho,Guimaraes,Moreirense,1,1,16,7,5,3,3,0,10,13,0,0,0,0,full_time
-P1_20260920_ESTORIL_CASAPIA,2026,2026-09-20,,Pedro Ramalho,Estoril,Casa Pia,1,2,14,11,6,3,7,4,7,11,3,2,0,0,full_time
-P1_20260920_SANTACLA_SPBRAGA,2026,2026-09-20,,Fábio Veríssimo,Santa Clara,Sp Braga,0,0,10,8,1,1,5,5,13,13,4,3,0,0,full_time
-P1_20260920_PORTO_BENFICA,2026,2026-09-20,,Miguel Nogueira,Porto,Benfica,3,1,20,12,7,3,3,3,17,12,3,3,0,1,full_time
-P1_20261009_MOREIREN_GILVICEN,2026,2026-10-09,,Miguel Nogueira,Moreirense,Gil Vicente,0,1,12,13,2,3,4,3,12,14,3,4,0,0,full_time
-P1_20261009_SPBRAGA_SPLISBON,2026,2026-10-09,,João Pinheiro,Sp Braga,Sp Lisbon,1,3,15,9,4,3,5,2,11,10,1,1,0,0,full_time
-P1_20261010_MARITIMO_PORTO,2026,2026-10-10,,João Gonçalves,Maritimo,Porto,1,2,7,19,4,9,2,6,15,15,1,2,0,0,full_time
-P1_20261010_ACADEMIC_ESTORIL,2026,2026-10-10,,Claudio Pereira,Academico Viseu,Estoril,2,1,15,15,6,9,2,5,24,9,3,1,0,0,full_time
-P1_20261010_CASAPIA_SANTACLA,2026,2026-10-10,,Iancu Vasilica,Casa Pia,Santa Clara,0,1,5,14,2,2,3,7,17,13,3,5,1,0,full_time
-P1_20261011_RIOAVE_NACIONAL,2026,2026-10-11,,Carlos Macedo,Rio Ave,Nacional,3,2,11,12,7,5,8,8,7,17,2,0,1,0,full_time
-P1_20261011_BENFICA_GUIMARAE,2026,2026-10-11,,Luís Godinho,Benfica,Guimaraes,2,0,23,8,5,0,11,6,9,23,2,5,0,0,full_time
-P1_20261011_AROUCA_ESTRELA,2026,2026-10-11,,Luís Carlos Mateus Filipe,Arouca,Estrela,1,0,7,11,3,2,5,6,10,7,5,2,0,0,full_time
-P1_20261012_FAMALICA_ALVERCA,2026,2026-10-12,,Sérgio Guelho,Famalicao,Alverca,1,4,13,14,2,5,8,3,11,27,3,2,0,0,full_time
-P1_20261019_SPBRAGA_GILVICEN,2026,2026-10-19,,Gustavo Correia,Sp Braga,Gil Vicente,1,2,18,10,6,4,4,1,13,9,3,3,0,0,full_time
-P1_20261023_GUIMARAE_MARITIMO,2026,2026-10-23,,Diogo Rosa,Guimaraes,Maritimo,5,0,16,10,8,2,6,5,15,11,4,3,0,0,full_time
-P1_20261024_ESTRELA_CASAPIA,2026,2026-10-24,,Bruno Costa,Estrela,Casa Pia,0,2,18,10,6,4,7,5,13,13,1,2,0,0,full_time
-P1_20261024_ALVERCA_AROUCA,2026,2026-10-24,,Pedro Ramalho,Alverca,Arouca,0,1,10,17,1,4,3,3,9,14,1,2,2,0,full_time
-P1_20261024_GILVICEN_PORTO,2026,2026-10-24,,Luís Godinho,Gil Vicente,Porto,0,1,10,12,2,4,3,8,17,17,0,1,1,0,full_time
-P1_20261025_ESTORIL_MOREIREN,2026,2026-10-25,,Carlos Macedo,Estoril,Moreirense,1,3,26,13,7,4,6,3,17,13,3,1,0,0,full_time
-P1_20261025_NACIONAL_SPBRAGA,2026,2026-10-25,,José Bessa,Nacional,Sp Braga,1,0,8,20,4,2,4,6,18,12,2,2,0,0,full_time
-P1_20261025_RIOAVE_FAMALICA,2026,2026-10-25,,Hélder Carvalho,Rio Ave,Famalicao,0,4,7,12,2,5,4,2,21,15,3,0,0,0,full_time
-P1_20261025_SPLISBON_ACADEMIC,2026,2026-10-25,,Miguel Nogueira,Sp Lisbon,Academico Viseu,1,2,28,9,4,3,10,0,14,9,2,4,0,0,full_time
-P1_20261026_SANTACLA_BENFICA,2026,2026-10-26,,Claudio Pereira,Santa Clara,Benfica,1,2,13,16,6,3,2,3,17,13,4,5,0,1,full_time
-P1_20261030_CASAPIA_SPLISBON,2026,2026-10-30,,Miguel Fonseca,Casa Pia,Sp Lisbon,0,2,12,23,2,11,3,4,11,15,2,2,0,0,full_time
-P1_20261031_MOREIREN_ESTRELA,2026,2026-10-31,,João Pinheiro,Moreirense,Estrela,2,1,11,11,4,1,3,3,10,15,0,1,0,0,full_time
-P1_20261031_PORTO_ESTORIL,2026,2026-10-31,,Miguel Nogueira,Porto,Estoril,4,0,24,7,11,0,8,0,13,7,1,0,0,0,full_time
-P1_20261101_AROUCA_NACIONAL,2026,2026-11-01,,Luís Godinho,Arouca,Nacional,1,0,12,5,5,1,8,2,6,10,2,2,0,0,full_time
-P1_20261101_ACADEMIC_RIOAVE,2026,2026-11-01,,João Gonçalves,Academico Viseu,Rio Ave,2,1,13,12,5,5,5,6,8,12,1,2,0,1,full_time
-P1_20261101_MARITIMO_SANTACLA,2026,2026-11-01,,Carlos Macedo,Maritimo,Santa Clara,0,2,17,11,6,5,5,2,17,18,3,3,0,0,full_time
-P1_20261101_SPBRAGA_FAMALICA,2026,2026-11-01,,David Silva,Sp Braga,Famalicao,3,0,15,4,4,1,7,1,24,9,5,5,0,1,full_time
-P1_20261102_BENFICA_ALVERCA,2026,2026-11-02,,Bruno Costa,Benfica,Alverca,1,0,13,8,4,4,8,5,11,15,1,3,0,0,full_time
-P1_20261102_GILVICEN_GUIMARAE,2026,2026-11-02,,Hélder Carvalho,Gil Vicente,Guimaraes,0,0,10,11,1,2,2,3,17,21,2,1,0,0,full_time
-P1_20261106_FAMALICA_AROUCA,2026,2026-11-06,,Gustavo Correia,Famalicao,Arouca,1,0,14,7,5,3,9,2,8,15,2,3,0,0,full_time
-P1_20261107_ALVERCA_CASAPIA,2026,2026-11-07,,Sérgio Guelho,Alverca,Casa Pia,1,1,15,11,5,4,9,2,16,13,1,1,0,0,full_time
-P1_20261107_SPLISBON_MOREIREN,2026,2026-11-07,,João Gonçalves,Sp Lisbon,Moreirense,1,0,19,9,5,2,8,4,10,8,3,1,0,0,full_time
-P1_20261108_NACIONAL_ACADEMIC,2026,2026-11-08,,Pedro Ramalho,Nacional,Academico Viseu,1,0,19,11,6,6,6,5,8,9,3,4,0,0,full_time
-P1_20261108_SANTACLA_GILVICEN,2026,2026-11-08,,Diogo Rosa,Santa Clara,Gil Vicente,1,2,9,20,0,4,1,9,13,14,4,2,1,0,full_time
-P1_20261108_GUIMARAE_PORTO,2026,2026-11-08,,David Silva,Guimaraes,Porto,1,2,16,12,6,4,4,5,13,11,2,4,0,0,full_time
-P1_20261108_ESTRELA_BENFICA,2026,2026-11-08,,António Nobre,Estrela,Benfica,2,3,7,15,2,5,1,10,15,12,2,0,0,0,full_time
-P1_20261108_RIOAVE_SPBRAGA,2026,2026-11-08,,Claudio Pereira,Rio Ave,Sp Braga,0,1,4,13,3,2,0,8,12,22,2,1,0,0,full_time
-P1_20261127_MARITIMO_NACIONAL,2026,2026-11-27,,Miguel Fonseca,Maritimo,Nacional,1,2,14,8,4,4,9,1,18,11,5,5,1,0,full_time
-P1_20261128_AROUCA_RIOAVE,2026,2026-11-28,,Diogo Rosa,Arouca,Rio Ave,0,0,14,11,3,3,5,4,11,13,3,4,0,0,full_time
-P1_20261128_MOREIREN_SANTACLA,2026,2026-11-28,,Luís Carlos Mateus Filipe,Moreirense,Santa Clara,0,2,16,10,3,3,5,6,9,26,3,3,0,0,full_time
-P1_20261128_ACADEMIC_ALVERCA,2026,2026-11-28,,Vitor Ferreira,Academico Viseu,Alverca,1,2,21,16,5,4,11,3,11,14,2,2,0,0,full_time
-P1_20261128_GUIMARAE_ESTRELA,2026,2026-11-28,,Inácio Pereira,Guimaraes,Estrela,1,1,17,6,6,2,8,3,16,15,6,5,0,1,full_time
-P1_20261129_GILVICEN_ESTORIL,2026,2026-11-29,,Anzhony Rodrigues,Gil Vicente,Estoril,4,1,14,11,7,4,3,6,15,13,3,1,0,0,full_time
-P1_20261129_PORTO_SPLISBON,2026,2026-11-29,,João Pinheiro,Porto,Sp Lisbon,2,0,16,8,7,3,2,4,16,12,2,1,0,0,full_time
-P1_20261130_BENFICA_FAMALICA,2026,2026-11-30,,Miguel Nogueira,Benfica,Famalicao,4,0,24,6,8,1,9,3,9,12,0,2,0,0,full_time
-P1_20261130_CASAPIA_SPBRAGA,2026,2026-11-30,,António Nobre,Casa Pia,Sp Braga,1,1,10,22,4,4,2,12,9,14,3,2,1,1,full_time
+match_id,season,date,round,referee,home_team,away_team,home_score,away_score,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_corners,away_corners,home_fouls,away_fouls,home_yellow,away_yellow,home_red,away_red,home_offsides,away_offsides,status
+P1_20260807_ESTORIL_FAMALICA,2026,2026-08-07,,Rodrigo da Fonseca Silva,Estoril,Famalicao,1,1,14,6,3,3,7,6,12,13,1,2,0,0,3,1,full_time
+P1_20260808_MARITIMO_CASAPIA,2026,2026-08-08,,Sérgio Guelho,Maritimo,Casa Pia,1,0,16,9,4,4,2,6,17,13,2,2,0,0,0,1,full_time
+P1_20260808_GUIMARAE_AROUCA,2026,2026-08-08,,Miguel Nogueira,Guimaraes,Arouca,0,1,24,4,3,2,5,2,9,7,2,5,0,1,1,3,full_time
+P1_20260808_ESTRELA_SPLISBON,2026,2026-08-08,,João Gonçalves,Estrela,Sp Lisbon,2,2,9,15,4,8,5,4,13,14,2,2,0,0,1,2,full_time
+P1_20260809_PORTO_ALVERCA,2026,2026-08-09,,Luís Godinho,Porto,Alverca,2,0,10,15,4,5,7,9,13,10,0,4,0,0,0,0,full_time
+P1_20260809_BENFICA_ACADEMIC,2026,2026-08-09,,David Silva,Benfica,Academico Viseu,2,2,28,8,11,4,10,2,14,13,2,4,0,0,1,2,full_time
+P1_20260809_GILVICEN_RIOAVE,2026,2026-08-09,,Gustavo Correia,Gil Vicente,Rio Ave,1,0,13,6,5,2,5,2,14,9,1,3,0,1,2,0,full_time
+P1_20260809_MOREIREN_SPBRAGA,2026,2026-08-09,,José Bessa,Moreirense,Sp Braga,2,2,7,13,3,4,4,2,15,20,4,2,0,0,0,3,full_time
+P1_20260810_SANTACLA_NACIONAL,2026,2026-08-10,,Hélder Carvalho,Santa Clara,Nacional,2,2,19,10,7,4,4,4,15,14,2,2,0,0,0,1,full_time
+P1_20260814_SPLISBON_GUIMARAE,2026,2026-08-14,,David Silva,Sp Lisbon,Guimaraes,3,2,5,12,3,3,5,1,12,21,4,4,0,0,2,0,full_time
+P1_20260815_ALVERCA_ESTRELA,2026,2026-08-15,,José Bessa,Alverca,Estrela,2,2,14,10,4,7,2,0,10,12,2,4,1,0,2,1,full_time
+P1_20260815_ACADEMIC_SANTACLA,2026,2026-08-15,,João Gonçalves,Academico Viseu,Santa Clara,0,1,10,8,1,2,4,2,11,16,1,3,0,0,1,1,full_time
+P1_20260815_RIOAVE_PORTO,2026,2026-08-15,,Miguel Fonseca,Rio Ave,Porto,0,2,13,14,1,6,6,6,1,10,0,0,0,0,1,3,full_time
+P1_20260816_NACIONAL_ESTORIL,2026,2026-08-16,,Bruno Costa,Nacional,Estoril,2,0,20,9,3,5,7,4,13,13,2,4,0,1,1,0,full_time
+P1_20260816_AROUCA_MOREIREN,2026,2026-08-16,,André Narciso,Arouca,Moreirense,4,0,14,5,6,1,5,3,10,9,3,4,0,0,1,0,full_time
+P1_20260816_FAMALICA_MARITIMO,2026,2026-08-16,,Miguel Nogueira,Famalicao,Maritimo,1,2,14,9,4,4,5,1,11,16,1,2,0,0,2,1,full_time
+P1_20260817_CASAPIA_BENFICA,2026,2026-08-17,,João Pinheiro,Casa Pia,Benfica,0,7,3,20,0,8,1,3,11,13,3,0,1,0,1,4,full_time
+P1_20260822_MARITIMO_ACADEMIC,2026,2026-08-22,,Luís Carlos Mateus Filipe,Maritimo,Academico Viseu,2,2,11,13,4,7,4,5,15,16,2,6,0,0,0,1,full_time
+P1_20260822_ESTORIL_RIOAVE,2026,2026-08-22,,Carlos Macedo,Estoril,Rio Ave,0,2,18,3,6,3,6,3,11,14,1,1,0,0,0,2,full_time
+P1_20260822_SPLISBON_ALVERCA,2026,2026-08-22,,Fábio Veríssimo,Sp Lisbon,Alverca,3,1,15,10,7,3,3,4,13,17,1,3,0,0,2,0,full_time
+P1_20260823_GUIMARAE_NACIONAL,2026,2026-08-23,,Pedro Ramalho,Guimaraes,Nacional,1,0,23,7,5,0,4,3,18,8,2,1,0,0,2,1,full_time
+P1_20260823_SANTACLA_FAMALICA,2026,2026-08-23,,Iancu Vasilica,Santa Clara,Famalicao,1,0,12,9,2,3,1,9,16,16,1,3,0,0,2,1,full_time
+P1_20260823_PORTO_AROUCA,2026,2026-08-23,,João Pinheiro,Porto,Arouca,2,0,23,4,10,1,12,2,16,8,1,0,0,0,5,1,full_time
+P1_20260824_GILVICEN_CASAPIA,2026,2026-08-24,,Anzhony Rodrigues,Gil Vicente,Casa Pia,2,0,8,13,4,2,3,4,11,12,1,1,0,0,1,1,full_time
+P1_20260828_RIOAVE_SPLISBON,2026,2026-08-28,,Bruno Costa,Rio Ave,Sp Lisbon,0,4,6,14,0,7,2,3,7,14,1,1,0,0,1,0,full_time
+P1_20260829_ALVERCA_SANTACLA,2026,2026-08-29,,Diogo Rosa,Alverca,Santa Clara,1,1,5,15,1,3,10,4,14,9,1,2,0,0,3,0,full_time
+P1_20260829_AROUCA_MARITIMO,2026,2026-08-29,,Gustavo Correia,Arouca,Maritimo,2,1,17,12,7,4,2,3,8,9,2,1,0,0,0,0,full_time
+P1_20260829_ACADEMIC_PORTO,2026,2026-08-29,,Miguel Nogueira,Academico Viseu,Porto,0,3,9,5,1,4,1,1,13,19,0,0,0,0,0,2,full_time
+P1_20260830_NACIONAL_ESTRELA,2026,2026-08-30,,Carlos Macedo,Nacional,Estrela,2,3,10,14,5,4,4,3,12,9,2,1,0,0,1,1,full_time
+P1_20260830_CASAPIA_MOREIREN,2026,2026-08-30,,Luís Godinho,Casa Pia,Moreirense,0,1,14,6,2,5,5,1,14,18,1,3,0,0,3,0,full_time
+P1_20260830_FAMALICA_GILVICEN,2026,2026-08-30,,David Silva,Famalicao,Gil Vicente,0,0,7,7,1,1,6,3,10,19,2,4,0,0,0,1,full_time
+P1_20260831_BENFICA_ESTORIL,2026,2026-08-31,,Hélder Carvalho,Benfica,Estoril,2,1,25,4,8,2,9,0,14,12,0,1,0,0,2,0,full_time
+P1_20260831_SPBRAGA_GUIMARAE,2026,2026-08-31,,André Narciso,Sp Braga,Guimaraes,1,0,9,8,4,2,2,2,11,18,2,3,0,0,5,1,full_time
+P1_20260904_PORTO_MOREIREN,2026,2026-09-04,,António Nobre,Porto,Moreirense,2,1,23,7,9,2,9,1,11,12,1,2,0,1,4,1,full_time
+P1_20260905_ESTRELA_FAMALICA,2026,2026-09-05,,Vitor Ferreira,Estrela,Famalicao,2,2,14,14,4,4,5,5,11,9,3,2,0,0,0,0,full_time
+P1_20260905_ALVERCA_SPBRAGA,2026,2026-09-05,,Luís Godinho,Alverca,Sp Braga,1,2,6,16,2,6,2,2,11,15,1,4,0,0,2,3,full_time
+P1_20260905_MARITIMO_BENFICA,2026,2026-09-05,,Sérgio Guelho,Maritimo,Benfica,0,3,6,11,1,6,3,5,22,14,2,3,0,0,1,2,full_time
+P1_20260905_SPLISBON_NACIONAL,2026,2026-09-05,,João Pinheiro,Sp Lisbon,Nacional,2,0,19,3,8,2,12,0,10,7,2,1,0,0,1,2,full_time
+P1_20260906_SANTACLA_RIOAVE,2026,2026-09-06,,Anzhony Rodrigues,Santa Clara,Rio Ave,4,0,16,5,6,3,8,2,12,9,1,1,0,0,0,0,full_time
+P1_20260906_GUIMARAE_CASAPIA,2026,2026-09-06,,Gustavo Correia,Guimaraes,Casa Pia,0,0,29,7,8,3,17,4,16,6,2,2,0,0,2,0,full_time
+P1_20260906_GILVICEN_ACADEMIC,2026,2026-09-06,,Pedro Ramalho,Gil Vicente,Academico Viseu,0,1,33,6,7,1,7,1,11,13,0,2,0,0,2,1,full_time
+P1_20260907_ESTORIL_AROUCA,2026,2026-09-07,,Fábio Veríssimo,Estoril,Arouca,0,0,18,12,8,2,8,2,12,9,4,1,0,0,0,2,full_time
+P1_20260909_MOREIREN_BENFICA,2026,2026-09-09,,Fábio Veríssimo,Moreirense,Benfica,0,4,8,21,1,9,3,7,17,10,4,2,0,0,0,3,full_time
+P1_20260910_ESTRELA_SPBRAGA,2026,2026-09-10,,Iancu Vasilica,Estrela,Sp Braga,2,1,9,9,5,4,5,9,12,14,2,1,0,0,0,1,full_time
+P1_20260912_NACIONAL_ALVERCA,2026,2026-09-12,,Miguel Fonseca,Nacional,Alverca,1,3,13,10,3,7,2,0,7,16,0,3,0,0,0,1,full_time
+P1_20260912_CASAPIA_PORTO,2026,2026-09-12,,José Bessa,Casa Pia,Porto,1,4,15,17,5,4,5,10,13,10,4,1,0,0,0,1,full_time
+P1_20260912_ACADEMIC_GUIMARAE,2026,2026-09-12,,Carlos Macedo,Academico Viseu,Guimaraes,2,1,11,22,4,7,4,8,14,11,4,3,0,1,3,1,full_time
+P1_20260913_AROUCA_SANTACLA,2026,2026-09-13,,Vitor Ferreira,Arouca,Santa Clara,1,2,10,12,4,5,5,2,14,12,3,5,0,1,2,2,full_time
+P1_20260913_BENFICA_GILVICEN,2026,2026-09-13,,João Gonçalves,Benfica,Gil Vicente,3,1,17,4,5,2,14,0,11,18,2,3,0,0,0,0,full_time
+P1_20260913_FAMALICA_SPLISBON,2026,2026-09-13,,Luís Godinho,Famalicao,Sp Lisbon,1,1,5,16,2,5,4,4,14,11,2,4,1,0,0,1,full_time
+P1_20260914_RIOAVE_ESTRELA,2026,2026-09-14,,Gustavo Correia,Rio Ave,Estrela,3,3,11,20,6,6,4,5,16,12,2,3,0,0,0,2,full_time
+P1_20260914_MOREIREN_MARITIMO,2026,2026-09-14,,Fabio Melo,Moreirense,Maritimo,3,1,11,9,5,2,3,5,14,16,1,3,0,0,0,0,full_time
+P1_20260914_SPBRAGA_ESTORIL,2026,2026-09-14,,David Silva,Sp Braga,Estoril,1,0,20,12,7,1,4,2,9,12,0,4,0,1,3,0,full_time
+P1_20260919_GILVICEN_MARITIMO,2026,2026-09-19,,Bruno Costa,Gil Vicente,Maritimo,1,1,19,10,4,3,4,3,9,13,1,1,0,0,3,0,full_time
+P1_20260919_NACIONAL_FAMALICA,2026,2026-09-19,,Gustavo Correia,Nacional,Famalicao,0,4,12,12,3,7,7,3,11,10,1,3,1,0,0,1,full_time
+P1_20260919_ALVERCA_RIOAVE,2026,2026-09-19,,Luís Carlos Mateus Filipe,Alverca,Rio Ave,1,0,23,6,6,3,8,3,12,8,2,2,0,0,2,1,full_time
+P1_20260919_SPLISBON_AROUCA,2026,2026-09-19,,David Silva,Sp Lisbon,Arouca,2,2,10,15,3,5,4,2,9,17,4,5,1,0,2,0,full_time
+P1_20260920_ESTRELA_ACADEMIC,2026,2026-09-20,,André Narciso,Estrela,Academico Viseu,0,2,16,8,2,4,5,2,10,11,2,3,0,0,0,0,full_time
+P1_20260920_GUIMARAE_MOREIREN,2026,2026-09-20,,Sérgio Guelho,Guimaraes,Moreirense,1,1,16,7,5,3,3,0,10,13,0,0,0,0,1,0,full_time
+P1_20260920_ESTORIL_CASAPIA,2026,2026-09-20,,Pedro Ramalho,Estoril,Casa Pia,1,2,14,11,6,3,7,4,7,11,3,2,0,0,0,3,full_time
+P1_20260920_SANTACLA_SPBRAGA,2026,2026-09-20,,Fábio Veríssimo,Santa Clara,Sp Braga,0,0,10,8,1,1,5,5,13,13,4,3,0,0,2,2,full_time
+P1_20260920_PORTO_BENFICA,2026,2026-09-20,,Miguel Nogueira,Porto,Benfica,3,1,20,12,7,3,3,3,17,12,3,3,0,1,2,0,full_time
+P1_20261009_MOREIREN_GILVICEN,2026,2026-10-09,,Miguel Nogueira,Moreirense,Gil Vicente,0,1,12,13,2,3,4,3,12,14,3,4,0,0,0,2,full_time
+P1_20261009_SPBRAGA_SPLISBON,2026,2026-10-09,,João Pinheiro,Sp Braga,Sp Lisbon,1,3,15,9,4,3,5,2,11,10,1,1,0,0,0,2,full_time
+P1_20261010_MARITIMO_PORTO,2026,2026-10-10,,João Gonçalves,Maritimo,Porto,1,2,7,19,4,9,2,6,15,15,1,2,0,0,0,2,full_time
+P1_20261010_ACADEMIC_ESTORIL,2026,2026-10-10,,Claudio Pereira,Academico Viseu,Estoril,2,1,15,15,6,9,2,5,24,9,3,1,0,0,1,1,full_time
+P1_20261010_CASAPIA_SANTACLA,2026,2026-10-10,,Iancu Vasilica,Casa Pia,Santa Clara,0,1,5,14,2,2,3,7,17,13,3,5,1,0,2,2,full_time
+P1_20261011_RIOAVE_NACIONAL,2026,2026-10-11,,Carlos Macedo,Rio Ave,Nacional,3,2,11,12,7,5,8,8,7,17,2,0,1,0,0,3,full_time
+P1_20261011_BENFICA_GUIMARAE,2026,2026-10-11,,Luís Godinho,Benfica,Guimaraes,2,0,23,8,5,0,11,6,9,23,2,5,0,0,1,2,full_time
+P1_20261011_AROUCA_ESTRELA,2026,2026-10-11,,Luís Carlos Mateus Filipe,Arouca,Estrela,1,0,7,11,3,2,5,6,10,7,5,2,0,0,2,3,full_time
+P1_20261012_FAMALICA_ALVERCA,2026,2026-10-12,,Sérgio Guelho,Famalicao,Alverca,1,4,13,14,2,5,8,3,11,27,3,2,0,0,2,0,full_time
+P1_20261019_SPBRAGA_GILVICEN,2026,2026-10-19,,Gustavo Correia,Sp Braga,Gil Vicente,1,2,18,10,6,4,4,1,13,9,3,3,0,0,2,1,full_time
+P1_20261023_GUIMARAE_MARITIMO,2026,2026-10-23,,Diogo Rosa,Guimaraes,Maritimo,5,0,16,10,8,2,6,5,15,11,4,3,0,0,1,6,full_time
+P1_20261024_ESTRELA_CASAPIA,2026,2026-10-24,,Bruno Costa,Estrela,Casa Pia,0,2,18,10,6,4,7,5,13,13,1,2,0,0,0,0,full_time
+P1_20261024_ALVERCA_AROUCA,2026,2026-10-24,,Pedro Ramalho,Alverca,Arouca,0,1,10,17,1,4,3,3,9,14,1,2,2,0,1,0,full_time
+P1_20261024_GILVICEN_PORTO,2026,2026-10-24,,Luís Godinho,Gil Vicente,Porto,0,1,10,12,2,4,3,8,17,17,0,1,1,0,2,2,full_time
+P1_20261025_ESTORIL_MOREIREN,2026,2026-10-25,,Carlos Macedo,Estoril,Moreirense,1,3,26,13,7,4,6,3,17,13,3,1,0,0,0,2,full_time
+P1_20261025_NACIONAL_SPBRAGA,2026,2026-10-25,,José Bessa,Nacional,Sp Braga,1,0,8,20,4,2,4,6,18,12,2,2,0,0,2,3,full_time
+P1_20261025_RIOAVE_FAMALICA,2026,2026-10-25,,Hélder Carvalho,Rio Ave,Famalicao,0,4,7,12,2,5,4,2,21,15,3,0,0,0,0,0,full_time
+P1_20261025_SPLISBON_ACADEMIC,2026,2026-10-25,,Miguel Nogueira,Sp Lisbon,Academico Viseu,1,2,28,9,4,3,10,0,14,9,2,4,0,0,2,2,full_time
+P1_20261026_SANTACLA_BENFICA,2026,2026-10-26,,Claudio Pereira,Santa Clara,Benfica,1,2,13,16,6,3,2,3,17,13,4,5,0,1,0,3,full_time
+P1_20261030_CASAPIA_SPLISBON,2026,2026-10-30,,Miguel Fonseca,Casa Pia,Sp Lisbon,0,2,12,23,2,11,3,4,11,15,2,2,0,0,0,2,full_time
+P1_20261031_MOREIREN_ESTRELA,2026,2026-10-31,,João Pinheiro,Moreirense,Estrela,2,1,11,11,4,1,3,3,10,15,0,1,0,0,4,3,full_time
+P1_20261031_PORTO_ESTORIL,2026,2026-10-31,,Miguel Nogueira,Porto,Estoril,4,0,24,7,11,0,8,0,13,7,1,0,0,0,2,1,full_time
+P1_20261101_AROUCA_NACIONAL,2026,2026-11-01,,Luís Godinho,Arouca,Nacional,1,0,12,5,5,1,8,2,6,10,2,2,0,0,0,1,full_time
+P1_20261101_ACADEMIC_RIOAVE,2026,2026-11-01,,João Gonçalves,Academico Viseu,Rio Ave,2,1,13,12,5,5,5,6,8,12,1,2,0,1,1,3,full_time
+P1_20261101_MARITIMO_SANTACLA,2026,2026-11-01,,Carlos Macedo,Maritimo,Santa Clara,0,2,17,11,6,5,5,2,17,18,3,3,0,0,0,4,full_time
+P1_20261101_SPBRAGA_FAMALICA,2026,2026-11-01,,David Silva,Sp Braga,Famalicao,3,0,15,4,4,1,7,1,24,9,5,5,0,1,1,1,full_time
+P1_20261102_BENFICA_ALVERCA,2026,2026-11-02,,Bruno Costa,Benfica,Alverca,1,0,13,8,4,4,8,5,11,15,1,3,0,0,3,2,full_time
+P1_20261102_GILVICEN_GUIMARAE,2026,2026-11-02,,Hélder Carvalho,Gil Vicente,Guimaraes,0,0,10,11,1,2,2,3,17,21,2,1,0,0,2,0,full_time
+P1_20261106_FAMALICA_AROUCA,2026,2026-11-06,,Gustavo Correia,Famalicao,Arouca,1,0,14,7,5,3,9,2,8,15,2,3,0,0,3,1,full_time
+P1_20261107_ALVERCA_CASAPIA,2026,2026-11-07,,Sérgio Guelho,Alverca,Casa Pia,1,1,15,11,5,4,9,2,16,13,1,1,0,0,1,0,full_time
+P1_20261107_SPLISBON_MOREIREN,2026,2026-11-07,,João Gonçalves,Sp Lisbon,Moreirense,1,0,19,9,5,2,8,4,10,8,3,1,0,0,2,3,full_time
+P1_20261108_NACIONAL_ACADEMIC,2026,2026-11-08,,Pedro Ramalho,Nacional,Academico Viseu,1,0,19,11,6,6,6,5,8,9,3,4,0,0,1,3,full_time
+P1_20261108_SANTACLA_GILVICEN,2026,2026-11-08,,Diogo Rosa,Santa Clara,Gil Vicente,1,2,9,20,0,4,1,9,13,14,4,2,1,0,0,2,full_time
+P1_20261108_GUIMARAE_PORTO,2026,2026-11-08,,David Silva,Guimaraes,Porto,1,2,16,12,6,4,4,5,13,11,2,4,0,0,3,7,full_time
+P1_20261108_ESTRELA_BENFICA,2026,2026-11-08,,António Nobre,Estrela,Benfica,2,3,7,15,2,5,1,10,15,12,2,0,0,0,0,2,full_time
+P1_20261108_RIOAVE_SPBRAGA,2026,2026-11-08,,Claudio Pereira,Rio Ave,Sp Braga,0,1,4,13,3,2,0,8,12,22,2,1,0,0,2,3,full_time
+P1_20261127_MARITIMO_NACIONAL,2026,2026-11-27,,Miguel Fonseca,Maritimo,Nacional,1,2,14,8,4,4,9,1,18,11,5,5,1,0,1,0,full_time
+P1_20261128_AROUCA_RIOAVE,2026,2026-11-28,,Diogo Rosa,Arouca,Rio Ave,0,0,14,11,3,3,5,4,11,13,3,4,0,0,3,0,full_time
+P1_20261128_MOREIREN_SANTACLA,2026,2026-11-28,,Luís Carlos Mateus Filipe,Moreirense,Santa Clara,0,2,16,10,3,3,5,6,9,26,3,3,0,0,1,4,full_time
+P1_20261128_ACADEMIC_ALVERCA,2026,2026-11-28,,Vitor Ferreira,Academico Viseu,Alverca,1,2,21,16,5,4,11,3,11,14,2,2,0,0,2,1,full_time
+P1_20261128_GUIMARAE_ESTRELA,2026,2026-11-28,,Inácio Pereira,Guimaraes,Estrela,1,1,17,6,6,2,8,3,16,15,6,5,0,1,4,2,full_time
+P1_20261129_GILVICEN_ESTORIL,2026,2026-11-29,,Anzhony Rodrigues,Gil Vicente,Estoril,4,1,14,11,7,4,3,6,15,13,3,1,0,0,1,1,full_time
+P1_20261129_PORTO_SPLISBON,2026,2026-11-29,,João Pinheiro,Porto,Sp Lisbon,2,0,16,8,7,3,2,4,16,12,2,1,0,0,5,0,full_time
+P1_20261130_BENFICA_FAMALICA,2026,2026-11-30,,Miguel Nogueira,Benfica,Famalicao,4,0,24,6,8,1,9,3,9,12,0,2,0,0,3,0,full_time
+P1_20261130_CASAPIA_SPBRAGA,2026,2026-11-30,,António Nobre,Casa Pia,Sp Braga,1,1,10,22,4,4,2,12,9,14,3,2,1,1,1,0,full_time
