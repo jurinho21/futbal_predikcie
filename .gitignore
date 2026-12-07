@@ -24,6 +24,9 @@ Thumbs.db
 # Vygenerovaná statická stránka (python -m web.build)
 public/
 
+# Dočasné zostavenia a pokusy: všetko sem, nie do nových priečinkov
+_build/
+
 # Lokálne zálohy z upratovania (necommitovať)
 _zalohy/
 data/_legacy/

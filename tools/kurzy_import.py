@@ -220,8 +220,8 @@ def write_book(project: Path, code: str, data: dict, note: str | None = None,
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     messages = []
     if path.exists():
-        backup = project / "_zalohy" / f"{path.stem}_{datetime.now():%Y-%m-%d_%H%M%S}.json"
-        backup.parent.mkdir(exist_ok=True)
+        backup = project / "_zalohy" / "kurzy_historia" / f"{path.stem}_{datetime.now():%Y-%m-%d_%H%M%S}.json"
+        backup.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(path, backup)
         messages.append(f"záloha: {backup.relative_to(project)}")
     matches = merge_matches(old, data["matches"], now or datetime.now())

@@ -1,0 +1,43 @@
+# Tipovací model: štatistické trhy
+
+Fauly, strely na bránu, rohy a žlté karty v 10 ligách. Kurzy Tipsport a Fortuna (Niké len ručne).
+Príkazy sa spúšťajú v koreni projektu.
+
+## Týždenný postup
+
+| Kedy | Čo | Ako |
+|---|---|---|
+| po a ut 20:00 | stiahnutie odohraných zápasov (samo) | úloha Windows „Futbal - stiahnutie dat“ → `stiahni_data.bat`, záznam `_zalohy/stiahni_data.log` |
+| pred kurzami | **najprv doplniť chýbajúcich rozhodcov** z flashscore.com | `data/rozhodcovia.json`, celé meno ako v `data/<liga>_*/matches.csv` |
+| potom | kurzy | požiadať Claude (kurzy Tipsport / Fortuna); zápis cez `python tools/kurzy_import.py vstup.txt --write` |
+| po kurzoch | stránka a zápis tipov | `zostav_stranku.bat` (`python -m web.build`) |
+| v deň zápasu | záverečné kurzy (čím bližšie k výkopu) | znova kurzy a `zostav_stranku.bat` |
+| po zápasoch | vyhodnotenie | `vyhodnot.bat` (`python -m tools.vyhodnot`) |
+| po vyhodnotení | žlté karty zo zápasov s červenou | `python -m tools.over_zk` (pravidlá v `PRAVIDLA_KARIET.md`) |
+
+`aktualizuj.bat` stiahne dáta, vyhodnotí, zapíše tipy a otvorí stránku naraz.
+
+Pozor: `python -m web.build` zapisuje do `tips.csv` (vyhodnotenie, nové tipy, záverečné kurzy).
+Upozornenie o nenájdenom rozhodcovi pri zostavení oprav skôr, než sa spoľahneš na tipy na fauly a karty.
+
+Mobilná stránka: `public/index.html` sa pred publikovaním upraví skriptom `mobil/priprav_mobil.py`
+(je v súboroch projektu na claude.ai, nie v tomto repozitári).
+
+## Pravidlá počas zmrazenia
+
+Kým nie je vyhodnotených 200 odporúčaných tipov, nemeniť hranice, `BET_POLICY` ani výber tipov (`config.py`).
+Výnimky zapisovať do `data/vynimky_zmrazenia.json`. Zmena v `model/core.py` alebo `model/eb.py` mení verziu modelu.
+
+## Po zmene kódu
+
+    python -m pytest
+    python -m tools.health --current
+
+Potom commit a push. Zálohy kódu netreba, slúži na to git.
+
+## Kde čo je
+
+- `model/` výpočet, `web/` stránka a automatický zápis tipov, `scrapers/` dáta líg, `tools/` pomocné príkazy
+- `app.py`, `ui/`, `nikeliga_app.py` Streamlit aplikácia (`streamlit run app.py`)
+- `_build/` dočasné zostavenia (negituje sa)
+- `_zalohy/kurzy_historia/` predošlé súbory kurzov, `_zalohy/archiv/` staré zálohy
