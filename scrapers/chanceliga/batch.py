@@ -61,6 +61,8 @@ def discover_from_listing() -> list[dict]:
     seen_ids: set[int] = set()
 
     for a in soup.select("a[href*='/zapas/']"):
+        if a.find_parent(class_="boxes-stats__container"):   # rekordy: odkazy na zápasy spred rokov
+            continue
         href = a["href"]
         m = re.search(r"/zapas/(\d+)", href)
         if not m:

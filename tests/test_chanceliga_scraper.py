@@ -340,3 +340,11 @@ def test_export_csv_skips_matches_from_other_season(tmp_path):
     assert export_csv(d) == 1
     rows = list(csv.DictReader(open(d / "matches.csv", encoding="utf-8")))
     assert [r["match_id"] for r in rows] == ["8327"] and rows[0]["season"] == "2026"
+
+
+def test_listing_ignores_record_boxes(monkeypatch):
+    from scrapers.chanceliga import batch
+    html = """<ul class="scoreboard-content"><li><a href="/zapas/8453-aaa-bbb">2 : 1</a></li></ul>
+    <div class="boxes-stats__container"><a href="/zapas/555-sks-uhh">rekord</a></div>"""
+    monkeypatch.setattr(batch, "fetch_html", lambda url: html)
+    assert [m["id"] for m in batch.discover_from_listing()] == [8453]
