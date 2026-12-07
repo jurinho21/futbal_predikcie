@@ -30,6 +30,7 @@ from common.seasons import CURRENT_SEASON, DATA_ROOT, PROJECT_ROOT
 from leagues import LEAGUES, League, from_dir
 from model.core import load_data, load_history, predict_match
 from model.eb import is_derby
+from model.extra import predict_extra
 from common.seasons import code_from_dir
 from model.version import rules_version
 from model.tips import TIPS_CSV_NAME, closing_value, settle_tips, tips_summary, void_stale, parse_other_odds
@@ -46,6 +47,7 @@ ODDS_FILES = [DATA_ROOT / "kurzy_tipsport.json", DATA_ROOT / "kurzy_fortuna.json
 ODDS_FILE = ODDS_FILES[0]
 ODDS_MAX_AGE = timedelta(days=4)                # staršie kurzy sa na stránku nedávajú
 N_LINES = 9            # koľko línií okolo očakávanej hodnoty sa uloží (apka ukazuje 5)
+PAGE_MARKET_LABELS = {**config.MARKET_LABELS, **config.EXTRA_MARKET_LABELS}
 _WEEKDAYS = ["po", "ut", "st", "št", "pi", "so", "ne"]
 
 
@@ -278,6 +280,7 @@ def build_league(lg: League, season: str, days: int, book: dict | None = None) -
         when, sort_key = _when(m["date"])
         try:
             pred = predict_match(df, m["home"], m["away"], m["referee"] or None, history=history)
+            pred.update(predict_extra(df, m["home"], m["away"], m["referee"] or None, history=history))
         except Exception as exc:          # nový tím bez histórie a pod. — zápas preskoč, ale ukáž prečo
             logger.warning("%s: %s — %s: %s", lg.name, m["home"], m["away"], exc)
             info["errors"].append(f"{m['home']} — {m['away']}: {type(exc).__name__}: {exc}")
@@ -295,12 +298,15 @@ def build_league(lg: League, season: str, days: int, book: dict | None = None) -
             "derby": is_derby(m["home"], m["away"]),
             "when": when, "sort": sort_key,
             "markets": {mk: compact_market(mk, pred[mk], entry.get("markets", {}).get(mk))
-                        for mk in config.MARKET_LABELS if mk in pred},
+                        for mk in PAGE_MARKET_LABELS if mk in pred},
         })
         if entry:   # druhý pohľad pre "najlepšie tipy": len táto sezóna
-            alt = pred if history is None else predict_match(df, m["home"], m["away"], m["referee"] or None, history=None)
+            alt = pred
+            if history is not None:
+                alt = predict_match(df, m["home"], m["away"], m["referee"] or None, history=None)
+                alt.update(predict_extra(df, m["home"], m["away"], m["referee"] or None))
             info["matches"][-1]["alt"] = {mk: compact_market(mk, alt[mk], entry.get("markets", {}).get(mk))
-                                          for mk in config.MARKET_LABELS if mk in alt}
+                                          for mk in PAGE_MARKET_LABELS if mk in alt}
     info["matches"].sort(key=lambda x: x["sort"])
     return info
 
@@ -626,7 +632,7 @@ def build_payload(season: str = CURRENT_SEASON, days: int = 7, leagues: list[Lea
         "generated": datetime.now().strftime("%d.%m.%Y %H:%M"),
         "season": season,
         "days": days,
-        "marketLabels": config.MARKET_LABELS,
+        "marketLabels": PAGE_MARKET_LABELS,
         "teamStatLabels": config.TEAM_STAT_LABELS,
         "x12Labels": config.X1X2_LABELS,
         "policy": policy_for_js(),

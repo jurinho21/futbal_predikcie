@@ -23,6 +23,12 @@ Upozornenie o nenájdenom rozhodcovi pri zostavení oprav skôr, než sa spoľah
 Mobilná stránka: `public/index.html` sa pred publikovaním upraví skriptom `mobil/priprav_mobil.py`
 (je v súboroch projektu na claude.ai, nie v tomto repozitári).
 
+## Doplnkové trhy
+
+Strely spolu a ofsajdy (`model/extra.py`, od 7. 12. 2026): tipy idú vždy len medzi sledované, v Streamlit appke nie sú.
+Ofsajdy má Niké liga, Chance liga, Eredivisie, Ligue 1 a Pro League; football-data.co.uk ich neuvádza.
+V `kurzy_import.py` majú bloky kód `r` (strely) a `o` (ofsajdy).
+
 ## Pravidlá počas zmrazenia
 
 Kým nie je vyhodnotených 200 odporúčaných tipov, nemeniť hranice, `BET_POLICY` ani výber tipov (`config.py`).

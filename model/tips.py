@@ -33,6 +33,8 @@ MARKET_STAT_KEY = {
     "shots_on_target": "shots_on_target",
     "corners": "corners",
     "yellow_cards": "yellow_cards",
+    "shots": "shots",
+    "offsides": "offsides",
 }
 
 # market → (home_key, away_key) pre flat JSON formát (Ligue 1)
@@ -41,6 +43,8 @@ FLAT_MARKET_STAT_KEY = {
     "shots_on_target": ("home_shots_on_target",  "away_shots_on_target"),
     "corners":         ("home_corners",           "away_corners"),
     "yellow_cards":    ("home_yellow",            "away_yellow"),
+    "shots":           ("home_shots",             "away_shots"),
+    "offsides":        ("home_offsides",          "away_offsides"),
 }
 
 # market → kľúč v d["home"] / d["away"] nested objekte (Pro League, Eredivisie)
@@ -49,6 +53,8 @@ NESTED_MARKET_STAT_KEY = {
     "shots_on_target": "shots_on_target",
     "corners":         "corners",
     "yellow_cards":    "yellow_cards",
+    "shots":           "shots",
+    "offsides":        "offsides",
 }
 
 TIP_FIELDS = [
@@ -398,6 +404,9 @@ def _read_stat_values(d: dict, market: str) -> tuple[Optional[float], Optional[f
             return None, None
         hv = _read_nested_stat(home_stats, stat_key)
         av = _read_nested_stat(away_stats, stat_key)
+        if market == "offsides":    # zdroj nulu vynecháva; platí len pre zápas, ktorý má ostatné štatistiky
+            hv = 0.0 if hv is None and "shots" in home_stats else hv
+            av = 0.0 if av is None and "shots" in away_stats else av
         if hv is None or av is None:
             return None, None
         return hv, av

@@ -53,12 +53,24 @@ MARKET_LABELS = {
     "yellow_cards": "Žlté karty",
 }
 
+# Doplnkové trhy (model/extra.py): v BET_POLICY nie sú, takže tipy na ne idú len medzi sledované
+EXTRA_MARKETS = {
+    "shots": {"home_col": "home_shots", "away_col": "away_shots", "total_col": "total_shots"},
+    "offsides": {"home_col": "home_offsides", "away_col": "away_offsides", "total_col": "total_offsides"},
+}
+EXTRA_MARKET_LABELS = {"shots": "Strely spolu", "offsides": "Ofsajdy"}
+# Úroveň minulej sezóny sa pred výpočtom posunie k tejto: (n * táto + K * minulá) / (n + K).
+# Striel je v 2026/27 viac; spätný test 7. 12. 2026 (898 zápasov): K=20 lepšie než bez posunu.
+EXTRA_LEVEL_K = {"shots": 20}
+
 # Zobrazované línie pre totálne O/U
 MARKET_LINES = {
     "fouls": [l + 0.5 for l in range(14, 36)],
     "shots_on_target": [l + 0.5 for l in range(3, 18)],
     "corners": [l + 0.5 for l in range(5, 18)],
     "yellow_cards": [l + 0.5 for l in range(1, 10)],
+    "shots": [l + 0.5 for l in range(15, 40)],
+    "offsides": [l + 0.5 for l in range(0, 10)],
 }
 
 # Zobrazované línie pre individuálne tímové štatistiky
@@ -67,6 +79,8 @@ TEAM_LINES = {
     "shots_on_target": [l + 0.5 for l in range(1, 11)],
     "corners": [l + 0.5 for l in range(1, 11)],
     "yellow_cards": [l + 0.5 for l in range(0, 6)],
+    "shots": [l + 0.5 for l in range(4, 25)],
+    "offsides": [l + 0.5 for l in range(0, 6)],
 }
 
 # Kľúče výsledného dicts pre 1X2 výstupy
@@ -75,12 +89,16 @@ X1X2_KEYS = {
     "shots_on_target": "sot_1x2",
     "corners": "corner_1x2",
     "yellow_cards": "yellow_1x2",
+    "shots": "shots_1x2",
+    "offsides": "offsides_1x2",
 }
 
 X1X2_LABELS = {
     "shots_on_target": "Viac striel na bránu — 1X2",
     "corners": "Viac rohov — 1X2",
     "yellow_cards": "Viac žltých kariet — 1X2",
+    "shots": "Viac striel — 1X2",
+    "offsides": "Viac ofsajdov — 1X2",
 }
 
 TEAM_STAT_LABELS = {
@@ -88,6 +106,8 @@ TEAM_STAT_LABELS = {
     "shots_on_target": "SoT",
     "corners": "rohy",
     "yellow_cards": "žlté karty",
+    "shots": "strely",
+    "offsides": "ofsajdy",
 }
 
 # Maximálny fair kurz pre X v 1X2 — ak by bol vyšší, prebytok sa prerozdelí na 1 a 2

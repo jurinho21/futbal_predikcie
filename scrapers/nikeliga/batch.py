@@ -295,6 +295,7 @@ def export_csv(data_dir: Path) -> int:
         "home_yellow", "away_yellow",
         "home_red", "away_red",
         "home_possession", "away_possession",
+        "home_offsides", "away_offsides",
         "attendance",
     ]
 
@@ -341,6 +342,8 @@ def export_csv(data_dir: Path) -> int:
             "away_red": _stat_val(stats, "red_cards", "away"),
             "home_possession": _stat_val(stats, "possession", "home"),
             "away_possession": _stat_val(stats, "possession", "away"),
+            "home_offsides": _stat_val(stats, "offsides", "home"),
+            "away_offsides": _stat_val(stats, "offsides", "away"),
             "attendance": meta.get("attendance"),
         }
         rows.append(row)

@@ -18,7 +18,9 @@ from pathlib import Path
 BOOKS = {"T": ("Tipsport", "kurzy_tipsport.json", "https://www.tipsport.sk"),
          "F": ("Fortuna", "kurzy_fortuna.json", "https://www.ifortuna.sk"),
          "N": ("Niké", "kurzy_nike.json", "https://www.nike.sk")}
-MARKETS = {"f": "fouls", "s": "shots_on_target", "c": "corners", "y": "yellow_cards"}
+MARKETS = {"f": "fouls", "s": "shots_on_target", "c": "corners", "y": "yellow_cards",
+           "r": "shots", "o": "offsides"}
+CORE_MARKETS = ("fouls", "shots_on_target", "corners", "yellow_cards")   # bez nich je zápas v pláne neúplný
 KINDS = {"t": "total", "h": "home", "a": "away", "x": "x12"}
 OU_MARGIN = (1.02, 1.13)      # súčet 1/kurz mimo rozsahu = pravdepodobne zle prečítané
 X12_MARGIN = (1.02, 1.16)
