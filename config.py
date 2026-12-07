@@ -246,5 +246,7 @@ RULES_FROZEN_VERSION = "15b56cd"
 # už z jej neskorších čítaní nič nezapisuje. RULES_LOGIC sa nezvýšil, aby vzorka pokračovala.
 # Upresnenie 2026-12-04 (rozhodnutie používateľa): zámok platí po trhoch. Trh, ktorý pri zápase pribudne
 # až po prvom tipe, dostane tipy z prvého čítania, v ktorom sa objaví. RULES_LOGIC sa opäť nezvýšil.
+# Upresnenie 2026-12-05 (rozhodnutie používateľa): strana trhu (total, domáci, hostia) bez tipu sa posúdi znova, ak je
+# línia nová alebo jej kurz stúpol. Strana s tipom ostáva zamknutá. RULES_LOGIC sa nezvýšil.
 RULES_FREEZE_TARGET = 200
 VALUE_MAX_ODDS = 5.0             # value tipy s vyšším kurzom sa nezapisujú (príliš veľký rozptyl na vyhodnotenie)

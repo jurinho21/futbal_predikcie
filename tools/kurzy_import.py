@@ -25,6 +25,8 @@ X12_MARGIN = (1.02, 1.16)
 DAYS_AHEAD = 14
 KEEP = timedelta(days=4)      # staršie čítania sa zo súboru vyhadzujú (rovnako ako ODDS_MAX_AGE)
 STAMP = "%Y-%m-%d %H:%M"
+LOG_FILE = "kurzy_vypisanie.csv"   # každé čítanie: kedy a koľko hodín pred výkopom sa trhy objavili
+LOG_FIELDS = ["book", "league", "match", "kickoff", "read", "hours_before", "markets"]
 
 # názov v kancelárii → názov v dátach projektu (doplnky patria do data/aliasy_timov.json)
 ALIASES = {
@@ -136,7 +138,7 @@ def find_fixture(rec: dict, fixtures: list[dict], aliases: dict) -> tuple[dict |
     return None, [f for f in near if any(norm(f[s]) in names[s] for s in ("home", "away"))]
 
 
-def convert(text: str, fixtures: list[dict], aliases: dict) -> tuple[dict, list[str], bool]:
+def convert(text: str, fixtures: list[dict], aliases: dict, log: list | None = None) -> tuple[dict, list[str], bool]:
     """Vráti ({kód kancelárie: {"fetched", "matches", "reads"}}, hlásenia, je_vstup_v_poriadku)."""
     books: dict = {}
     notes: list[str] = []
@@ -176,6 +178,11 @@ def convert(text: str, fixtures: list[dict], aliases: dict) -> tuple[dict, list[
             notes.append(f"{label}: karty vynechané (Niké neráta len žlté karty)")
             blocks = [b for b in blocks if not b.startswith("y")]
         markets = parse_markets(blocks, label, notes)
+        if log is not None:
+            hours = (datetime.strptime(rec["start"], STAMP) - datetime.strptime(rec["read"], STAMP)).total_seconds() / 3600
+            log.append({"book": BOOKS[rec["book"]][0], "league": fixture["league"],
+                        "match": f"{fixture['home']} - {fixture['away']}", "kickoff": rec["start"],
+                        "read": rec["read"], "hours_before": f"{hours:.1f}", "markets": ",".join(sorted(markets))})
         if not markets:
             notes.append(f"{label}: žiadne štatistické trhy (ešte nevypísané), preskočené")
             continue
@@ -229,6 +236,25 @@ def write_book(project: Path, code: str, data: dict, note: str | None = None,
     return messages
 
 
+def write_log(project: Path, rows: list[dict]) -> str:
+    """Doplní data/kurzy_vypisanie.csv; rovnaké čítanie (kancelária, zápas, čas) sa nezapíše dvakrát."""
+    import csv
+    path = project / "data" / LOG_FILE
+    have = set()
+    if path.exists():
+        with open(path, encoding="utf-8", newline="") as f:
+            have = {(r["book"], r["match"], r["read"]) for r in csv.DictReader(f)}
+    new = [r for r in rows if (r["book"], r["match"], r["read"]) not in have]
+    if new:
+        fresh = not path.exists()
+        with open(path, "a", encoding="utf-8", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=LOG_FIELDS)
+            if fresh:
+                writer.writeheader()
+            writer.writerows(new)
+    return f"zápis vypísania: data/{LOG_FILE} (+{len(new)} čítaní)"
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("input", type=Path)
@@ -243,7 +269,8 @@ def main(argv: list[str] | None = None) -> int:
     if extra.exists():
         aliases.update(json.loads(extra.read_text(encoding="utf-8")))
 
-    books, notes, ok = convert(args.input.read_text(encoding="utf-8"), load_fixtures(project), aliases)
+    log: list = []
+    books, notes, ok = convert(args.input.read_text(encoding="utf-8"), load_fixtures(project), aliases, log)
     for note in notes:
         print(note)
     for code, data in books.items():
@@ -257,6 +284,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  {key}: {', '.join(data['matches'][key]['markets'])}")
         if kept:
             print(f"  z doterajšieho súboru ostáva {kept} zápasov (okrem starších ako {KEEP.days} dni)")
+    if args.write and ok and log:       # aj prázdne čítania: ukazujú, že trhy ešte neboli vypísané
+        print(write_log(project, log))
     if not books:
         print("Nič na zapísanie.")
         return 1

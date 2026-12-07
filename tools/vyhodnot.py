@@ -16,6 +16,7 @@ from datetime import datetime, timedelta
 from common.logs import setup_logging
 from common.seasons import CURRENT_SEASON, PROJECT_ROOT, league_dir
 from leagues import LEAGUES
+from tools import over_zk
 
 MATCH_LENGTH = timedelta(hours=2)
 
@@ -87,6 +88,7 @@ def main() -> int:
     todo = [(lg, matches) for lg, matches in todo if matches]
     if not todo:
         print("Žiadne tipy na odohrané zápasy nečakajú.")
+        over_zk.report()
         return 0
     for lg, matches in todo:
         print(f"{lg.name}: čakajúce zápasy {len(matches)}")
@@ -105,6 +107,7 @@ def main() -> int:
         settled, errors = settle_tips(data_dir)
         voided = void_stale(data_dir)
         print(f"{lg.name}: vyhodnotených tipov {settled}, vrátených {voided}, chýb {errors}")
+    over_zk.report()
     if rebuild_page([lg for lg, _ in todo]):
         return 0
     print("Stará stránka sa nedá použiť, zostavujem celú.")

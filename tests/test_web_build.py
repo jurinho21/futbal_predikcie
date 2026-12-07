@@ -5,6 +5,7 @@ import json
 import re
 from datetime import datetime
 
+import pandas as pd
 import pytest
 
 import config
@@ -114,6 +115,15 @@ def test_build_league_without_fixtures_explains_why(tmp_path, sample_df, monkeyp
     assert info["matches"] == [] and "rozpis" in info["note"]
 
 
+def test_referee_warning_only_for_unmatched_name():
+    df = pd.DataFrame({"referee": ["Mateo Busquets Ferrer", "Manuel Orellana Cid", None]})
+    history = pd.DataFrame({"referee": ["S Hooper"]})
+    for name in ("", "Mateo Busquets Ferrer", "busquets ferrer", "S Hooper"):
+        assert build.referee_warning(name, [df, history]) == ""
+    assert "Mateo Busquets Ferrer" in build.referee_warning("Busquets M.", [df, None])
+    assert "nový rozhodca" in build.referee_warning("Garcia V.", [df, history])
+
+
 def test_book_loading_ignores_missing_and_old(tmp_path):
     path = tmp_path / "kurzy.json"
     assert build.load_book(path) == {}
@@ -148,3 +158,35 @@ def test_fill_referee_only_when_missing_and_same_day(tmp_path):
     assert build.fill_referee({**match, "date": "2027-03-05 13:30"}, "x:A_B", refs) == ""
     assert build.fill_referee(match, "x:C_D", refs) == ""
     assert build.load_referees(tmp_path / "nie_je.json") == {}
+
+
+def test_prob_curve_hides_small_bins_and_shadow():
+    import pandas as pd
+    from web.build import _prob_curve
+    df = pd.DataFrame({"status": ["won", "lost", "won"], "model_prob": ["0.55", "0.55", "0.45"]})
+    c = _prob_curve(df)
+    assert c["n"] == 3 and c["shadow"] is None
+    assert all(b["hit"] is None for b in c["bins"])      # pod minimom tipov v pásme sa úspešnosť neukazuje
+    assert _prob_curve(pd.DataFrame())["n"] == 0
+
+
+def test_freeze_exceptions_file_is_structured():
+    from web.build import _freeze_exceptions
+    ex = _freeze_exceptions()
+    assert ex and all({"datum", "zmena", "rozhodol", "rules_logic_zvyseny"} <= set(e) for e in ex)
+
+
+def test_bands_by_book_splits_settled_tips():
+    import pandas as pd
+    from web.build import _bands_by_book
+    row = {"recommendation": "recommend", "status": "won", "edge": "0.12", "stake": "1", "profit": "1.0"}
+    df = pd.DataFrame([{**row, "book": "Fortuna", "status": "lost", "profit": "-1"},
+                       {**row, "book": "Tipsport"},
+                       {**row, "book": "Tipsport", "recommendation": "watch", "edge": "0.40"},
+                       {**row, "book": "Niké", "status": "pending", "profit": ""}])
+    out = _bands_by_book(df)
+    assert [b["book"] for b in out] == ["Tipsport", "Fortuna"]
+    assert [x["won"] for x in out[0]["recommend"]["bands"]] == [1, 0, 0]
+    assert [x["won"] for x in out[0]["watch"]["bands"]] == [0, 0, 1]
+    assert out[1]["recommend"]["bands"][0]["lost"] == 1
+    assert out[1]["watch"]["bands"] == []

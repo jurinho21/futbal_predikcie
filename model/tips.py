@@ -60,7 +60,14 @@ TIP_FIELDS = [
     "other_odds", "closing_odds", "closing_other_odds",
     "book", "model_version",
     "closing_at", "rules_version",
+    "card_check",
+    "edge_sezona", "edge_sezona_zdroj",
 ]
+
+# Žlté karty pri zápase s červenou: kancelárie rátajú druhú žltú rôzne, výsledok treba overiť
+# (PRAVIDLA_KARIET.md). "overit" = predbežný výsledok zo štatistík, "overene" = potvrdený podľa kancelárie.
+CARD_CHECK_NEEDED, CARD_CHECK_DONE = "overit", "overene"
+NO_RED_DATA = ("eredivisie",)          # zdroj červené karty neuvádza → overiť treba každý takýto tip
 
 VOID_AFTER_DAYS = 5       # bez zápasu po toľkých dňoch (a dáta ligy sú už novšie) → tip sa vráti
 VOID_NO_STATS_DAYS = 14   # zápas sa hral, ale štatistika stále chýba → tip sa vráti
@@ -81,6 +88,17 @@ def _ensure_schema(tips_csv: Path) -> None:
             df[col] = ""
     extra = [c for c in df.columns if c not in TIP_FIELDS]
     df[TIP_FIELDS + extra].to_csv(tips_csv, index=False)
+
+
+def _season_edge_fields(t: dict) -> dict:
+    """Edge len z dát tejto sezóny (bez minulej). Pri zápise ho tip nesie so sebou; zdroj "zapis" = presná hodnota,
+    "spatne" = dopočítaný dodatočne (tools/edge_sezona.py), "" = nie je k dispozícii."""
+    value = t.get("edge_sezona")
+    try:
+        value = round(float(value), 4)
+    except (TypeError, ValueError):
+        return {"edge_sezona": "", "edge_sezona_zdroj": ""}
+    return {"edge_sezona": value, "edge_sezona_zdroj": t.get("edge_sezona_zdroj") or "zapis"}
 
 
 def _tip_id(match_id, market, bet_type, line, direction, home_team="", away_team="") -> str:
@@ -193,6 +211,7 @@ def save_tips(data_dir: Path, tips: list[dict], stake: float = 1.0, github_token
             "model_version": t.get("model_version", ""),
             "closing_at":    t.get("closing_at", ""),
             "rules_version": t.get("rules_version", ""),
+            **_season_edge_fields(t),
         })
 
     if not new_rows:
@@ -437,6 +456,32 @@ def void_stale(data_dir: Path, today: date | None = None) -> int:
     return count
 
 
+def _may_have_red(data_dir: Path, home: str, away: str, match_date: str) -> bool:
+    """True, ak v zápase bola červená karta alebo to z dát nevieme vylúčiť."""
+    if Path(data_dir).name.startswith(NO_RED_DATA):
+        return True
+    row = _find_match_row_in_csv(data_dir, home, away, match_date)
+    if not row:
+        return True
+    reds = [_to_num(row.get("home_red") or None), _to_num(row.get("away_red") or None)]
+    return None in reds or sum(reds) > 0
+
+
+def flag_card_checks(data_dir: Path, df: pd.DataFrame) -> int:
+    """Vyhodnotené tipy na žlté karty zo zápasov s červenou kartou označí na overenie."""
+    if "card_check" not in df.columns:
+        df["card_check"] = ""
+    count = 0
+    for idx in df.index[(df["market"] == "yellow_cards") & df["status"].isin(["won", "lost"])]:
+        if str(df.at[idx, "card_check"]) in (CARD_CHECK_NEEDED, CARD_CHECK_DONE):
+            continue
+        if _may_have_red(data_dir, str(df.at[idx, "home_team"]), str(df.at[idx, "away_team"]),
+                         str(df.at[idx, "match_date"])):
+            df.at[idx, "card_check"] = CARD_CHECK_NEEDED
+            count += 1
+    return count
+
+
 def settle_tips(data_dir: Path, github_token: str | None = None) -> tuple[int, int]:
     """
     Vyhodnotí pending tipy podľa výsledkov v data/json/ alebo priamo v data_dir.
@@ -477,6 +522,8 @@ def settle_tips(data_dir: Path, github_token: str | None = None) -> tuple[int, i
         return _find_match_row_in_csv(data_dir, home, away, match_date)
 
     def _needs_settle(row) -> bool:
+        if str(row.get("card_check", "")) == CARD_CHECK_DONE:   # potvrdený výsledok sa neprepisuje
+            return False
         if row["status"] == "pending":
             return True
         if row["status"] == "void":          # výsledok alebo štatistika prišli neskôr
@@ -502,6 +549,8 @@ def settle_tips(data_dir: Path, github_token: str | None = None) -> tuple[int, i
 
     settle_mask = df.apply(_needs_settle, axis=1)
     if not settle_mask.any():
+        if flag_card_checks(data_dir, df):
+            df.to_csv(tips_csv, index=False)
         return 0, 0
 
     settled = 0
@@ -582,6 +631,7 @@ def settle_tips(data_dir: Path, github_token: str | None = None) -> tuple[int, i
             logger.error("Chyba vyhodnotenia tipu %s: %s", tip.get("tip_id"), e)
             errors += 1
 
+    flag_card_checks(data_dir, df)
     df.to_csv(tips_csv, index=False)
 
     if github_token and settled > 0:

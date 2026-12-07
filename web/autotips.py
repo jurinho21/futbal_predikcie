@@ -116,13 +116,18 @@ def candidates(payload: dict, now: datetime) -> list[dict]:
             "market": market, "bet_type": bet_type, "line": line, "direction": direction,
             "book": name, "model_version": version, "rules_version": rules,
             "model_prob": p, "bm_odds": price, "edge": round(edge, 4), "flag": flag, "other_odds": other,
+            "edge_sezona": None if alt_edge is None else round(alt_edge, 4),   # edge len z dát tejto sezóny
         })
     return out
 
 
-def select(payload: dict, now: datetime) -> list[dict]:
-    """Tipy na zápis: najprv Najlepšie, potom Value (bez zápasov a trhov, ktoré už sú medzi najlepšími)."""
-    rows = candidates(payload, now)
+def select(payload: dict, now: datetime, rows: list[dict] | None = None, by_side: bool = False) -> list[dict]:
+    """Tipy na zápis: najprv Najlepšie, potom Value (bez zápasov a trhov, ktoré už sú medzi najlepšími).
+
+    by_side: z trhu sa berie jedna stávka na stranu (total, domáci, hostia); používa sa len pri nových líniách."""
+    rows = candidates(payload, now) if rows is None else rows
+    if by_side:
+        rows = [r if r["bet_type"] == "1x2" else {**r, "group": f"{r['group']}|{r['bet_type']}"} for r in rows]
     best, chosen = [], {}
     fits = (r for r in rows if r["strong"] and r["bm_odds"] <= config.BEST_MAX_ODDS)
     for r in sorted(fits, key=lambda r: (not r["robust"], -r["edge"])):
@@ -156,7 +161,7 @@ def _read_at(book: dict, match: dict) -> str:
     return book.get("read", {}).get(match["id"]) or book["fetched"]
 
 
-def _store(data_dir: Path, tip: dict) -> int:
+def _store(data_dir: Path, tip: dict, per_side: bool = False) -> int:
     """Zapíše tip, ak pre ten istý zápas a trh ešte nie je. Najlepší tip má prednosť pred skorším value."""
     existing = load_tips(data_dir)
     tid = _tip_id(tip["match_id"], tip["market"], tip["bet_type"], tip["line"], tip["direction"],
@@ -164,8 +169,14 @@ def _store(data_dir: Path, tip: dict) -> int:
     if not existing.empty:
         same = existing[(existing.home_team == tip["home_team"]) & (existing.away_team == tip["away_team"])
                         & (existing.market == tip["market"])]
+        if per_side and tip["recommendation"] == RECOMMEND and tip["bet_type"] != "1x2":
+            held = same[same.bet_type != "1x2"]     # podobná stávka už je medzi najlepšími → nový tip ide do value
+            if (held.recommendation.fillna("").replace("", RECOMMEND) == RECOMMEND).any():
+                tip = {**tip, "recommendation": WATCH}
         if tip["bet_type"] == "1x2":                # 1X2: porovnáva sa len ten istý tip
             same = same[same.tip_id == tid]
+        elif per_side:                              # nová línia: porovnáva sa len tá istá strana
+            same = same[same.bet_type == tip["bet_type"]]
         else:
             same = same[same.bet_type != "1x2"]
         if tip["recommendation"] == WATCH and len(same):
@@ -208,6 +219,33 @@ def _locked(existing: pd.DataFrame, tip: dict, seen: dict) -> bool:
     return tip["market"] in judged | set(same.market)
 
 
+def _line_is_new(tip: dict, seen: dict) -> bool:
+    """Línia, ktorá pri doterajších čítaniach tohto trhu u kancelárie nebola v ponuke, alebo jej kurz oproti
+    predošlému čítaniu stúpol (trh musí byť zaznamenaný)."""
+    if tip["bet_type"] == "1x2":
+        return False
+    entry = seen.get(f"{tip['book']}|{tip['key'].split('|')[0]}") or {}
+    if not _same_match_date(tip["match_date"], entry.get("date", "")):
+        return False
+    known = (entry.get("lines") or {}).get(f"{tip['market']}|{tip['bet_type']}")
+    if known is None:
+        return False
+    if str(float(tip["line"])) not in known.split(","):
+        return True
+    before = (entry.get("odds") or {}).get("|".join(tip["key"].split("|")[1:]))
+    return before is not None and tip["bm_odds"] > before
+
+
+def _side_has_tip(existing: pd.DataFrame, tip: dict) -> bool:
+    """Má zápas od tejto kancelárie už tip na tom istom trhu a tej istej strane?"""
+    if existing.empty or "book" not in existing:
+        return False
+    same = existing[(existing.home_team == tip["home_team"]) & (existing.away_team == tip["away_team"])
+                    & (existing.book == tip["book"]) & (existing.market == tip["market"])
+                    & (existing.bet_type == tip["bet_type"])]
+    return bool(any(_same_match_date(tip["match_date"], text) for text in same.match_date))
+
+
 def _mark_seen(seen: dict, payload: dict) -> bool:
     """Doplní, ktoré trhy ktorej kancelárie sa pri zápase už posudzovali. Vracia True pri zmene."""
     book = payload.get("book") or {}
@@ -237,6 +275,19 @@ def _mark_seen(seen: dict, payload: dict) -> bool:
             if market in waiting:
                 entry["waiting"] = sorted(waiting - {market})
                 changed = True
+            parts = key.split("|")
+            if parts[2] != "1x2" and market in entry["markets"]:
+                lines = entry.setdefault("lines", {})
+                slot = f"{market}|{parts[2]}"
+                known = set(lines.get(slot, "").split(",")) - {""}
+                line = str(float(parts[3][1:]))
+                if line not in known:
+                    lines[slot] = ",".join(sorted(known | {line}, key=float))
+                    changed = True
+                price = source["odds"][key]
+                if entry.setdefault("odds", {}).get("|".join(parts[1:])) != price:
+                    entry["odds"]["|".join(parts[1:])] = price
+                    changed = True
     return changed
 
 
@@ -259,12 +310,15 @@ def record(payload: dict, now: datetime | None = None, state_path: Path | None =
         state, done = {}, []
     if fetched in done:
         return saved
-    tips = select(payload, now)
+    rows = candidates(payload, now)
+    tips = select(payload, now, rows=rows)
     seen = state.get("seen", {})
+    # nové línie (pri doterajších čítaniach neboli v ponuke) na strane, ktorá ešte nemá tip, sa posúdia znova
+    new_lines = select(payload, now, rows=[r for r in rows if _line_is_new(r, seen)], by_side=True)
     reads = dict(state.get("reads", {}))        # kancelária → najnovšie už spracované čítanie
     books = {b["name"]: b for b in payload["book"].get("books", []) if "read" in b}
     # stav pred týmto zápisom: tipy z jedného čítania sa navzájom neblokujú
-    before = {key: load_tips(BY_KEY[key].data_dir(payload["season"])) for key in {t["league"] for t in tips}}
+    before = {key: load_tips(BY_KEY[key].data_dir(payload["season"])) for key in {t["league"] for t in tips + new_lines}}
     for tip in tips:
         if _locked(before[tip["league"]], tip, seen):
             continue                            # tipuje sa z prvých kurzov trhu, neskoršie len záverečný kurz
@@ -273,12 +327,18 @@ def record(payload: dict, now: datetime | None = None, state_path: Path | None =
             continue                            # starý kurz, už raz posúdený
         data_dir = BY_KEY[tip["league"]].data_dir(payload["season"])
         saved[tip["recommendation"]] += _store(data_dir, tip)
+    for tip in new_lines:
+        book = books.get(tip["book"])
+        if _side_has_tip(before[tip["league"]], tip) or (
+                book and book["read"].get(tip["key"].split("|")[0], "9") <= reads.get(tip["book"], "")):
+            continue
+        saved[tip["recommendation"]] += _store(BY_KEY[tip["league"]].data_dir(payload["season"]), tip, per_side=True)
     changed = _mark_seen(seen, payload)         # až po zápise: tipy z jedného čítania sa neblokujú
-    if tips:
+    if tips or new_lines:
         for name, book in books.items():
             reads[name] = max([reads.get(name, ""), *book["read"].values()])
         done = (done + [fetched])[-50:]
-    if tips or changed:
+    if tips or new_lines or changed:
         state_path.write_text(json.dumps({"snapshots": done, "reads": reads, "seen": seen}, ensure_ascii=False,
                                          indent=1), encoding="utf-8")
     return saved

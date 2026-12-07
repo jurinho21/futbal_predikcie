@@ -146,6 +146,25 @@ def fill_referee(match: dict, match_id: str, referees: dict) -> str:
     return ""
 
 
+def referee_warning(name: str, frames: list) -> str:
+    """Upozornenie, keď model meno rozhodcu v dátach ligy nenájde (počítal by bez neho); inak "".
+
+    Páruje rovnako ako model (EBFit.referee_mult): presná zhoda alebo jediné meno, ktoré to druhé obsahuje.
+    """
+    def clean(value) -> str:
+        return value.split(",")[0].strip().lower() if isinstance(value, str) else ""
+
+    key = clean(name)
+    known = {clean(v): v for df in frames if df is not None and "referee" in df for v in df["referee"].dropna()}
+    known.pop("", None)
+    if not key or key in known or sum(key in k or k in key for k in known) == 1:
+        return ""
+    words = {w for w in key.split() if len(w.rstrip(".")) > 2}
+    similar = sorted(v for k, v in known.items() if words & set(k.split()))[:3]
+    hint = f"; podobné: {', '.join(similar)}" if similar else " (nový rozhodca alebo iný zápis mena)"
+    return f"rozhodcu „{name}“ model v dátach nenašiel, počíta bez neho{hint}"
+
+
 def book_prices(match: dict, entry: dict) -> dict:
     """{kľúč stávky: kurz} v rovnakom tvare, aký používa stránka; len stávky, ktoré stránka má."""
     out = {}
@@ -237,7 +256,7 @@ def _data_info(data_dir: Path, df: pd.DataFrame) -> dict:
 def build_league(lg: League, season: str, days: int, book: dict | None = None) -> dict:
     data_dir = lg.data_dir(season)
     info = {"key": lg.key, "name": lg.name, "flag": lg.flag, "source": lg.source,
-            "label": lg.label(season), "matches": [], "note": "", "errors": []}
+            "label": lg.label(season), "matches": [], "note": "", "errors": [], "warnings": []}
     if not (data_dir / "matches.csv").exists():
         info["note"] = f"Chýbajú dáta ({data_dir.name}/matches.csv)."
         return info
@@ -263,6 +282,10 @@ def build_league(lg: League, season: str, days: int, book: dict | None = None) -
             logger.warning("%s: %s — %s: %s", lg.name, m["home"], m["away"], exc)
             info["errors"].append(f"{m['home']} — {m['away']}: {type(exc).__name__}: {exc}")
             continue
+        warning = referee_warning(m["referee"], [df, history])
+        if warning:
+            logger.warning("%s: %s — %s: %s", lg.name, m["home"], m["away"], warning)
+            info["warnings"].append(f"{m['home']} — {m['away']}: {warning}")
         match_id = f"{lg.key}:{m['home']}_{m['away']}"
         entry = (book or {}).get("matches", {}).get(match_id, {})
         info["matches"].append({
@@ -329,6 +352,7 @@ def _summary(df: pd.DataFrame) -> dict:
         out[g]["bands"] = _bands(part)
         out[g]["cal"] = _calibration(part)
         out[g]["void"] = int((part["status"] == "void").sum()) if "status" in part else 0
+    out["curve"] = _prob_curve(df)
     return out
 
 
@@ -349,6 +373,76 @@ def _calibration(part: pd.DataFrame) -> dict:
     return {"n": int(len(done)), "wins": int((done["status"] == "won").sum()) if len(done) else 0,
             "model": float(probs.sum()), "book": float(sum(_book_prob(r) for _, r in done.iterrows())),
             "sd": float((probs * (1 - probs)).sum() ** 0.5)}
+
+
+CURVE_BINS = (0.0, 0.3, 0.4, 0.5, 0.6, 0.7, 1.0001)
+CURVE_MIN_BIN = 30        # pod týmto počtom tipov v pásme sa skutočná úspešnosť neukazuje
+SHADOW_MIN_N = 100        # od tohto počtu vyhodnotených tipov sa počíta tieňová kalibrácia
+EXCEPTIONS_FILE = DATA_ROOT / "vynimky_zmrazenia.json"
+
+
+def _wilson(wins: int, n: int, z: float = 1.96) -> tuple[float, float]:
+    """95 % interval úspešnosti (Wilson)."""
+    if n == 0:
+        return 0.0, 1.0
+    p = wins / n
+    d = 1 + z * z / n
+    centre = (p + z * z / (2 * n)) / d
+    half = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / d
+    return max(0.0, centre - half), min(1.0, centre + half)
+
+
+def _shadow_platt(p, y, ridge: float = 20.0) -> tuple[float, float]:
+    """Tieňová rekalibrácia p' = σ(a + b·logit p) s ridge k a=0, b=1 (rovnaký princíp ako model.backtest.apply_platt)."""
+    import numpy as np
+    from scipy.optimize import minimize
+    from scipy.special import expit, logit
+    x = logit(np.clip(p, 1e-4, 1 - 1e-4))
+
+    def nll(t):
+        q = np.clip(expit(t[0] + t[1] * x), 1e-6, 1 - 1e-6)
+        return -(y * np.log(q) + (1 - y) * np.log(1 - q)).sum() + ridge * (t[0] ** 2 + (t[1] - 1) ** 2)
+    a, b = minimize(nll, [0.0, 1.0], method="BFGS").x
+    return float(a), float(b)
+
+
+def _prob_curve(df: pd.DataFrame) -> dict:
+    """Kalibračná krivka: skutočná úspešnosť podľa pásma P(model) pri vyhodnotených tipoch.
+    Tieňový režim: kalibrovaná pravdepodobnosť sa len počíta (model_prob ani výber tipov sa nemenia)."""
+    done = df[df["status"].isin(["won", "lost"])].reset_index(drop=True) if "status" in df else df.iloc[0:0]
+    p = pd.to_numeric(done["model_prob"], errors="coerce") if len(done) else pd.Series(dtype=float)
+    ok = p.notna()
+    won = (done["status"] == "won").astype(int)[ok] if len(done) else pd.Series(dtype=int)
+    p = p[ok]
+    bins = []
+    for lo, hi in zip(CURVE_BINS[:-1], CURVE_BINS[1:]):
+        m = (p >= lo) & (p < hi)
+        n, w = int(m.sum()), int(won[m].sum()) if len(won) else 0
+        enough = n >= CURVE_MIN_BIN
+        lo_ci, hi_ci = _wilson(w, n)
+        bins.append({"label": f"{lo:.0%} – {min(hi, 1.0):.0%}", "n": n, "wins": w,
+                     "model": float(p[m].mean()) if n else None,
+                     "hit": w / n if enough else None, "lo": lo_ci if enough else None, "hi": hi_ci if enough else None})
+    out = {"n": int(len(p)), "minBin": CURVE_MIN_BIN, "minShadow": SHADOW_MIN_N, "bins": bins, "shadow": None}
+    if len(p) >= SHADOW_MIN_N:
+        try:
+            a, b = _shadow_platt(p.to_numpy(), won.to_numpy())
+            from scipy.special import expit, logit
+            import numpy as np
+            q = expit(a + b * logit(np.clip(p.to_numpy(), 1e-4, 1 - 1e-4)))
+            out["shadow"] = {"a": a, "b": b, "expected_raw": float(p.sum()), "expected_cal": float(q.sum()), "wins": int(won.sum())}
+        except Exception:
+            logger.exception("Tieňová kalibrácia zlyhala")
+    return out
+
+
+def _freeze_exceptions() -> list[dict]:
+    """Evidencia výnimiek zo zmrazených pravidiel (data/vynimky_zmrazenia.json)."""
+    try:
+        return json.loads(EXCEPTIONS_FILE.read_text(encoding="utf-8")).get("vynimky", [])
+    except (OSError, ValueError):
+        return []
+
 
 
 def _split(df: pd.DataFrame, keys: list[str]) -> list[dict]:
@@ -378,6 +472,19 @@ def _bands(part: pd.DataFrame) -> list[dict]:
     return out
 
 
+def _bands_by_book(df: pd.DataFrame) -> list[dict]:
+    """Pásma edge zvlášť pre každú kanceláriu s vyhodnoteným tipom (Tipsport a Fortuna prvé)."""
+    if df.empty or "status" not in df:
+        return []
+    books = df["book"].fillna("") if "book" in df else pd.Series("", index=df.index)
+    names = set(books[df["status"].isin(["won", "lost"])])
+    first = ("Tipsport", "Fortuna")
+    return [{"book": name or "neznáma",
+             **{g: {"bands": _bands(df[(books == name) & (df["recommendation"].replace("", "recommend") == g)])}
+                for g in ("recommend", "watch")}}
+            for name in sorted(names, key=lambda n: (first.index(n) if n in first else len(first), n))]
+
+
 def _by_day(df: pd.DataFrame) -> list[dict]:
     """Vyhodnotenie po dňoch zápasu (nie dňoch zápisu), od najnovšieho."""
     days = df["match_date"].map(lambda v: d.date() if (d := parse_match_date(str(v))) else None)
@@ -390,7 +497,8 @@ def _by_day(df: pd.DataFrame) -> list[dict]:
 def _rules_state(df: pd.DataFrame) -> dict:
     """Koľko najlepších tipov je vyhodnotených pod zmrazenými pravidlami a či sa pravidlá nezmenili."""
     out = {"since": config.RULES_FROZEN_SINCE, "target": config.RULES_FREEZE_TARGET, "done": 0, "models": 0,
-           "changed": rules_version() != config.RULES_FROZEN_VERSION}
+           "changed": rules_version() != config.RULES_FROZEN_VERSION,
+           "exceptions": _freeze_exceptions()}
     if "rules_version" in df:
         part = df[(df["recommendation"] == "recommend") & df["status"].isin(["won", "lost"])
                   & (df["rules_version"] == config.RULES_FROZEN_VERSION)]
@@ -413,7 +521,17 @@ def _order_rows(rows: list[dict]) -> list[dict]:
     return sorted(rows, key=key)
 
 
-def tips_payload(max_rows: int = 300) -> dict:
+def _shown_rows(df: pd.DataFrame, max_rows: int, recent_days: int) -> pd.DataFrame:
+    """Riadky do prehľadu: čakajúce a všetky tipy zápasov z posledných `recent_days` dní,
+    a aspoň `max_rows` najnovších (df je už zoradený: čakajúce hore, potom od najnovších)."""
+    since = (datetime.now() - timedelta(days=recent_days)).strftime("%Y-%m-%d")
+    recent = (df["status"] == "pending") | (df["match_date"].astype(str).str[:10] >= since)
+    keep = recent.copy()
+    keep.iloc[:max_rows] = True
+    return df[keep]
+
+
+def tips_payload(max_rows: int = 300, recent_days: int = 7) -> dict:
     frames = []
     for d in _tip_dirs():
         known = from_dir(d)
@@ -425,7 +543,7 @@ def tips_payload(max_rows: int = 300) -> dict:
         df["_season"] = code_from_dir(d) or ""
         frames.append(df)
     if not frames:
-        return {"saved": [], "newest": "", "new": [], "total": _summary(pd.DataFrame()), "days": [], "markets": [], "versions": [], "leagues": [], "rows": [],
+        return {"saved": [], "newest": "", "new": [], "total": _summary(pd.DataFrame()), "bookBands": [], "days": [], "markets": [], "versions": [], "leagues": [], "rows": [],
                 "rules": _rules_state(pd.DataFrame())}
     df = pd.concat(frames, ignore_index=True)
     if "recommendation" not in df:
@@ -445,15 +563,16 @@ def tips_payload(max_rows: int = 300) -> dict:
     df["rules_version"] = df["rules_version"].fillna("") if "rules_version" in df else ""
     rules = _rules_state(df)
     versions = _split(df, ["book", "model_version"])
+    book_bands = _bands_by_book(df)
     df["_settled"] = df["status"] != "pending"            # čakajúce hore, potom od najnovších
     df = df.sort_values(["_settled", "recorded_at"], ascending=[True, False])
     cols = ["recorded_at", "match_date", "home_team", "away_team", "market", "bet_type", "line", "direction",
             "bm_odds", "edge", "stake", "status", "actual_value", "profit", "recommendation", "flag",
-            "tip_id", "other_odds", "closing_odds", "closing_other_odds", "book", "model_version", "closing_at"]
+            "tip_id", "other_odds", "closing_odds", "closing_other_odds", "book", "model_version", "closing_at", "card_check"]
     df = df.fillna("")                                    # staršie súbory nemajú stĺpce s kurzami
     rows = [{"league": r["_league"], "leagueKey": r["_key"], "season": r["_season"], "clv": _clv_of(r),
-             **{c: r.get(c, "") for c in cols}} for _, r in df.head(max_rows).iterrows()]
-    return {"saved": saved, "newest": newest, "new": new, "total": _summary(df), "days": by_day, "markets": markets, "versions": versions, "leagues": leagues, "rows": _order_rows(rows), "rules": rules}
+             **{c: r.get(c, "") for c in cols}} for _, r in _shown_rows(df, max_rows, recent_days).iterrows()]
+    return {"saved": saved, "newest": newest, "new": new, "total": _summary(df), "bookBands": book_bands, "days": by_day, "markets": markets, "versions": versions, "leagues": leagues, "rows": _order_rows(rows), "rules": rules}
 
 
 def policy_for_js() -> dict:

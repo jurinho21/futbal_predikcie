@@ -280,7 +280,7 @@ def test_other_book_has_its_own_first_odds(tmp_path, monkeypatch):
     assert read("Tipsport", "2026-01-09 19:00", {"fouls|total|O22.5": 2.0}) == {"recommend": 1, "watch": 0}
 
 
-def test_market_judged_without_tip_stays_locked_after_first_tip(tmp_path, monkeypatch):
+def test_market_judged_without_tip_is_judged_again_only_on_higher_price(tmp_path, monkeypatch):
     class League:
         def data_dir(self, season):
             return tmp_path
@@ -296,7 +296,8 @@ def test_market_judged_without_tip_stays_locked_after_first_tip(tmp_path, monkey
     # v prvom čítaní sú rohy aj fauly, tip vznikne len na rohy
     assert read("2026-01-09 10:00", {"corners|total|O9.5": 2.0, "fouls|total|O22.5": 1.5}) == {
         "recommend": 0, "watch": 1}
-    assert read("2026-01-09 18:00", {"fouls|total|O22.5": 2.0}) == {"recommend": 0, "watch": 0}
+    assert read("2026-01-09 18:00", {"fouls|total|O22.5": 1.5}) == {"recommend": 0, "watch": 0}   # kurz sa nezmenil
+    assert read("2026-01-09 20:00", {"fouls|total|O22.5": 2.0}) == {"recommend": 1, "watch": 0}   # kurz stúpol
 
 
 def test_no_fouls_tip_without_referee_until_next_reading(tmp_path, monkeypatch):
@@ -318,3 +319,79 @@ def test_no_fouls_tip_without_referee_until_next_reading(tmp_path, monkeypatch):
     assert entry["markets"] == ["corners"] and entry["waiting"] == ["fouls"]
     assert read("2026-01-09 18:00", "J. Novak") == {"recommend": 1, "watch": 0}
     assert not next(iter(json.loads(state.read_text(encoding="utf-8"))["seen"].values()))["waiting"]
+
+
+def test_new_line_on_side_without_tip_is_judged_again(tmp_path, monkeypatch):
+    class League:
+        def data_dir(self, season):
+            return tmp_path
+
+    monkeypatch.setattr(autotips, "BY_KEY", {"premier_league": League()})
+    state = tmp_path / "state.json"
+
+    def read(fetched, odds, extra=()):
+        payload = _payload(odds, fetched=fetched)
+        payload["book"]["name"] = "Fortuna"
+        for line, p_over, p_under in extra:
+            payload["leagues"][0]["matches"][0]["markets"]["fouls"]["home"].append([line, p_over, p_under])
+            for d, pr in (("O", p_over), ("U", p_under)):
+                payload["book"]["alt"][f"premier_league:A_B|fouls|home|{d}{line}"] = pr
+        return autotips.record(payload, NOW, state)
+
+    new = (11.5, 0.55, 0.45)
+    first = {"fouls|total|O22.5": 2.0, "fouls|home|O10.5": 1.5}
+    assert sum(read("2026-01-09 10:00", first).values()) == 1                  # tip len na totál
+    # známa línia na strane bez tipu sa pri nižšom kurze znova neposudzuje
+    assert sum(read("2026-01-09 12:00", {**first, "fouls|home|O10.5": 1.4}).values()) == 0
+    # nová línia na strane bez tipu sa posúdi
+    assert sum(read("2026-01-09 18:00", {**first, "fouls|home|O11.5": 2.3}, (new,)).values()) == 1
+    # strana už má tip: ďalšia nová línia sa nezapíše
+    assert sum(read("2026-01-09 20:00", {**first, "fouls|home|O11.5": 2.3, "fouls|home|O12.5": 3.0},
+                    (new, (12.5, 0.5, 0.5))).values()) == 0
+    tips = load_tips(tmp_path)
+    assert sorted(tips.bet_type) == ["home", "total"] and float(tips[tips.bet_type == "home"].line.iloc[0]) == 11.5
+
+
+def test_higher_price_on_side_without_tip_is_judged_again(tmp_path, monkeypatch):
+    class League:
+        def data_dir(self, season):
+            return tmp_path
+
+    monkeypatch.setattr(autotips, "BY_KEY", {"premier_league": League()})
+    state = tmp_path / "state.json"
+
+    def read(fetched, odds):
+        payload = _payload(odds, fetched=fetched)
+        payload["book"]["name"] = "Fortuna"
+        return autotips.record(payload, NOW, state)
+
+    first = {"fouls|total|O22.5": 2.0, "fouls|home|O10.5": 1.5}
+    assert sum(read("2026-01-09 10:00", first).values()) == 1
+    assert sum(read("2026-01-09 12:00", {**first, "fouls|home|O10.5": 1.4}).values()) == 0   # kurz klesol
+    assert sum(read("2026-01-09 14:00", {**first, "fouls|home|O10.5": 2.4}).values()) == 1   # stúpol, edge stačí
+    assert sum(read("2026-01-09 16:00", {**first, "fouls|home|O10.5": 2.8}).values()) == 0   # strana už má tip
+
+
+def test_new_side_goes_to_value_when_market_already_has_best_tip(tmp_path):
+    total = autotips.select(_payload({"fouls|total|O22.5": 2.0}), NOW)[0]
+    home = autotips.select(_payload({"fouls|home|O10.5": 2.4}), NOW)[0]
+    assert total["recommendation"] == home["recommendation"] == "recommend"
+    assert autotips._store(tmp_path, total, per_side=True) == 1
+    assert autotips._store(tmp_path, home, per_side=True) == 1            # iná strana, ale trh už má najlepší tip
+    tips = load_tips(tmp_path).set_index("bet_type")
+    assert tips.loc["total", "recommendation"] == "recommend" and tips.loc["home", "recommendation"] == "watch"
+
+
+def test_season_edge_is_stored_with_the_tip(tmp_path):
+    payload = _payload({"fouls|total|O22.5": 2.0})
+    payload["book"]["alt"] = {"premier_league:A_B|fouls|total|O22.5": 0.53}
+    tip = autotips.select(payload, NOW)[0]
+    assert tip["edge_sezona"] == 0.06
+    assert autotips._store(tmp_path, tip) == 1
+    row = load_tips(tmp_path).iloc[0]
+    assert (row["edge_sezona"], row["edge_sezona_zdroj"]) == ("0.06", "zapis")
+    # tip bez sezónneho odhadu: stĺpce ostanú prázdne a nič sa nerozbije
+    other = {**autotips.select(_payload({"corners|total|O9.5": 2.0}), NOW)[0], "edge_sezona": None}
+    assert autotips._store(tmp_path, other) == 1
+    last = load_tips(tmp_path).iloc[-1]
+    assert last[["edge_sezona", "edge_sezona_zdroj"]].isna().all()

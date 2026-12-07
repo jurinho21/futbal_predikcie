@@ -123,7 +123,8 @@
 <main>
   <nav id="nav"></nav>
   <section class="card" id="best" hidden>
-    <h2>Najlepšie tipy</h2>
+    <h2>Aktuálne najlepšie tipy</h2>
+    <div class="muted" style="font-size:12px;margin-bottom:6px">Počet sa môže líšiť od „Najlepšie" v histórii tipov. História drží tipy z času zápisu (z vtedajších kurzov), táto tabuľka sa prepočítava z aktuálnych kurzov. Značka pri tipe ukazuje, ako sa líši od uloženého.</div>
     <div class="muted" id="best-info"></div>
     <div class="note" id="best-note" hidden></div>
     <div id="best-table" class="scroll"></div>
@@ -182,6 +183,8 @@ const newTag = isNew => isNew ? `<span class="new-tag" title="pridaný ${esc(D.t
 const REF_MARKETS = new Set(["fouls", "yellow_cards"]);   // rovnako web/autotips.py: REFEREE_MARKETS
 const noRef = r => REF_MARKETS.has(r.market) && !r.match.referee;
 const NOREF_MATCHES = new Set(D.leagues.flatMap(l => l.matches.filter(m => !m.referee).map(m => `${l.key}|${m.home}|${m.away}`)));
+const cardTag = state => state === "overit" ? `<span class="noref-tag" title="Zápas s červenou kartou (alebo bez údajov o nej): výsledok je predbežný, treba ho overiť podľa pravidla kancelárie">treba overiť ŽK</span>`
+  : state === "overene" ? `<span class="noref-tag" title="Výsledok potvrdený podľa pravidla kancelárie">ŽK overené</span>` : "";
 const noRefTag = missing => missing ? `<span class="noref-tag">bez rozhodcu</span>` : "";
 const exported = new Set();           // stiahnuté na uloženie v tejto relácii (čakajú na import)
 const toggled = new Map();            // value stávky, pri ktorých používateľ zmenil zaškrtnutie
@@ -294,6 +297,7 @@ function render() {
       <div class="muted" style="font-size:12px">${esc(lg.source)}${fresh ? " · " + esc(fresh) : ""}</div>`;
     if (lg.note) h += `<div class="note">${esc(lg.note)}</div>`;
     for (const e of lg.errors) h += `<div class="err">Predikcia zlyhala: ${esc(e)}</div>`;
+    for (const w of lg.warnings || []) h += `<div class="err">⚠ ${esc(w)}</div>`;
     for (const match of lg.matches) {
       const ref = match.referee ? `rozhodca ${esc(match.referee)}` : "rozhodca zatiaľ neznámy";
       h += `<details class="match" data-match="${esc(match.id)}"><summary>
@@ -378,12 +382,24 @@ function valueBets() {
 }
 
 // Najlepšie tipy: len overené trhy, z každého trhu v zápase jedna stávka (línie sú navzájom závislé).
+const savedLabel = t => t.bet_type === "1x2" ? `1X2 ${t.direction}` : `${t.direction}${Number(t.line)}`;
+const savedTips = (r) => D.tips.rows.filter(t => t.home_team === r.match.home && t.away_team === r.match.away && t.market === r.market);
+function savedTag(r) {   // ako sa tip líši od uloženého v histórii
+  const same = savedTips(r);
+  const exact = same.find(t => t.bet_type === r.betType && t.direction === r.dir && Number(t.line) === Number(r.line));
+  const rec = same.filter(t => t.recommendation !== "watch" && t.bet_type !== "1x2" && r.betType !== "1x2" || (t.recommendation !== "watch" && t.bet_type === r.betType && r.betType === "1x2"));
+  const tag = txt => ` <span class="noref-tag">${esc(txt)}</span>`;
+  if (exact) return exact.recommendation === "watch" ? tag(`uložené ako Value @ ${Number(exact.bm_odds).toFixed(2)}`) : "";
+  if (rec.length) return tag("v histórii: " + rec.map(t => `${savedLabel(t)} @ ${Number(t.bm_odds).toFixed(2)}`).join(", "));
+  return tag("ešte neuložené");
+}
+
 function bestTable(rows) {
   let h = `<table><tr><th>#</th><th>Zápas</th><th>Trh a stávka</th><th class="num">Kurz</th><th class="num">P model</th>
     <th class="num">Fair</th><th class="num">Edge</th><th class="num">Edge len z tejto sezóny</th></tr>`;
   rows.forEach((r, i) => {
     h += `<tr><td>${i + 1}</td><td>${esc(r.match.home)} — ${esc(r.match.away)}<div class="muted" style="font-size:12px">${esc(r.league)} · ${esc(r.match.when)}${r.match.derby ? " · derby" : ""}</div></td>
-      <td>${esc(D.marketLabels[r.market])} · ${esc(r.label)}${newTag(NEW.has(tipKey(r)))}${noRefTag(noRef(r))}</td><td class="num">${r.odds.toFixed(2)}${bookInfo(r.key)}</td><td class="num">${pct(r.p)}</td>
+      <td>${esc(D.marketLabels[r.market])} · ${esc(r.label)}${newTag(NEW.has(tipKey(r)))}${noRefTag(noRef(r))}${savedTag(r)}</td><td class="num">${r.odds.toFixed(2)}${bookInfo(r.key)}</td><td class="num">${pct(r.p)}</td>
       <td class="num">${fair(r.p)}</td><td class="num ${edgeClass(r.edge)}">+${(r.edge * 100).toFixed(1)} %</td>
       <td class="num">${r.altEdge == null ? "—" : (r.altEdge >= 0 ? "+" : "") + (r.altEdge * 100).toFixed(1) + " %"}${isRobust(r) ? " ✔" : ""}</td></tr>`;
   });
@@ -405,6 +421,23 @@ function bestTips(rows) {
   return {normal};
 }
 
+function droppedSaved(rows, normal) {   // uložené čakajúce najlepšie tipy, ktoré tabuľka dnes nemá
+  const sig = (h, a, m, b, d, l) => [h, a, m, b, d, Number(l)].join("|");
+  const inTable = new Set(normal.map(r => sig(r.match.home, r.match.away, r.market, r.betType, r.dir, r.line)));
+  const current = new Map(rows.map(r => [sig(r.match.home, r.match.away, r.market, r.betType, r.dir, r.line), r]));
+  const gone = D.tips.rows.filter(t => t.recommendation !== "watch" && t.status === "pending"
+    && !inTable.has(sig(t.home_team, t.away_team, t.market, t.bet_type, t.direction, t.line)));
+  if (!gone.length) return "";
+  const why = t => {
+    const same = normal.find(r => r.match.home === t.home_team && r.match.away === t.away_team && r.market === t.market && r.betType !== "1x2" && t.bet_type !== "1x2");
+    if (same) return `na tomto trhu je dnes lepšia línia ${same.label} @ ${same.odds.toFixed(2)}`;
+    const c = current.get(sig(t.home_team, t.away_team, t.market, t.bet_type, t.direction, t.line));
+    return c ? `dnes: kurz ${c.odds.toFixed(2)}, edge ${(c.edge * 100).toFixed(1)} % — ${c.cls.reason || "nespĺňa podmienky"}` : "dnes bez kurzu alebo pod hranicou edge";
+  };
+  return `<h3>Uložené, ale už nie v tabuľke (${gone.length})</h3><div class="scroll"><table><tr><th>Zápas</th><th>Uložený tip</th><th class="num">Kurz pri zápise</th><th>Prečo nie je v tabuľke</th></tr>`
+    + gone.map(t => `<tr><td>${esc(t.home_team)} — ${esc(t.away_team)}</td><td>${esc(D.marketLabels[t.market] || t.market)} · ${esc(savedLabel(t))}</td><td class="num">${Number(t.bm_odds).toFixed(2)}</td><td>${esc(why(t))}</td></tr>`).join("") + `</table></div>`;
+}
+
 function renderBest(rows) {
   const box = document.getElementById("best");
   if (!D.book || !D.book.matches) return;
@@ -420,6 +453,7 @@ function renderBest(rows) {
   note.hidden = !D.book.note;
   note.textContent = D.book.note || "";
   let h = normal.length ? bestTable(normal) : `<div class="note">Žiadna stávka na overenom trhu nespĺňa podmienky.</div>`;
+  h += droppedSaved(rows, normal);
   document.getElementById("best-table").innerHTML = h;
 }
 
@@ -547,15 +581,17 @@ function sumBox(title, s) {
     ${n || s.void ? `<div class="muted">${n ? `úspešnosť ${Math.round(s.won / n * 100)} %` : ""}${s.void ? ` · vrátené ${s.void}` : ""}</div>` : ""}</div>`;
 }
 
-function bandTable(total) {
+function bandTable(total, book = "Všetky kancelárie") {
   const cell = b => b && b.won + b.lost ? `${b.won}/${b.won + b.lost} · ${roi(b.roi)}` : "—";
   const best = total.recommend.bands || [], value = total.watch.bands || [];
   if (!best.length && !value.length) return "";
   const labels = (best.length ? best : value).map(b => b.label);
-  return `<div class="scroll"><table><tr><th>Edge pri zápise</th><th class="num">Najlepšie: výhry · ROI</th><th class="num">Value: výhry · ROI</th></tr>`
+  return `<div class="scroll"><table><tr><th>${esc(book)}<br>Edge pri zápise</th><th class="num">Najlepšie: výhry · ROI</th><th class="num">Value: výhry · ROI</th></tr>`
     + labels.map((l, i) => `<tr><td>${esc(l)}</td><td class="num">${cell(best[i])}</td><td class="num">${cell(value[i])}</td></tr>`).join("")
     + `</table></div>`;
 }
+
+const bookBandTables = books => (books || []).map(b => `<h3>${esc(b.book)}</h3>${bandTable(b, b.book)}`).join("");
 
 function dayTable(days) {
   const cells = s => {
@@ -591,6 +627,26 @@ function calTable(total) {
     <th class="num">Čakal model</th><th class="num">Čakala kancelária</th><th>Záver</th></tr>
     ${row("✅ Najlepšie", total.recommend.cal)}${row("👁 Value", total.watch.cal)}</table></div>
     <div class="muted" style="font-size:12px">± je približný 95 % rozsah náhody. Tipy z jedného zápasu spolu súvisia, skutočný rozsah môže byť širší.</div>`;
+}
+
+function curveTable(total) {
+  const c = total.curve;
+  if (!c) return "";
+  const pct = v => v == null ? "—" : Math.round(v * 100) + " %";
+  const rows = c.bins.map(b => `<tr><td>${esc(b.label)}</td><td class="num">${b.n}</td><td class="num">${pct(b.model)}</td>
+    <td class="num">${b.hit == null ? `<span class="muted">málo dát (aspoň ${c.minBin})</span>` : `${pct(b.hit)} <span class="muted">(${pct(b.lo)} – ${pct(b.hi)})</span>`}</td></tr>`).join("");
+  const sh = c.shadow
+    ? `<div class="note">Tieňová kalibrácia (len informatívne, tipy ani výber sa nemenia): z ${c.n} vyhodnotených tipov vychádza úprava
+       <b>a = ${c.shadow.a.toFixed(2)}, b = ${c.shadow.b.toFixed(2)}</b>. Čakané výhry: surový model ${one(c.shadow.expected_raw)}, po kalibrácii ${one(c.shadow.expected_cal)}, skutočne ${c.shadow.wins}.</div>`
+    : `<div class="muted" style="font-size:12px">Tieňová kalibrácia sa zapne od ${c.minShadow} vyhodnotených tipov (teraz ${c.n}).</div>`;
+  return `<h3>Kalibračná krivka</h3><div class="scroll"><table><tr><th>P(model)</th><th class="num">Tipy</th><th class="num">Priemer modelu</th><th class="num">Skutočná úspešnosť (95 % interval)</th></tr>${rows}</table></div>${sh}`;
+}
+
+function exceptionsList(r) {
+  const ex = r.exceptions || [];
+  if (!ex.length) return "";
+  return `<h3>Výnimky zo zmrazených pravidiel</h3><div class="scroll"><table><tr><th>Dátum</th><th>Zmena</th><th>Rozhodol</th><th>RULES_LOGIC zvýšený</th><th>Dopad na vzorku</th></tr>`
+    + ex.map(e => `<tr><td>${esc(e.datum)}</td><td>${esc(e.zmena)}</td><td>${esc(e.rozhodol)}</td><td>${e.rules_logic_zvyseny ? "áno" : "nie"}</td><td>${esc(e.dopad_na_vzorku)}</td></tr>`).join("") + `</table></div>`;
 }
 
 function splitTable(title, firstHead, rows, label) {
@@ -631,6 +687,24 @@ const inView = (t, key, value) => {
   return typeKey(t) === v.type && (t.status === "pending") === (v.state === "pending") && (!v.league || t.league === v.league);
 };
 
+// Aktuálny najvyšší kurz na tú istú stávku u ktorejkoľvek kancelárie (len zobrazenie, výber tipov nemení).
+const MATCH_ID = Object.fromEntries(D.leagues.flatMap(l => l.matches.map(m => [`${l.key}|${m.home}|${m.away}`, m.id])));
+function betKey(t) {
+  const id = MATCH_ID[`${t.leagueKey}|${t.home_team}|${t.away_team}`];
+  if (!id) return "";
+  return t.bet_type === "1x2" ? `${id}|${t.market}|1x2|${t.direction}` : `${id}|${t.market}|${t.bet_type}|${t.direction}${Number(t.line)}`;
+}
+function betterOffer(t) {
+  const key = betKey(t);
+  if (!key || t.status !== "pending") return "";
+  let best = null;
+  for (const [name, o] of Object.entries(BOOK_OF)) if (o[key] && (!best || o[key] > best.price)) best = {name, price: o[key]};
+  if (!best || !(best.price > Number(t.bm_odds) + 0.004)) return "";
+  const edge = (1 + Number(t.edge)) * best.price / Number(t.bm_odds) - 1;   // p = (1 + edge) / kurz pri zápise
+  const when = (D.book.books.find(b => b.name === best.name) || {}).fetched;
+  return `<div class="muted" style="font-size:12px" title="Aktuálny kurz ${esc(best.name)} (odpísané ${esc(when)}); tip ostáva zapísaný s pôvodným kurzom">teraz ${best.price.toFixed(2)} ${esc(best.name)} · edge ${(edge * 100).toFixed(1)} %</div>`;
+}
+
 function tipRow(t, done) {
   const line = t.bet_type === "1x2" ? t.direction : `${t.direction}${Number(t.line).toFixed(1)}`;
   const time = /\d{4} (\d\d:\d\d)$/.exec(tipDate(t.match_date || t.recorded_at).full);
@@ -638,8 +712,8 @@ function tipRow(t, done) {
     <td class="num">${t.profit !== "" ? money(t.profit) : ""}</td>` : "";
   return `<tr><td class="muted">${time ? time[1] : "—"}</td>
     <td>${esc(t.home_team)} — ${esc(t.away_team)}</td>
-    <td>${esc(D.marketLabels[t.market] || t.market)} · ${BET_LABEL[t.bet_type] || esc(t.bet_type)} <b>${esc(line)}</b>${t.flag ? ` <span class="muted">(${esc(t.flag)})</span>` : ""}${newTag(t.recorded_at === D.tips.newest)}${noRefTag(t.status === "pending" && REF_MARKETS.has(t.market) && NOREF_MATCHES.has(`${t.leagueKey}|${t.home_team}|${t.away_team}`))}</td>
-    <td class="num"><b>${Number(t.bm_odds).toFixed(2)}</b></td><td class="num">${modelOdds(t)}</td><td class="num">${(Number(t.edge) * 100).toFixed(1)} %</td>
+    <td>${esc(D.marketLabels[t.market] || t.market)} · ${BET_LABEL[t.bet_type] || esc(t.bet_type)} <b>${esc(line)}</b>${t.flag ? ` <span class="muted">(${esc(t.flag)})</span>` : ""}${newTag(t.recorded_at === D.tips.newest)}${cardTag(t.card_check)}${noRefTag(t.status === "pending" && REF_MARKETS.has(t.market) && NOREF_MATCHES.has(`${t.leagueKey}|${t.home_team}|${t.away_team}`))}</td>
+    <td class="num"><b>${Number(t.bm_odds).toFixed(2)}</b>${betterOffer(t)}</td><td class="num">${modelOdds(t)}</td><td class="num">${(Number(t.edge) * 100).toFixed(1)} %</td>
     <td>${esc(t.book || "—")}</td>${result}<td class="num">${closingCell(t)}</td></tr>`;
 }
 
@@ -711,7 +785,8 @@ function renderHistory() {
     ${fold("Po ligách", leagueTable(T.leagues))}
     ${fold("Po trhoch", splitTable("Po trhoch", "Trh a stávka", T.markets, marketRow))}
     ${fold("Po kancelárii a verzii modelu", splitTable("Po kancelárii a verzii modelu", "Kancelária · model", T.versions, versionRow))}
-    ${fold("Kontrola pravdepodobností a edge", calTable(T.total) + bandTable(T.total))}`;
+    ${fold("Kontrola pravdepodobností a edge", calTable(T.total) + curveTable(T.total) + `<h3>Edge pri zápise podľa kancelárie</h3>` + bandTable(T.total) + bookBandTables(T.bookBands))}
+    ${fold("Výnimky zo zmrazenia pravidiel", exceptionsList(T.rules))}`;
   renderTips();
 }
 

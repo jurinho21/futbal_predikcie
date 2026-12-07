@@ -7,6 +7,8 @@ Prepínače:
   --precitane vstup.txt  vynechá už prečítané a ligy, kde dva zápasy po sebe nemali žiadne trhy
   --obnov                zaradí aj dnešné už prečítané zápasy bez tipu
   --dni 3                koľko dní dopredu
+  --odkazy odkazy.txt    (len F) cesty zápasov zo stránok súťaží, jedna na riadok; plán k nim vypíše DÁVKA
+                         pre fortuna_api.js (najviac 6 ciest), zápasy bez odkazu vypíše zvlášť
 
 Zápas je neúplný, kým nemá všetky štyri trhy (fauly, strely na bránu, rohy, žlté karty). Neúplný sa číta
 znova najskôr po 2 hodinách, aj keď už naň je tip (chýbajúce trhy ešte môžu priniesť tipy).
@@ -91,6 +93,44 @@ def _iso_date(text) -> datetime | None:
     return datetime(int(found[3]), int(found[2]), int(found[1]), 12) if found else None
 
 
+# súťaž z adresy zápasu na Fortune → kľúč ligy v projekte
+FORTUNA_LEAGUES = {"anglicko/1-anglicko-1": "premier_league", "germany-1/1-nemecko-2": "bundesliga",
+                   "spanielsko-6/1-spanielsko-2": "la_liga", "taliansko-5/1-taliansko-2": "serie_a",
+                   "francuzsko-6/1-francuzsko-1": "ligue1", "holandsko/1-holandsko": "eredivisie",
+                   "portugal/1-portugalsko-1": "primeira_liga", "cesko-3/1-cesko-1": "chanceliga",
+                   "slovensko-6/1-slovensko-2": "nikeliga"}
+
+
+def _name_tokens(name: str, aliases: dict) -> set:
+    """Slová z názvu tímu v projekte aj zo všetkých jeho názvov v kanceláriách (aliasy)."""
+    names = {name} | {k for k, v in aliases.items() if v == name}
+    return {t for n in names for t in re.split(r"[^a-z0-9]+", ki.unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()) if len(t) >= 2}
+
+
+def _side_ok(tokens: list, team: set) -> bool:
+    """Aspoň jedno slovo z adresy patrí k tímu a aspoň polovica slov (zvyšok býva mesto alebo prívlastok)."""
+    hit = sum(any(w.startswith(t) or (len(w) >= 2 and t.startswith(w)) for w in team) for t in tokens)
+    return hit >= 1 and hit * 2 >= len(tokens)
+
+
+def slug_for(item: dict, paths: list[str], aliases: dict) -> str | None:
+    """Cesta zápasu na Fortune k zápasu z plánu: súťaž z adresy musí sedieť s ligou zápasu a slová v adrese sa
+    musia dať rozdeliť na domáceho a hosťa tak, aby každé slovo patrilo k názvu daného tímu (aj v skratke).
+    Páruje sa len jednoznačná zhoda."""
+    home, away = item["name"].split(" - ", 1)
+    th, ta = _name_tokens(home, aliases), _name_tokens(away, aliases)
+    found = []
+    for path in paths:
+        parts = path.strip("/").split("/")
+        league = FORTUNA_LEAGUES.get("/".join(parts[:2]))
+        if league and item.get("league") and league != item["league"]:
+            continue
+        words = parts[-1].split("-")
+        if any(_side_ok(words[:k], th) and _side_ok(words[k:], ta) for k in range(1, len(words))):
+            found.append(path)
+    return found[0] if len(found) == 1 else None
+
+
 def key_of(fixture: dict) -> str:
     return f"{fixture['league']}:{fixture['home']}_{fixture['away']}"
 
@@ -173,6 +213,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--precitane", type=Path)
     ap.add_argument("--obnov", action="store_true")
     ap.add_argument("--dni", type=int, default=3)
+    ap.add_argument("--odkazy", type=Path)
     ap.add_argument("--project", type=Path, default=Path("."))
     args = ap.parse_args(argv)
     if args.book == "T" and not args.zoznam:
@@ -225,6 +266,14 @@ def main(argv: list[str] | None = None) -> int:
     if closed:
         print(f"# ukončené ligy (dva zápasy po sebe bez trhov): {', '.join(sorted(closed))}")
     print(f"# na čítanie: {len(todo)} zápasov")
+    if args.book == "F" and args.odkazy:
+        paths = [p.strip() for p in args.odkazy.read_text(encoding="utf-8").splitlines() if p.strip()]
+        linked = [(slug_for(t, paths, aliases), t) for t in todo]
+        slugs = [s for s, _ in linked if s]
+        for i in range(0, len(slugs), 6):
+            print("DÁVKA " + json.dumps(slugs[i:i + 6], separators=(",", ":")))
+        for _, t in (x for x in linked if not x[0]):
+            print(f"# bez odkazu (načítaj stránku zápasu alebo doplň alias): {t['name']}")
     if args.book == "T":
         for i in range(0, len(todo), 6):
             batch = [[t["league"], t["id"], t["status"] == STATUS[0]] for t in todo[i:i + 6]]
