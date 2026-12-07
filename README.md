@@ -21,8 +21,8 @@ Pozor: `python -m web.build` zapisuje do `tips.csv` (vyhodnotenie, nové tipy, z
 Upozornenie o nenájdenom rozhodcovi pri zostavení oprav skôr, než sa spoľahneš na tipy na fauly a karty.
 
 Mobilná stránka (https://claude.ai/artifact/RDaZRnozTud2raY9xZEy7P): naplánovaná úloha v aplikácii Claude
-(8:47 a 16:47) zostaví stránku (`python -m web.build`, bez sťahovania), spustí `python -m tools.mobil` a ak sa zmenila, nahrá ju.
-Úpravy pre mobil sú v `mobil/priprav_mobil.py`.
+(8:47 a 16:47) zostaví stránku (`python -m web.build`, bez sťahovania), spustí `python -m tools.mobil` a ak sa zmenila, celú ju prečíta a nahrá.
+Na mobile je malá stránka bez skriptov (čakajúce tipy a fair kurzy hlavných trhov), úplná ostáva v `public/index.html`.
 
 ## Prehľad spätného testu
 
