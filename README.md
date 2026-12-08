@@ -7,7 +7,7 @@ Príkazy sa spúšťajú v koreni projektu.
 
 | Kedy | Čo | Ako |
 |---|---|---|
-| po a ut 20:00 | stiahnutie odohraných zápasov (samo) | úloha Windows „Futbal - stiahnutie dat“ → `stiahni_data.bat`, záznam `_zalohy/stiahni_data.log` |
+| po a ut | stiahnutie odohraných zápasov (na požiadanie; od 8. 12. 2026 sa nespúšťa samo) | `stiahni_data.bat`, záznam `_zalohy/stiahni_data.log` |
 | pred kurzami | **najprv doplniť chýbajúcich rozhodcov** z flashscore.com | `data/rozhodcovia.json`, celé meno ako v `data/<liga>_*/matches.csv` |
 | potom | kurzy | požiadať Claude (kurzy Tipsport / Fortuna); zápis cez `python tools/kurzy_import.py vstup.txt --write` |
 | po kurzoch | stránka a zápis tipov | `zostav_stranku.bat` (`python -m web.build`) |
@@ -25,6 +25,8 @@ je od 8. 12. 2026 pozastavená, nič sa nenahráva pravidelne. Celú stránku (a
 Úpravy pre mobil sú v `mobil/priprav_mobil.py`.
 
 ## Prehľad spätného testu
+
+Od 8. 12. 2026 sú všetky automatizácie vypnuté, všetko sa spúšťa na požiadanie.
 
 `python -m tools.prehlad_testu` (asi 16 minút) pripraví podklady do `_build/prehlad_testu/`.
 Naplánovaná úloha v aplikácii Claude (streda 9:00) ich nahrá do prehľadu „Spätný test líg“
